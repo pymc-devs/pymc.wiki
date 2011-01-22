@@ -1,1 +1,1 @@
-Welcome to the pymc wiki!
+Bayes theorem is \( P(\theta | Y) = \frac{P(Y|\theta)P(\theta)}{P(Y)} \).
