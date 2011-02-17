@@ -49,7 +49,7 @@ d = pm.Normal('d',mu=sm.f_eval, tau=1./V, value=init_val, observed=True)
 
 Then execute the following:
 
-```
+```python
 import PyMCmodel
 from pymc import *
 from pylab import *
