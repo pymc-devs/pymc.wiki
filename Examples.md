@@ -12,19 +12,19 @@
 
 [[CustomStep]]: An example of a custom step method.
 
-Gaussian process examples:
+### Gaussian process examples
 
-* [[Mean]]: Creates a mean function.
+[[Mean]]: Creates a mean function.
 
-* [[Covariance]]: Creates a covariance function.
+[[Covariance]]: Creates a covariance function.
 
-* [[Realizations]]: Draws several realizations.
+[[Realizations]]: Draws several realizations.
 
-* [[Observations]]: Observes a mean and covariance, then draws several realizations.
+[[Observations]]: Observes a mean and covariance, then draws several realizations.
 
-* [[BasisCov]]: Creates a covariance from a basis with normally-distributed coefficients.
+[[BasisCov]]: Creates a covariance from a basis with normally-distributed coefficients.
 
-* [[GPMCMC]]: Creates a PyMC model containing a Gaussian process, and fits it with MCMC.
+[[GPMCMC]]: Creates a PyMC model containing a Gaussian process, and fits it with MCMC.
 
 John Salvatier's examples:
 
