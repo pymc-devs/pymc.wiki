@@ -1,4 +1,5 @@
 [[DisasterModel]]: A changepoint example.
+[[StraightLineFit]]: A two-parameter linear regression.
 
 Abie Flaxman's examples:
 
