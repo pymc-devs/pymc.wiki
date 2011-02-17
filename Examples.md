@@ -12,6 +12,11 @@
 
 [[CustomStep]]: An example of a custom step method.
 
+John Salvatier's examples:
+
+[[https://github.com/jsalvatier/multichain_mcmc/tree/master/multichain_mcmc/examples]]
+[[https://github.com/jsalvatier/gradient_samplers/tree/master/gradient_samplers/examples]]
+
 Abie Flaxman's examples:
 
 [[http://healthyalgorithms.wordpress.com/tag/pymc/]]
