@@ -2,6 +2,10 @@
 
 [[StraightLineFit]]: A two-parameter linear regression.
 
+[[WeibullFit]]: Fitting the parameters of a Weibull distribution.
+
+[[NormalFit]]: Fitting the parameters of a normal distribution.
+
 Abie Flaxman's examples:
 
 [[http://healthyalgorithms.wordpress.com/tag/pymc/]]
