@@ -1,3 +1,5 @@
+[[DisasterModel]]: A changepoint example.
+
 Abie Flaxman's examples:
 
 http://healthyalgorithms.wordpress.com/tag/pymc/
