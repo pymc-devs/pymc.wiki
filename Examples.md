@@ -21,9 +21,9 @@ Abie Flaxman's examples:
 
 [[http://healthyalgorithms.wordpress.com/tag/pymc/]]
 
-From the Google Code tutorials and recipes page:
+Whit Armstrong's radon example, comparing PyMC with other packages:
 
-[[http://code.google.com/p/pymc/wiki/TutorialsAndRecipes]]
+[[https://github.com/armstrtw/pymc_radon]]
 
 Example-bearing threads on mailing list:
 
