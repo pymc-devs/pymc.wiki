@@ -1,4 +1,4 @@
-[[DisasterModel]]: A changepoint example.
+[[DisasterModel]]: A changepoint example, with several variations.
 
 [[StraightLineFit]]: A two-parameter linear regression.
 
@@ -9,6 +9,8 @@
 [[VonMisesFit]]: Fitting the parameters of a Von Mises distribution.
 
 [[GelmanBioassay]]: From section 3.7 of _Bayesian Data Analysis_ by Gelman et al., 2nd ed.
+
+[[CustomStep]]: An example of a custom step method.
 
 Abie Flaxman's examples:
 
