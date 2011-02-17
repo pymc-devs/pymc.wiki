@@ -1,3 +1,5 @@
+### Basic examples
+
 [[DisasterModel]]: A changepoint example, with several variations.
 
 [[StraightLineFit]]: A two-parameter linear regression.
@@ -26,17 +28,11 @@
 
 [[GPMCMC]]: Creates a PyMC model containing a Gaussian process, and fits it with MCMC.
 
-John Salvatier's examples:
+### Links to external examples
 
 [[https://github.com/jsalvatier/multichain_mcmc/tree/master/multichain_mcmc/examples]]
 [[https://github.com/jsalvatier/gradient_samplers/tree/master/gradient_samplers/examples]]
-
-Abie Flaxman's examples:
-
 [[http://healthyalgorithms.wordpress.com/tag/pymc/]]
-
-Whit Armstrong's radon example, comparing PyMC with other packages:
-
 [[https://github.com/armstrtw/pymc_radon]]
 
 Example-bearing threads on mailing list:
