@@ -1,3 +1,4 @@
+```python
 from pymc.gp import *
 
 # Generate mean
@@ -17,3 +18,4 @@ if __name__ == '__main__':
     ylabel('M(x)')
     axis('tight')
     # show()
+```
