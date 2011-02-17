@@ -4,11 +4,11 @@
 
 Abie Flaxman's examples:
 
-http://healthyalgorithms.wordpress.com/tag/pymc/
+[[http://healthyalgorithms.wordpress.com/tag/pymc/]]
 
 From the Google Code tutorials and recipes page:
 
-http://code.google.com/p/pymc/wiki/TutorialsAndRecipes
+[[http://code.google.com/p/pymc/wiki/TutorialsAndRecipes]]
 
 Example-bearing threads on mailing list:
 
