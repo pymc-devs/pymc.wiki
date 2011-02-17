@@ -26,12 +26,6 @@ Gaussian process examples:
 
 * [[GPMCMC]]: Creates a PyMC model containing a Gaussian process, and fits it with MCMC.
 
-* [[Geostats]]: A geostatistical example with a standard dataset.
-
-* [[Duffy]]: An in-depth geostatistical example.
-
-* [[MKMSalmon]]: An in-depth example from fishery science.
-
 John Salvatier's examples:
 
 [[https://github.com/jsalvatier/multichain_mcmc/tree/master/multichain_mcmc/examples]]
