@@ -35,7 +35,7 @@
 [[http://healthyalgorithms.wordpress.com/tag/pymc/]]
 [[https://github.com/armstrtw/pymc_radon]]
 
-Example-bearing threads on mailing list:
+### Example-bearing threads on mailing list:
 
 http://groups.google.com/group/pymc/browse_thread/thread/9dd4620a4a496c8a
 http://groups.google.com/group/pymc/browse_thread/thread/7c2f42d223be9efa
