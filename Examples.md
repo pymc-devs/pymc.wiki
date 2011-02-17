@@ -6,6 +6,10 @@
 
 [[NormalFit]]: Fitting the parameters of a normal distribution.
 
+[[VonMisesFit]]: Fitting the parameters of a Von Mises distribution.
+
+[[GelmanBioassay]]: From section 3.7 of _Bayesian Data Analysis_ by Gelman et al., 2nd ed.
+
 Abie Flaxman's examples:
 
 [[http://healthyalgorithms.wordpress.com/tag/pymc/]]
