@@ -1,3 +1,5 @@
+See also the version with missing data at [[DisasterModelMissing]] and the version with goodness-of-fit diagnostics at [[DisasterModelGOF]].
+
 ```python
 
 # DisasterModel.py
