@@ -40,4 +40,4 @@ def r(s=s, e=e, l=l):
 D = Poisson('D', mu=r, value=disasters_array, observed=True)
 ```
 
-For other versions of the same model, see [[DisasterModel1]], [[DisasterModel2]], [[DisasterModel3]] and [[DisasterModel4]].
+For other versions of the same model, see [[DisasterModel1]] and [[DisasterModel4]]. [[DisasterModel2]] and [[DisasterModel3]] contain alternative models that might be useful for testing model selection code.
