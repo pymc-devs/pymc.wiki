@@ -30,13 +30,13 @@
 
 ### Links to external examples
 
-[[https://github.com/jsalvatier/multichain_mcmc/tree/master/multichain_mcmc/examples]]
+Examples of use of John Salvatier's `multichain_mcmc` package: [[https://github.com/jsalvatier/multichain_mcmc/tree/master/multichain_mcmc/examples]]
 
-[[https://github.com/jsalvatier/gradient_samplers/tree/master/gradient_samplers/examples]]
+Examples for John's `gradient_samplers` package: [[https://github.com/jsalvatier/gradient_samplers/tree/master/gradient_samplers/examples]]
 
-[[http://healthyalgorithms.wordpress.com/tag/pymc/]]
+Abraham Flaxman's blog contains numerous PyMC examples, both for standard statistics and unusual applications, with code snippets: [[http://healthyalgorithms.wordpress.com/tag/pymc/]]
 
-[[https://github.com/armstrtw/pymc_radon]]
+Whit Armstrong's comparison of PyMC with other packages for Gelman et al.'s radon dataset: [[https://github.com/armstrtw/pymc_radon]]
 
 ### Example-bearing threads on mailing list:
 
