@@ -40,6 +40,8 @@ Abraham Flaxman's blog contains numerous PyMC examples, both for standard statis
 
 Whit Armstrong's comparison of PyMC with other packages for Gelman et al.'s radon dataset: [[https://github.com/armstrtw/pymc_radon]]
 
+Estimation of Bayes Factors using PyMC: [[http://stronginference.com/weblog/2010/12/16/estimating-bayes-factors-using-pymc.html]]
+
 ### Example-bearing threads on mailing list:
 
 [[http://groups.google.com/group/pymc/browse_thread/thread/9dd4620a4a496c8a]]
