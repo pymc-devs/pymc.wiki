@@ -1,5 +1,3 @@
-Bayes theorem is \( P(\theta | Y) = \frac{P(Y|\theta)P(\theta)}{P(Y)} \).
-
 # Examples
 
 ### Basic examples
