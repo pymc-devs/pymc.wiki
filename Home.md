@@ -16,7 +16,7 @@
 
 [[CustomStep]]: An example of a custom step method.
 
-### Intermediate and Advanced Models
+### Intermediate and advanced models
 
 [[LatentOccupancy]] Simple occupancy model using latent states
 
