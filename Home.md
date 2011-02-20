@@ -16,6 +16,38 @@
 
 [[CustomStep]]: An example of a custom step method.
 
+### Intermediate and Advanced Models
+To get an idea of what a PyMC2 model looks like, we have provided a few examples:
+
+[[LatentOccupancy]] Simple occupancy model using latent states
+
+[[Recovery]] Waterfowl band recovery model
+
+[[Price]] Simple pricing model
+
+[[Pump]] Hierarchical Poisson failure rates
+
+[[Surplus]] Fisheries surplus production model
+
+[[Salamanders]] Salamander occupancy estimation model
+
+[[Probit]] Simple probit regression model
+
+[[ExponentialSurvival]] Exponential model for melanoma survival data
+
+[[Sir]] Hierarchical disease dynamics model (from Zipkin et al. 2010)
+
+
+For users familiar with BUGS, here are a few examples that are translated directly from BUGS models; the original code is included in each file as a docstring:
+
+[[Koala]] Koala sighting model (from Link & Barker 2009)
+
+[[Mt]] Conditional multinomial mark-recapture model (from Link & Barker 2009)
+
+[[Mt2]] Unconditional multinomial mark-recapture model (apparently not possible in BUGS)
+
+[[BayesFactor]] Simple example of Bayes factor calculation
+
 ### Gaussian process examples
 
 [[Mean]]: Creates a mean function.
