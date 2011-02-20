@@ -83,4 +83,4 @@ def recoveries(value=recdata, q=q):
     """recoveries ~ multinomial(N, q)"""
     N=Releases
     return sum([multinomial_like(value[i,i:], N[i], q[i,i:]) for i in range(NRCperiods)])
-````
+```
