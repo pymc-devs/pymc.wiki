@@ -17,7 +17,6 @@
 [[CustomStep]]: An example of a custom step method.
 
 ### Intermediate and Advanced Models
-To get an idea of what a PyMC2 model looks like, we have provided a few examples:
 
 [[LatentOccupancy]] Simple occupancy model using latent states
 
@@ -38,7 +37,7 @@ To get an idea of what a PyMC2 model looks like, we have provided a few examples
 [[Sir]] Hierarchical disease dynamics model (from Zipkin et al. 2010)
 
 
-For users familiar with BUGS, here are a few examples that are translated directly from BUGS models; the original code is included in each file as a docstring:
+#### For users familiar with BUGS, here are a few examples that are translated directly from BUGS models; the original code is included in each file as a docstring:
 
 [[Koala]] Koala sighting model (from Link & Barker 2009)
 
