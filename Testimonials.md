@@ -18,9 +18,9 @@ _Wayne Hajas_
 
   Comparing PyMC to the popular WinBugs package, my top 3 are:
 
-    #  It is actually possible to debug PyMC (including interactively)
-    # PyMC allows real programming (e.g., variable reassignment in loops)
-    # Much easier access to relational databases
+* It is actually possible to debug PyMC (including interactively)
+* PyMC allows real programming (e.g., variable reassignment in loops)
+* Much easier access to relational databases
 
 _Mike Conroy_
 
