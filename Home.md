@@ -36,7 +36,7 @@
 
 [[Sir]] Hierarchical disease dynamics model (from Zipkin et al. 2010)
 
-[[Zero-inflated poisson model | https://gist.github.com/874808]]
+[[Zero-inflated poisson model | https://gist.github.com/874808]] Zero-inflated Poisson example using simulated data.
 
 *For users familiar with BUGS, here are a few examples that are translated directly from BUGS models; the original code is included in each file as a docstring:*
 
