@@ -38,7 +38,7 @@
 
 [[Zero-inflated poisson model | https://gist.github.com/874808]]
 
-#### For users familiar with BUGS, here are a few examples that are translated directly from BUGS models; the original code is included in each file as a docstring:
+*For users familiar with BUGS, here are a few examples that are translated directly from BUGS models; the original code is included in each file as a docstring:*
 
 [[Koala]] Koala sighting model (from Link & Barker 2009)
 
