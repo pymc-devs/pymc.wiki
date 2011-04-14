@@ -9,7 +9,7 @@ repeated observations of salamander habitat sites, and is taken from MacKenzie e
 (http://books.google.co.nz/books?id=RaCmF9PioCIC).
 
 Created by Chris Fonnesbeck on 2008-05-29.
-Copyright (c) 2008 University of Otago. All rights reserved.
+Distributed under the MIT license: http://www.opensource.org/licenses/mit-license.php
 """
 
 from pymc import *
