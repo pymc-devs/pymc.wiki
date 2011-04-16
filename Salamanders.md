@@ -36,7 +36,7 @@ pc = lambda_deterministic('pc', lambda psi=psi, nd=not_detected: psi*nd)
 # Probability of observing a zero -- sum of conditional probabilities
 p0 = lambda_deterministic('p0', lambda psi=psi, pc=pc: (1.0-psi) + pc)
 
-@stochastic(dtype=int, observed=True)
+@observed(dtype=int)
 def occupancy(value=salamanders, p0=p0, psi=psi, p=p):
     """Likelihood of observed occupancy data"""
     
