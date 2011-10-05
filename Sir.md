@@ -3,7 +3,9 @@
 # = Hierarchical disease dynamics model =
 # =======================================
 
-# Methods taken from: Zipkin, E.F., Jennelle, C.S. and Cooch, E.G. 2010. A primer on the application of Markov chains to the study of wildlife disease dynamics. Methods in Ecology and Evolution. 1: 192-198
+# Methods taken from: Zipkin, E.F., Jennelle, C.S. and Cooch, E.G. 2010. A primer on the 
+# application of Markov chains to the study of wildlife disease dynamics. Methods in Ecology 
+# and Evolution. 1: 192-198
 
 from numpy import *
 from pymc import *
