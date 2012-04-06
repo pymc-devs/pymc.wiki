@@ -40,7 +40,7 @@
 
 *For users familiar with BUGS, here are a few examples that are translated directly from BUGS models; the original code is included in each file as a docstring:*
 
-[[Koala]] Koala sighting model (from Link & Barker 2009)
+[Koala](https://gist.github.com/2315574) Koala sighting model (from Link & Barker 2009)
 
 [[Mt]] Conditional multinomial mark-recapture model (from Link & Barker 2009)
 
