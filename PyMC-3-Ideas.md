@@ -4,6 +4,7 @@
 - Automatic multiprocessing
     - See https://github.com/pymc-devs/pymc/issues/48 for discussion.
 - New gradient-based samplers
+- multiple chains
 
 ## Wish list
 
