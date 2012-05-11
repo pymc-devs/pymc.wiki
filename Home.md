@@ -20,7 +20,7 @@
 
 [[LatentOccupancy]] Simple occupancy model using latent states
 
-[[Recovery]] Waterfowl band recovery model
+[[Recovery | https://gist.github.com/2659767]] Waterfowl band recovery model
 
 [[Price]] Simple pricing model
 
