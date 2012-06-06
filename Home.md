@@ -1,3 +1,5 @@
+To learn more about PyMC, please refer to the [online user's guide](http://pymc-devs.github.com/pymc/).
+
 # Examples
 
 ### Basic examples
