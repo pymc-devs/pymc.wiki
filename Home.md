@@ -20,6 +20,8 @@ To learn more about PyMC, please refer to the [online user's guide](http://pymc-
 
 ### Intermediate and advanced models
 
+[Manatee](http://nbviewer.ipython.org/4074326/) Estimating the proportional causes of mortality for manatees.
+
 [[LatentOccupancy]] Simple occupancy model using latent states
 
 [[Recovery | https://gist.github.com/2659767]] Waterfowl band recovery model
@@ -63,6 +65,8 @@ To learn more about PyMC, please refer to the [online user's guide](http://pymc-
 [[BasisCov]]: Creates a covariance from a basis with normally-distributed coefficients.
 
 [[GPMCMC]]: Creates a PyMC model containing a Gaussian process, and fits it with MCMC.
+
+[Non-parametric regression](http://nbviewer.ipython.org/2352771/): iPython Notebook of NP regression using GP
 
 ### Links to external examples
 
