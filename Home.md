@@ -20,7 +20,7 @@ To learn more about PyMC, please refer to the [online user's guide](http://pymc-
 
 ### Intermediate and advanced models
 
-[Manatee](http://nbviewer.ipython.org/4074326/) Estimating the proportional causes of mortality for manatees.
+[Manatee](http://nbviewer.ipython.org/4074326/) iPython Notebook demonstrating how to estimate the proportional causes of mortality for manatees.
 
 [[LatentOccupancy]] Simple occupancy model using latent states
 
