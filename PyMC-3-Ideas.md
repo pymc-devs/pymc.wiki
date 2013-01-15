@@ -5,20 +5,16 @@
     - See https://github.com/pymc-devs/pymc/issues/48 for discussion.
 - New gradient-based samplers
 - multiple chains
+- replace Fortran likelihoods with Theano
 
-## Replace former Fortran backend
 
-- Cython
-    - Pro:
-        - Few changes to existing infrastructure
-        - Can use random functions from GSL (http://www.manpagez.com/info/gsl-ref/gsl-ref-1.12/gsl-ref_310.php#SEC310): fast and well tested. However: GSL is GPL which is incompatible with AFL.
-- Theano
-    - Pro:
-        - Can use automatic differentiation for gradient-based samplers.
-        - Can use GPU
-        - Full algebraic graph might find more optimizations.
+## Database support
+
+Do we want to support a variety of databases for storing traces? My experience was that this can be a pain. I recommend choosing a small subset, e.g. RAM, SQLite, txt.
+
 
 ## Wish list
 
-## Notes
-With multiprocessing, it may be necessary to specialize on a particular backend, rather than trying to support multiple backends, due to issues in writing from multiple processes to the same database.
+- automatic convergence diagnostics: if we go to multiple parallel chains, we would be able to calculate the G-R statistic on the fly.
+- additional non-parametric Bayesian methods: GP, DP, etc.
+- D3 graphics
