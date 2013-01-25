@@ -17,7 +17,7 @@ Do we want to support a variety of databases for storing traces? My experience w
 
 - factor potentials: these are very handy for imposing arbitrary constraints on a model
 - goodness of fit functions: will require having functions for distribution expected values and random number generators
-
+- graphing routines?
 
 ## Wish list
 
