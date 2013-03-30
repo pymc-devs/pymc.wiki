@@ -3,6 +3,9 @@ Put the following into `simple.py`:
 ```python
 
 import pymc
+import numpy
+
+numpy.random.seed(15)
 
 true_mu = 1.5
 true_tau = 50.0
