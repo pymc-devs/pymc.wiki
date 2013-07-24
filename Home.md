@@ -1,9 +1,5 @@
 To learn more about PyMC, please refer to the [online user's guide](http://pymc-devs.github.com/pymc/).
 
-# PyMC 3
-
-We are in the planning process for the next major version of PyMC. [Here is a wiki page](https://github.com/pymc-devs/pymc/wiki/PyMC-3-Ideas) of some of our ideas in this regard.
-
 # Examples
 
 ### Basic examples
