@@ -1,5 +1,9 @@
 To learn more about PyMC, please refer to the [online user's guide](http://pymc-devs.github.com/pymc/).
 
+# PyMC in Scientific Research
+
+PyMC is used for Bayesian modeling in a variety of fields. [Here is a partial list](http://www.scopus.com/results/citedbyresults.url?sort=plf-f&cite=2-s2.0-77954196403&src=s&imp=t&sid=B546A58857E6A16AFBB6D1576B06CEEE.kqQeWtawXauCyC8ghhRGJg%3a70&sot=cite&sdt=a&sl=0&origin=inward&txGid=B546A58857E6A16AFBB6D1576B06CEEE.kqQeWtawXauCyC8ghhRGJg%3a6) of publications that cite PyMC in their work.
+
 # Examples
 
 ### Basic examples
