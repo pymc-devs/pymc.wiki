@@ -42,7 +42,7 @@ PyMC is used for Bayesian modeling in a variety of fields. [Here is a partial li
 
 * [[ExponentialSurvival]] Exponential model for melanoma survival data
 
-* [[Sir]] Hierarchical disease dynamics model ([from Zipkin et al. 2010](http://onlinelibrary.wiley.com/doi/10.1111/j.2041-210X.2010.00018.x/abstract))
+* [[Sir | https://gist.github.com/9370679]] Hierarchical disease dynamics model ([from Zipkin et al. 2010](http://onlinelibrary.wiley.com/doi/10.1111/j.2041-210X.2010.00018.x/abstract))
 
 * [[Zero-inflated poisson model | https://gist.github.com/874808]] Zero-inflated Poisson example using simulated data.
 
