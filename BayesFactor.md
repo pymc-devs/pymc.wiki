@@ -25,7 +25,7 @@ Y = array([0,1,2,3,8])
 pi = (0.1, 0.9)
 
 # Index to true model
-true_model = Categorical("true_model", p=pi, value=0)
+true_model = Bernoulli('true_model', p=pi[1], value=0)
 
 # Poisson mean
 mu = Uniform('mu', lower=0, upper=1000, value=4)
