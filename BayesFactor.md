@@ -36,5 +36,7 @@ p = Lambda('p', lambda mu=mu: 1/(1+mu))
 @observed
 def Ylike(value=Y, mu=mu, p=p, M=true_model):
     """Either Poisson or geometric, depending on M"""
-    return geometric_like(value+1, p)*(M==0) or poisson_like(value, mu)
+    if M:
+        return poisson_like(value, mu)
+    return geometric_like(value+1, p)
 ```
