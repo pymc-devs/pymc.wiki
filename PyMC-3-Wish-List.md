@@ -2,7 +2,7 @@ This is currently a clearing house for ideas on the future development of PyMC. 
 
 ## Database support
 
-Do we want to support a variety of databases for storing traces? My experience was that this can be a pain. I recommend choosing a small subset, e.g. RAM, SQLite, txt.
+PyMC 2 supported a variety of database backends for storing traces. It may be worth choosing a small subset, e.g. RAM, SQLite, txt.
 
 ## Model Checking
 
