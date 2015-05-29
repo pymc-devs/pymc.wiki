@@ -6,8 +6,9 @@ PyMC 2 supported a variety of database backends for storing traces. It may be wo
 
 ## Model Checking
 
-- Goodness of fit
-- Convergence diagnostics (on the fly?)
+- Goodness of fit: posterior predictive checks
+- Convergence diagnostics: Gelman-Rubin, Geweke
+    + would be nice to automate convergence diagnostics, such that burn-in automatically halts following a criterion threshold
 
 ## Non-parametric Bayes
 
