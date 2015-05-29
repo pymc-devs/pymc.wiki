@@ -16,6 +16,14 @@ PyMC 2 supported a variety of database backends for storing traces. It may be wo
 - Gaussian Processes
 - Polya Tree Mixtures
 
+## Specialized sub-models and modules
+
+In the spirit of the `glm` module, it should be possible to automate the construction of many types of models or sub-models.
+
+- radial basis functions
+- splines
+- survival models
+
 ## Non-MCMC Fitting Methods
 
 MCMC is not generally suitable for large datasets. It will be important to start thinking about some of the alternatives that have emerged in the past few years, and how they might be implemented in PyMC.
