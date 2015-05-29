@@ -17,6 +17,7 @@ PyMC 2 supported a variety of database backends for storing traces. It may be wo
 
 ## Non-MCMC Fitting Methods
 
+MCMC is not generally suitable for large datasets. It will be important to start thinking about some of the alternatives that have emerged in the past few years, and how they might be implemented in PyMC.
+
 - [stochastic variational inference](http://www.jmlr.org/papers/v14/hoffman13a.html)
 - [expectation propagation](http://www.stat.columbia.edu/~gelman/research/unpublished/ep.pdf)
-
