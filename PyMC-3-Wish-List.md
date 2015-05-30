@@ -4,6 +4,9 @@ This is currently a clearing house for ideas on the future development of PyMC. 
 
 PyMC 2 supported a variety of database backends for storing traces. It may be worth choosing a small subset, e.g. RAM, SQLite, txt.
 
+- Use Odo and Blaze could be used to support a multitude of backends
+- Use BColz to reduce memory usage
+
 ## Model Checking
 
 - Goodness of fit: posterior predictive checks
