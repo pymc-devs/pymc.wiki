@@ -15,4 +15,4 @@ This is a repository of examples for PyMC 3 models that have stalled in developm
 
 - Problem: The stochastics do not mix at all. 
 
-Binomial model https://github.com/pymc-devs/pymc3/issues/658
+[Binomial model](https://github.com/pymc-devs/pymc3/issues/658)
