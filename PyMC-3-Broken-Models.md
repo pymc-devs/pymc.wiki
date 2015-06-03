@@ -16,7 +16,7 @@ This is a repository of examples for PyMC 3 models that have stalled in developm
 - Problem: The stochastics do not mix at all. 
 
 [Binomial model](https://github.com/pymc-devs/pymc3/issues/658) [Gist](https://gist.github.com/fonnesbeck/4f0e9d8a5e6b69556233)
- - NUTS struggles with the `market_share` because its basically flat, so it gets up close to the edge and then struggles to get itself close to its desired acceptance probability causing it to take very longggg paths. This is a problem we should fix. Probably we should do stan's thing of auto transforming bounded problems into unbounded problems. Or we could see if we can do Neal Radfords trick of reflecting off boundaries. 
+ - NUTS struggles with the `market_share` because its basically flat, so it gets up close to the edge and then struggles to get itself close to its desired acceptance probability causing it to take very longggg paths. This is a problem we should fix. Probably we should do stan's thing of auto transforming bounded problems into unbounded problems. Or we could see if we can do Radford Neal's trick of reflecting off boundaries. 
 
 [Mixture model](https://github.com/pymc-devs/pymc3/issues/443): ElemwiseCategorical doesn't seem to work. Metropolis gets stuck.
 
