@@ -16,3 +16,5 @@ This is a repository of examples for PyMC 3 models that have stalled in developm
 - Problem: The stochastics do not mix at all. 
 
 [Binomial model](https://github.com/pymc-devs/pymc3/issues/658)
+
+[Mixture model](https://github.com/pymc-devs/pymc3/issues/443): ElemwiseCategorical doesn't seem to work. Metropolis gets stuck.
