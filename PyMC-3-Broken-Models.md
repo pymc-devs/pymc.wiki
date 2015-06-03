@@ -14,3 +14,5 @@ This is a repository of examples for PyMC 3 models that have stalled in developm
 [Spatial disease model](https://gist.github.com/fonnesbeck/11bd6887121d27d6711a): This one is not runnable, partly because the data have privacy concerns, but it is an attempt to use deterministic transformations of vector-values variables using `theano.map`, unfortunately with very little success. [Here](https://gist.github.com/fonnesbeck/bea543e5281acad3c150) is the corresponding (similar) PyMC 2 implementation.
 
 - Problem: The stochastics do not mix at all. 
+
+Binomial model https://github.com/pymc-devs/pymc3/issues/658
