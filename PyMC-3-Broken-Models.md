@@ -19,4 +19,4 @@ This is a repository of examples for PyMC 3 models that have stalled in developm
 
 [Mixture model](https://github.com/pymc-devs/pymc3/issues/443): ElemwiseCategorical doesn't seem to work. Metropolis gets stuck.
 
-[Categorical model](https://github.com/pymc-devs/pymc3/issues/316)
+[Categorical model](https://github.com/pymc-devs/pymc3/issues/316): Doesn't work for NUTS because Dirichlet can be U shaped which gives non PD scaling. Stan's auto stretching of bounded regions should fix this problem. 
