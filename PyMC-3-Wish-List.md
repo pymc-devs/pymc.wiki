@@ -33,3 +33,11 @@ MCMC methods do not scale well to large datasets. It will be important to start 
 
 - [stochastic variational inference](http://www.jmlr.org/papers/v14/hoffman13a.html)
 - [expectation propagation](http://www.stat.columbia.edu/~gelman/research/unpublished/ep.pdf)
+
+## Additional Samplers
+
+- [Riemmannian Manifold No U-Turn Sampler](http://arxiv.org/abs/1304.1920)
+
+## Theano Extensions
+
+- Handle large scale data by extending Theano to Spark 
