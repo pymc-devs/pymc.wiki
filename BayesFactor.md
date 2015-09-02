@@ -14,9 +14,7 @@ Created by Christopher J. Fonnesbeck on 2010-12-15.
 Copyright (c) 2010 Vanderbilt University. All rights reserved.
 """
 
-from pymc import Uniform, Categorical, Lambda, observed, Bernoulli, geometric_like, poisson_like
-from pymc.flib import factln
-from numpy import exp, log, array, ones
+from pymc import Uniform, Lambda, observed, Bernoulli, geometric_like, poisson_like
 
 # Data
 Y = array([0,1,2,3,8])
