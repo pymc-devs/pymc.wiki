@@ -17,7 +17,7 @@ Copyright (c) 2010 Vanderbilt University. All rights reserved.
 from pymc import Uniform, Lambda, observed, Bernoulli, geometric_like, poisson_like
 
 # Data
-Y = array([0,1,2,3,8])
+Y = [0,1,2,3,8]
 
 # Prior model probabilities
 pi = (0.1, 0.9)
