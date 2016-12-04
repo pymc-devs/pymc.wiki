@@ -9,8 +9,8 @@ PyMC 2 supported a variety of database backends for storing traces. It may be wo
 
 ## Model Checking
 
-- Goodness of fit: posterior predictive checks
-- Convergence diagnostics: Gelman-Rubin, Geweke
+~~- Goodness of fit: posterior predictive checks~~
+- Convergence diagnostics: ~~Gelman-Rubin~~, ~~Geweke~~
     + would be nice to automate convergence diagnostics, such that burn-in automatically halts following a criterion threshold
 
 ## Non-parametric Bayes
@@ -31,7 +31,7 @@ In the spirit of the `glm` module, it should be possible to automate the constru
 
 MCMC methods do not scale well to large datasets. It will be important to start thinking about some of the alternatives that have emerged in the past few years, and how they might be implemented in PyMC.
 
-- [stochastic variational inference](http://www.jmlr.org/papers/v14/hoffman13a.html)
+- ~~[stochastic variational inference](http://www.jmlr.org/papers/v14/hoffman13a.html)~~
 - [expectation propagation](http://www.stat.columbia.edu/~gelman/research/unpublished/ep.pdf)
 
 ## Additional Samplers
