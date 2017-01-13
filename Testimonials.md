@@ -1,1 +1,1 @@
-* "We use PyMC3 to evaluate A/B test performance. Works great with very little code!" - _Thomas Hunger _[We Are Wizards](www.wearewizards.io)
+* "We use PyMC3 to evaluate A/B test performance. Works great with very little code!" - [We Are Wizards](www.wearewizards.io)
