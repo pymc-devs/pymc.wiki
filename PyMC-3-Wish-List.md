@@ -6,6 +6,16 @@ PyMC 2 supported a variety of database backends for storing traces. It may be wo
 
 - Use Odo and Blaze could be used to support a multitude of backends
 - Use BColz to reduce memory usage
+- Dask 
+
+## Alternative computational backends
+
+PyMC3 is based on Theano, and uses it for creating and computing the DAG that comprises the probabilistic model. There has been interest in looking at the feasibility of using alternative libraries to fit PyMC models:
+
+- PyTorch
+- TensorFlow
+
+This would take a lot of work, but may ultimately make modeling easier and computing more efficient, and therefore  is worth exploring.
 
 ## Model Checking
 
