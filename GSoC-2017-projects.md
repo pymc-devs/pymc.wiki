@@ -1,15 +1,10 @@
+## Extend Variational Inference support
+
+Variational Inference algorithms have seen rapid advances and allow fitting of large-scale models to previously unattainable data set sizes. This is especially relevant for the field of [Bayesian Deep Learning](http://twiecki.github.io/blog/2016/06/01/bayesian-deep-learning/) which allows exploration of new architectures, like hierarchical deep nets, as well as providing uncertainty estimates of predictions and learned representations.
+
 ## Convert sampling methods to pure Theano
 
 Theano is the computational backend for PyMC3. It allows us to specify models as a graph, via a series of expressions, and then compute across it. Currently, our sampling methods partially use calls to Python functions and data structures, and partially use Theano's machinery. We anticipate a significant performance improvement to PyMC3 if these methods can be ported completely to Theano.
-
-## Alternative computational engines
-
-PyMC3 is based on Theano, and uses it for creating and computing the graph that comprises the probabilistic model. There has been interest in looking at the feasibility of using alternative libraries to fit PyMC models:
-
-* PyTorch
-* TensorFlow
-
-This would take a lot of work, but may ultimately make modeling easier and computing more efficient, and therefore is worth exploring.
 
 
 ## Implement non-parametric Bayesian methods
@@ -22,10 +17,18 @@ Bayesian non-parametric methods are a powerful set of tools that allow for proba
 
 Such methods would greatly improve the ability for PyMC3 to be used as a black-box probabilistic machine learning tool.
 
-## Implement Reimannian Manifold HMC
+## Implement Riemannian Manifold HMC
 
-The current state-of-the-art in gradient-based MCMC is the Hamiltonian Monte Carlo method, which uses gradient information about the model to improve sampling. A further generalization of this approach is Reimannian Manifold HMC, which improves the auto-tuning behavior of the NUTS algorithm.
+The current state-of-the-art in gradient-based MCMC is the Hamiltonian Monte Carlo method, which uses gradient information about the model to improve sampling. A further generalization of this approach is Riemannian Manifold HMC, which improves the auto-tuning behavior of the NUTS algorithm and provides independent samples on extremely complex models.
 
+## Alternative computational engines
+
+PyMC3 is based on Theano, and uses it for creating and computing the graph that comprises the probabilistic model. There has been interest in looking at the feasibility of using alternative libraries to fit PyMC models:
+
+* PyTorch
+* TensorFlow
+
+This would take a lot of work, but may ultimately make modeling easier and computing more efficient, and therefore is worth exploring.
 
 ## Integrate the emcee Sampler (Ensemble Sampling)
 
