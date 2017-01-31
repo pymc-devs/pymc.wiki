@@ -27,9 +27,9 @@ Such methods would greatly improve the ability for PyMC3 to be used as a black-b
 * Austin Rochford
 * Thomas Wiecki
 
-## Implement Riemannianian Manifold HMC
+## Implement Riemannian Manifold HMC
 
-The current state-of-the-art in gradient-based MCMC is the Hamiltonian Monte Carlo method, which uses gradient information about the model to improve sampling. A further generalization of this approach is Riemannianian Manifold HMC, which improves the auto-tuning behavior of the NUTS algorithm and provides independent samples on extremely complex models [(Girolami and Calderhead, 2011)](http://onlinelibrary.wiley.com/doi/10.1111/j.1467-9868.2010.00765.x/abstract).
+The current state-of-the-art in gradient-based MCMC is the Hamiltonian Monte Carlo method, which uses gradient information about the model to improve sampling. A further generalization of this approach is Riemannian Manifold HMC, which improves the auto-tuning behavior of the NUTS algorithm and provides independent samples on extremely complex models [(Girolami and Calderhead, 2011)](http://onlinelibrary.wiley.com/doi/10.1111/j.1467-9868.2010.00765.x/abstract).
 
 ### Possible mentors:
 * Chris Fonnesbeck
