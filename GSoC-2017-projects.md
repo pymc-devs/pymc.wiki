@@ -24,7 +24,7 @@ Bayesian non-parametric methods are a powerful set of tools that allow for proba
 Such methods would greatly improve the ability for PyMC3 to be used as a black-box probabilistic machine learning tool.
 
 ### Possible mentors:
-* Austion Rochford
+* Austin Rochford
 * Thomas Wiecki
 
 ## Implement Riemannianian Manifold HMC
