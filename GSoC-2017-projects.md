@@ -34,6 +34,8 @@ The current state-of-the-art in gradient-based MCMC is the Hamiltonian Monte Car
 ### Possible mentors:
 * Chris Fonnesbeck
 * John Salvatier
+* Colin Carrol
+* Thomas Wiecki
 
 ## Alternative computational engines
 
