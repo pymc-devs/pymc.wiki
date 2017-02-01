@@ -11,7 +11,7 @@ Variational Inference algorithms have seen rapid advances and allow fitting of l
 Theano is the computational backend for PyMC3. It allows us to specify models as a graph, via a series of expressions, and then compute across it. Currently, our sampling methods partially use calls to Python functions and data structures, and partially use Theano's machinery. We anticipate a significant performance improvement to PyMC3 if these methods can be ported completely to Theano.
 
 ### Possible mentors:
-* Colin Carrol
+* Colin Carroll
 
 ## Implement non-parametric Bayesian methods
 
@@ -34,7 +34,7 @@ The current state-of-the-art in gradient-based MCMC is the Hamiltonian Monte Car
 ### Possible mentors:
 * Chris Fonnesbeck
 * John Salvatier
-* Colin Carrol
+* Colin Carroll
 * Thomas Wiecki
 
 ## Alternative computational engines
