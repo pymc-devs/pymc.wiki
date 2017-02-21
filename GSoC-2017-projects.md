@@ -63,3 +63,10 @@ Since emcee is pure Python, it's possible to [hack emcee onto PyMC2](http://twie
 ### Possible mentors:
 * Thomas Wiecki
 * Chris Fonnesbeck
+
+## Move backends to Blaze
+
+We currently have custom code for various backends which store the sampler output (numpy ndarray, sqlite, hdf5). [Blaze](https://www.continuum.io/blog/developer/introducing-blaze-expressions) is a library which, together with [odo](https://github.com/blaze/odo), introduces an abstraction layer and allows targeting a large variety of backends. Thus, this project would code one backend targeting blaze and could remove all custom backends which would be handled by Blaze.
+
+### Possible mentors:
+* Thomas Wiecki 
