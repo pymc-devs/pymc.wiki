@@ -70,3 +70,7 @@ We currently have custom code for various backends which store the sampler outpu
 
 ### Possible mentors:
 * Thomas Wiecki 
+
+## Add better support for time-series models
+
+Time-series models are an important model class. We already have [several time-series distributions](https://github.com/pymc-devs/pymc3/blob/master/pymc3/distributions/timeseries.py) like AR1, GARCH1 and Gaussian Randomwalks. This project seeks to add other models like ARIMA and [Prophet](https://github.com/facebookincubator/prophet).
