@@ -2,6 +2,13 @@
 
 New contributors should first learn about [Theano](http://deeplearning.net/software/theano/) and read through some of the [examples](http://pymc-devs.github.io/pymc3/examples.html) in the [PyMC3 docs](http://pymc-devs.github.io/pymc3/). Before tackling a bigger project it is a good idea to start with some beginner friendly issues which can be found [here](https://github.com/pymc-devs/pymc3/labels/beginner_friendly). 
 
+## ODE solvers
+
+Some applications, such as pharmacokinetic models and other compartment models, involve specifying and solving a set of ordinary differential equations. Such models would be greatly facilitated by the addition of an ODE solver to PyMC3.
+
+### Potential mentors:
+* Chris Fonnesbeck
+
 ## Extend Variational Inference support
 
 Variational Inference algorithms have seen rapid advances and allow fitting of large-scale models to previously unattainable data set sizes. This is especially relevant for the field of [Bayesian Deep Learning](http://twiecki.github.io/blog/2016/06/01/bayesian-deep-learning/) which allows exploration of new architectures, like hierarchical deep nets, as well as providing uncertainty estimates of predictions and learned representations.
