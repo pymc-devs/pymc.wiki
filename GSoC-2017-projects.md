@@ -61,15 +61,14 @@ This would take a lot of work, but may ultimately make modeling easier and compu
 * Thomas Wiecki
 * Chris Fonnesbeck
 
-## Integrate the emcee Sampler (Ensemble Sampling)
+## Add Stochastic Gradient HMC (SGHMC)
 
-Some modelling problems involve too many datapoints or multimodal posterior distributions that mean our usual sampling approach using NUTS or even ADVI is not feasible. The [emcee sampler](http://dan.iel.fm/emcee/current/) offers a method to very quickly estimate a log-probability function using affine invariant, semi-independent Metropolis samplers based on [Goodman & Weare's ensemble method](http://msp.org/camcos/2010/5-1/camcos-v5-n1-p04-p.pdf).
-
-Since emcee is pure Python, it's possible to [hack emcee onto PyMC2](http://twiecki.github.io/blog/2013/09/23/emcee-pymc/) (and also PyMC3), but it's a bit of a hack. This project would look into formally integrating emcee into PyMC3, to make it an available sampling option. Note the Stan project also [mentioned doing this in 2013](http://andrewgelman.com/2013/09/12/samplers-big-science-emcee-bat/)
+On large data sets, HMC and NUTS can become very slow. One solution is to instead only compute gradients on sub-samples of the input data. https://arxiv.org/abs/1402.4102
 
 ### Possible mentors:
 * Thomas Wiecki
 * Chris Fonnesbeck
+* John Salvatier
 
 ## Move backends to Blaze
 
