@@ -26,7 +26,7 @@ This would take a lot of work, but may ultimately make modeling easier and compu
 ## Non-parametric Bayes
 
 - Dirichlet Processes
-- Gaussian Processes
+- ~~Gaussian Processes~~
 - Polya Tree Mixtures
 
 ## Specialized sub-models and modules
