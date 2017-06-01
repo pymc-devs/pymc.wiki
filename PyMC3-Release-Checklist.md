@@ -2,6 +2,8 @@ This documents the recommended procedure for creating a new release of PyMC3. Ea
 
 1. Create branch for release, and check out this branch.
 
+1. Ensure that the example notebooks in `docs/source/notebooks` run without error. 
+
 1. Update `RELEASE-NOTES.md` with all important changes since the previous release.
 
 1. Increment the version number. This is currently located in three places:
