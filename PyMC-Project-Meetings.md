@@ -6,15 +6,14 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe @ [http://appear.
 ## Agenda
 
 1. Ongoing Python 2 support
-  1. http://www.python3statement.org/
+  - http://www.python3statement.org/
 2. GSoC updates
-  1. Travel grants
-  2. VI update from Maxime
-  3. RMHMC update from Bhargav
-  4. GP update from Bill:  
-    1. some posts here on speeding up gps https://bwengals.github.io/
+  - Travel grants
+  - VI update from Maxime
+  - RMHMC update from Bhargav
+  - GP update from Bill: https://bwengals.github.io/
 3. Setting up of discourse.pymc3.org
-  1. we can set up the discourse channel now - however we need to decide the name (future proofing basically): discourse.pymc3.com/discourse.pymc.com/discourse.pymc-dev.com
+  - we can set up the discourse channel now - however we need to decide the name (future proofing basically): discourse.pymc3.com/discourse.pymc.com/discourse.pymc-dev.com
 4. 3.1 release
 5. Example notebooks and scripts
 6. Docathon
