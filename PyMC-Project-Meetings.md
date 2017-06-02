@@ -17,9 +17,9 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe @ [http://appear.
 4. 3.1 release
 5. Example notebooks and scripts
 6. Docathon
-  1. Splitting API docs and modeling how-tos
-    1. Open source PyMC3 book? (long term)
-  2. Add sphinx gallery
+  - Splitting API docs and modeling how-tos
+    - Open source PyMC3 book? (long term)
+  - Add sphinx gallery
 7. NumFOCUS Summit
 
 
