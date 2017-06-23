@@ -16,7 +16,7 @@ This documents the recommended procedure for creating a new release of PyMC3. Ea
 
     ```bash
     python setup.py develop
-    nosetests pymc3/tests
+    pytest pymc3/tests
     ```
 
 1. Test that it installs with `pip`:
