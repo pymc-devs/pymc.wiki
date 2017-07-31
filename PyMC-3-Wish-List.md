@@ -50,4 +50,8 @@ MCMC methods do not scale well to large datasets. It will be important to start 
 
 ## Theano Extensions
 
-- Handle large scale data by extending Theano to Spark 
+- Handle large scale data by extending Theano to Spark
+
+## Variational inference
+
+- [Hierarchical Variational Models](https://arxiv.org/abs/1511.02386)
