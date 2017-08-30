@@ -1,5 +1,60 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe @ [http://appear.in/pymc](http://appear.in/pymc)
 
+# Meeting: Friday August 4, 2017 
+
+
+## Agenda
+1. Documentation
+  - Schedule next Docathon
+  - Reviewers of written docs
+      - poll discourse for help (split time between new docs and review)
+  - Decided on rst-format for new docs
+  - PyMC3 gallery
+    - Colin is going to try a thing in ~2wks if no one else does
+2. Google Summer of Code updates
+  1. Bill
+  2. Maxim
+    1. Upcoming Grouped VI API https://github.com/pymc-devs/pymc3/pull/2416
+    2. Hierarchical VI thoughts https://arxiv.org/abs/1511.02386
+3. Initialization defaults
+4. Courses and tutorials
+  1. DataCamp
+  2. NIPS 2018
+  3. PyData NY
+5. ICML Papers
+  1. There are a lot of good papers(https://sites.google.com/view/implicitmodels/accepted-papers):
+      1. Gradient Estimators for Implicit Models
+      2. Implicit Variational Inference with Kernel Density Ratio Fitting
+
+
+## Notes
+
+Potential docathon times
+
+- weekends
+- Late-august/early september
+
+New users for doc review
+
+reST vs notebooks for documentation
+colin will have a look at a gallery
+Continuum for benchmarking models
+
+GP
+
+- restructuring of GP codebase
+- accomodating several uses for a GP object
+
+VI
+
+- grouped VI for separating different parts of the model with different complexity
+
+Inirialization
+
+- general feeling that ADVI alone is not optimal for initialization
+- mass matrix initialization might be the way to go
+
+
 # Meeting 2017-06-02
 
 
