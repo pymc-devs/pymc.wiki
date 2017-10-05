@@ -51,3 +51,5 @@ This documents the recommended procedure for creating a new release of PyMC3. Ea
 
 1. Release on CondaForge
 
+    Update `meta.yml` information.
+
