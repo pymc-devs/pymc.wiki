@@ -1,7 +1,86 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe @ [http://appear.in/pymc](http://appear.in/pymc)
 
-# Meeting: Friday August 4, 2017 
+# Meeting Friday September 30, 2017 10Eastern/15GMT/16Europe 
 
+
+## Agenda
+1. Release 3.2
+  1. Feature freeze (already done?)
+  2. Making matplotlib optional (nearly ready?)
+  3. Put out release candidate, and then full release
+  4. Release notes: Chris + Thomas
+2. Patreon update
+  1. possible to support our slack channel upgrade
+3. Release notes
+  1. Add them to every medium to large sized pull-request
+  2. https://github.com/blog/2111-issue-and-pull-request-templates
+4. Docathon
+  1. Poll result of docathon
+  2. Travis auto-build update
+  3. Template for doc?
+5. Journal club
+  1. Friday, same time as lab meeting 10/6
+6. New backend
+  1. Static graph (Tensorflow)
+  2. Dynamic graph (PyTorch, MXNet, Chainer)
+  3. Others
+
+
+## Notes
+
+Create RC today
+
+- need what’s new section
+
+New Backend brain storm (RIP Theano 😞 https://groups.google.com/forum/m/#!topic/theano-dev/gCBAhE3Sb_8)
+
+- Tensorflow(Backed by Google)
+  Pros: 
+  - Strong support, large community
+  - Tensorboard for visualization
+  - parallel within graph execution that makes things fast
+  - Convenient deployment
+  Cons: 
+  - Slow? 
+  - Too many similar package already (e.g., Edward, ZhuSuan, Greta in R)
+  - Edward will be somewhat official as part of it?
+  Compiler for graphs in development: XLA. It is supposed to support memory optimisations and Op fusion when it's done.
+  Custom Ops can be written in python, but C++ ops require us to play games with that strange build system (written in java, and probably not going to end up in any linux packages)
+  Old experiment for using it as backend: https://gist.github.com/aseyboldt/1054cf6d6b871041914c601c1efa11ae
+
+
+- PyTorch(Backed by Facebook)
+  Pros: 
+  - Dynamic graph
+  - easy GPU acceleration
+  - seems to be growing fast and well supported.
+  - use of standard debugging tools
+  - Numpy-like syntax (probably easier for end-users)
+  - higher-order derivatives
+  Cons: 
+  - Not well suited for tricks we did in pymc3 (array_ordering)
+  
+
+
+  If we go for pytorch we should focus on variational inference for deep learning, it’s rather well suited. MCMC can be hard to implement because of pytorch design. 
+  If we ever wanted to do RL, seems like a dynamic graph would be the way to go.
+  Would require us to change how models are defined, because we rely on a static graph right now.
+  Not sure automatic graph optimisations are possible. There seems to be some work towards a tracing jit, but that seems to only eliminate runtime overhead right now (if I understand it correctly).
+
+
+- MXNet(Backed by Apache and Amazon)
+  Static and dynamic graphs. Does optimisations for static graphs using nnvm (which?)
+  Custom ops in python (similar to theano). C++ ops should be reasonably straight forward as well. Good control over memory locations of variables.
+  Good support for automatic parallelisation (I heard, haven't checked myself)
+  Small user group.
+
+
+(JLao): I think it is important to have fast compile times (which Theano actually improved over the years I felt), so a nn library with dynamic graph would probably faster at that end.
+
+General thoughts are that we already have a good tool for small models and MCMC, we can either try to recreate and extend it somewhere else or focus on things we can’t do with pymc3 (deep learning with large number of parameters). New backend should be deployable (theano is not).
+
+
+# Meeting: Friday August 4, 2017 
 
 ## Agenda
 1. Documentation
@@ -139,4 +218,3 @@ Inirialization
 - size/shape handling could use refactoring
 - Place to aggregate resources and tutorials
 - PyMC3 course at Harvard: [Check it out!](http://iacs-courses.seas.harvard.edu/courses/am207/)
-
