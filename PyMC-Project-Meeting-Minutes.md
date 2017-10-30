@@ -1,6 +1,6 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe @ [http://appear.in/pymc](http://appear.in/pymc)
 
-# Meeting Friday September 30, 2017 10Eastern/15GMT/16Europe 
+# Meeting Friday September 30, 2017 
 
 
 ## Agenda
