@@ -1,5 +1,17 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe @ [http://appear.in/pymc](http://appear.in/pymc)
 
+# Meeting Friday, November 3 2017
+
+## Agenda
+1. Patreon update
+2. Debriefing from NumFOCUS conference call
+    - Ideas for support targets
+    - Updates for Patreon page
+3. Next Docathon
+4. Next Journal club
+5. New backend experiments
+    - Updates on exploration of MXNet/TensorFlow/PyTorch
+
 # Meeting Friday September 30, 2017 
 
 
