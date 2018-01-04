@@ -1,5 +1,15 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe @ [http://appear.in/pymc](http://appear.in/pymc)
 
+# Meeting Friday, December 1 2017
+
+## Agenda
+1. New backend experiments
+    - Updates on exploration of MXNet/TensorFlow/PyTorch
+2. CSG and DEMC PRs
+3. GSoC ideas
+4. Next Journal club
+
+
 # Meeting Friday, November 3 2017
 
 ## Agenda
