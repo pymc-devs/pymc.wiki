@@ -24,13 +24,6 @@ This would take a lot of work, but may ultimately make modeling easier and compu
 * Chris Fonnesbeck
 
 
-## Convert sampling methods to pure Theano
-
-Theano is the computational backend for PyMC3. It allows us to specify models as a graph, via a series of expressions, and then compute across it. Currently, our sampling methods partially use calls to Python functions and data structures, and partially use Theano's machinery. We anticipate a significant performance improvement to PyMC3 if these methods can be ported completely to Theano.
-
-### Possible mentors:
-* Colin Carroll
-
 ## Implement Riemannian Manifold HMC
 
 The current state-of-the-art in gradient-based MCMC is the Hamiltonian Monte Carlo method, which uses gradient information about the model to improve sampling. A further generalization of this approach is Riemannian Manifold HMC, which improves the auto-tuning behavior of the NUTS algorithm and provides independent samples on extremely complex models [(Girolami and Calderhead, 2011)](http://onlinelibrary.wiley.com/doi/10.1111/j.1467-9868.2010.00765.x/abstract).
