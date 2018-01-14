@@ -43,6 +43,14 @@ We currently have custom code for various backends which store the sampler outpu
 * Adrian Seyboldt
 
 
+## Module for Approximate Bayesian computation (ABC)
+
+Most of the current sampling method in PyMC3 rely on the availability of log-likelihood function and ideally, its gradient. However, log-likelihood function is not always available, or sometimes it is available but expensive to evaluate. In these cases, Approximate Bayesian computation (ABC) could be a very powerful tool. We are planning to extend the current SMC sampler in PyMC3 into a full ABC module similar to [elfi](https://github.com/elfi-dev/elfi) or [pyABC](https://github.com/neuralyzer/pyabc). 
+
+### Possible mentors:
+* Junpeng Lao 
+* Osvaldo Martin
+
 ## Add better support for time-series models
 
 Time-series models are an important model class. We already have [several time-series distributions](https://github.com/pymc-devs/pymc3/blob/master/pymc3/distributions/timeseries.py) like AR1, GARCH1 and Gaussian Randomwalks. This project seeks to add other models like ARIMA and [Prophet](https://github.com/facebookincubator/prophet).
