@@ -9,34 +9,12 @@ Some applications, such as pharmacokinetic models and other compartment models, 
 ### Potential mentors:
 * Chris Fonnesbeck
 
-## Extend Variational Inference support
-
-Variational Inference algorithms have seen rapid advances and allow fitting of large-scale models to previously unattainable data set sizes. This is especially relevant for the field of [Bayesian Deep Learning](http://twiecki.github.io/blog/2016/06/01/bayesian-deep-learning/) which allows exploration of new architectures, like hierarchical deep nets, as well as providing uncertainty estimates of predictions and learned representations.
-
-### Potential mentors:
-* Taku Yoshioka
-* Thomas Wiecki
-
 ## Convert sampling methods to pure Theano
 
 Theano is the computational backend for PyMC3. It allows us to specify models as a graph, via a series of expressions, and then compute across it. Currently, our sampling methods partially use calls to Python functions and data structures, and partially use Theano's machinery. We anticipate a significant performance improvement to PyMC3 if these methods can be ported completely to Theano.
 
 ### Possible mentors:
 * Colin Carroll
-
-## Implement non-parametric Bayesian methods
-
-Bayesian non-parametric methods are a powerful set of tools that allow for probabilistic inference without conditioning on a particular functional form. We have recently incorporated Gaussian processes into the master branch, but there are several opportunities to improving and expanding this capacity:
-
-* implement Dirichlet processes
-* implement Polya tree mixtures
-* improve and automate Gaussian processes module
-
-Such methods would greatly improve the ability for PyMC3 to be used as a black-box probabilistic machine learning tool.
-
-### Possible mentors:
-* Austin Rochford
-* Thomas Wiecki
 
 ## Implement Riemannian Manifold HMC
 
@@ -61,14 +39,6 @@ This would take a lot of work, but may ultimately make modeling easier and compu
 * Thomas Wiecki
 * Chris Fonnesbeck
 
-## Add Stochastic Gradient HMC (SGHMC)
-
-On large data sets, HMC and NUTS can become very slow. One solution is to instead only compute gradients on sub-samples of the input data. https://arxiv.org/abs/1402.4102
-
-### Possible mentors:
-* Thomas Wiecki
-* Chris Fonnesbeck
-* John Salvatier
 
 ## Move backends to Blaze
 
