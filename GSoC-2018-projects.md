@@ -9,6 +9,21 @@ Some applications, such as pharmacokinetic models and other compartment models, 
 ### Potential mentors:
 * Chris Fonnesbeck
 
+## Alternative computational engines
+
+PyMC3 is based on Theano, and uses it for creating and computing the graph that comprises the probabilistic model. Given the discontinuation of support for Theano, we are exploring using alternative libraries for future major versions of PyMC:
+
+* PyTorch
+* TensorFlow
+* MXNet
+
+This would take a lot of work, but may ultimately make modeling easier and computing more efficient, and therefore is worth exploring.
+
+### Possible mentors:
+* Thomas Wiecki
+* Chris Fonnesbeck
+
+
 ## Convert sampling methods to pure Theano
 
 Theano is the computational backend for PyMC3. It allows us to specify models as a graph, via a series of expressions, and then compute across it. Currently, our sampling methods partially use calls to Python functions and data structures, and partially use Theano's machinery. We anticipate a significant performance improvement to PyMC3 if these methods can be ported completely to Theano.
@@ -22,22 +37,8 @@ The current state-of-the-art in gradient-based MCMC is the Hamiltonian Monte Car
 
 ### Possible mentors:
 * Chris Fonnesbeck
-* John Salvatier
 * Colin Carroll
 * Thomas Wiecki
-
-## Alternative computational engines
-
-PyMC3 is based on Theano, and uses it for creating and computing the graph that comprises the probabilistic model. There has been interest in looking at the feasibility of using alternative libraries to fit PyMC models:
-
-* PyTorch
-* TensorFlow
-
-This would take a lot of work, but may ultimately make modeling easier and computing more efficient, and therefore is worth exploring.
-
-### Possible mentors:
-* Thomas Wiecki
-* Chris Fonnesbeck
 
 
 ## Move backends to Blaze
@@ -46,6 +47,7 @@ We currently have custom code for various backends which store the sampler outpu
 
 ### Possible mentors:
 * Thomas Wiecki 
+
 
 ## Add better support for time-series models
 
