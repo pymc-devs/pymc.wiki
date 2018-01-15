@@ -45,3 +45,10 @@ Most of the current sampling method in PyMC3 rely on the availability of log-lik
 ## Add better support for time-series models
 
 Time-series models are an important model class. We already have [several time-series distributions](https://github.com/pymc-devs/pymc3/blob/master/pymc3/distributions/timeseries.py) like AR1, GARCH1 and Gaussian Randomwalks. This project seeks to add other models like ARIMA and [Prophet](https://github.com/facebookincubator/prophet).
+
+## Bayesian Nonparametrics
+
+It's [currently possible](http://docs.pymc.io/notebooks/dp_mix.html) to implement (truncated) Dirichlet processes in PyMC3, but the process is quite manual and involved.  This project would seek to add a (truncated) stick breaking process distribution to PyMC3, along with several flavors of Dirichlet processes based on it.
+
+### Possible mentors:
+* Austin Rochford
