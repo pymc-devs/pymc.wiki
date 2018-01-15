@@ -8,6 +8,7 @@ Some applications, such as pharmacokinetic models and other compartment models, 
 
 ### Potential mentors:
 * Chris Fonnesbeck
+* Osvaldo Martin
 
 ## Alternative computational engines
 
