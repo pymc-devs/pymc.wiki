@@ -1,5 +1,17 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe @ [http://appear.in/pymc](http://appear.in/pymc)
 
+# Meeting Friday January 5, 2018
+
+## Agenda
+1. 3.3 release
+    - Recent Travis build problem: TODO Ask Travis about failures, does money fix the problem?
+    - Theano 1.0
+2. PyMC4 backend updates
+3. Next docathon: schedule
+4. Next journal club: Colin on https://arxiv.org/pdf/1711.09268.pdf
+5. Invite Michael Osthege to slack
+
+
 # Meeting Friday, December 1 2017
 
 ## Agenda
