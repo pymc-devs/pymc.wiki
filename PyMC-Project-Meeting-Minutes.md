@@ -1,5 +1,36 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe @ [http://appear.in/pymc](http://appear.in/pymc)
 
+# Meeting Friday February 2
+
+
+## Agenda
+1. PyMC4 backend updates
+  1. Pyro
+  2. Tensorflow
+2. GSOC 2018
+3. Next docathon: schedule
+4. Next journal club
+  
+
+
+## Notes
+
+Pyro backend:
+
+- Junpeng’s prototype looks really good!
+- Tensorflow data in/out seems slow
+
+documentation:
+
+- Automate notebooks
+- “Getting Started” is a little academic
+- “Quickstart” is not that quick
+
+Other:
+
+- deprecate findMap?
+- don’t initialize NUTS with a point (Hessian computation is slow)
+
 # Meeting Friday January 5, 2018
 
 ## Agenda
