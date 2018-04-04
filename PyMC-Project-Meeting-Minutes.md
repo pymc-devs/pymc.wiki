@@ -1,5 +1,31 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe @ [http://appear.in/pymc](http://appear.in/pymc)
 
+
+# Meeting Friday March 2, 2018
+
+
+## Agenda
+1. PyMC4 backend updates
+  1. Theano is dead; long live Theano!
+2. WIP PR that need more discussion
+  a. logp-caching in Metropolis - might not be correct to do afterall, especially when compound step is involved
+  b. sample_prior (1pr or 2?) - to be discuss in slack
+3. GSOC 2018
+  1. Candidates - Osvaldo has 1 for sure, couple more have contacted us. For now we wait until we know how many slot we have
+  2. Projects
+4. PyMC3 Symposium/Meetup
+  1. date to be decide around April (next meeting)
+5. Next docathon: schedule
+  1. instead of a docathon, we invest some time to draft the two road maps instead over a period of time.
+6. Next journal club
+  1. discuss in slack
+  
+
+
+## Notes
+- Need to develop a project roadmap for both PyMC3 and PyMC4
+
+
 # Meeting Friday February 2
 
 
