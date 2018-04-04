@@ -6,7 +6,7 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe @ [http://appear.
 
 ## Agenda
 1. PyMC4 backend updates
-  1. Theano is dead; long live Theano!
+  - Theano is dead; long live Theano!
 2. WIP PR that need more discussion
   a. logp-caching in Metropolis - might not be correct to do afterall, especially when compound step is involved
   b. sample_prior (1pr or 2?) - to be discuss in slack
