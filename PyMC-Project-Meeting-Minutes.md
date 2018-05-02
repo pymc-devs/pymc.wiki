@@ -1,5 +1,27 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe @ [http://appear.in/pymc](http://appear.in/pymc)
 
+# Meeting Friday April 6, 2018
+
+## Agenda
+1. Plan a new release
+  - Remaining issues/PRs (Sample prior PR and Ordered transform PR could wait)
+  - Update docs
+2. PyMC4 backend updates
+  - Discussion of call with TensorFlow team
+  - Updates on Theano support
+3. GSOC 2018
+  - Candidate selection
+4. Project roadmaps
+5. Hackathon
+  - MAN AHL is organizing a Hackathon on April 21-22 (One of the organizer Slavi contacted us Junpeng, Thomas, Adrian, Peadar). I had a chat with him and said we can provide some online support (I cannot be there so are Thomas and Peadar, Adrian you interested?). Anybody has suggestion for good topics (docs/bugfixs/features)? 
+6. Next journal club
+
+## Notes
+- Rerun thomas’ ADVI documentation/blog
+- Like tensorflow - adrian close to working mxnet example
+- colin will put together a timeline with new backend, theano, versions, python3, etc.
+- timeseries work isn’t a clear enough proposal.  would be great to have timeseries support, though
+- someone else (adrian/colin?) should sign up to mentor GSOC backend project
 
 # Meeting Friday March 2, 2018
 
