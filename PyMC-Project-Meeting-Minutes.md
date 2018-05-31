@@ -1,6 +1,6 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe @ [http://appear.in/pymc](http://appear.in/pymc)
 
-# Meeting Friday April 6, 2018
+# Meeting Friday May 4, 2018
 
 ## Agenda
 1. PyMC4 TensorFlow backend
