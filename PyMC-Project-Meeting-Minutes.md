@@ -3,6 +3,43 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe @ [http://appear.
 # Meeting Friday April 6, 2018
 
 ## Agenda
+1. PyMC4 TensorFlow backend
+  1. Updates from TensorFlow team
+  2. Questions for TensorFlow team
+  3. Project roadmap (+PyMC Timeline )
+2. Travis CI housekeeping (someone just needs to do this eventually)
+3. GSOC 2018
+  1. Project statuses
+4. Version 3.5 planning
+  1. `Ordered`, `draw_values`, `sample_prior`, `ArviZ`(?)
+5. Next journal club
+
+## Notes
+- Consensus on TF this week
+  - Google (Rif) very keen, some funding for face-to-face travel 
+    - 1 North America (Mountain View?), 1 Europe
+    - 1 Fall, 1 Spring
+  - Get together roadmap
+    - We should inquire about NUTS
+  - Money for postdoc from Google? Plus protected time?
+  - Should ask some of Maxim’s questions from other doc
+- Outside communication w.r.t. Tensorflow
+  - Public announcement that we’re using Tensorflow?
+  - Public announcement on Theano support?
+  - Two roadmaps: PyMC3 is production ready, will be supported and developed for X years. PyMC4 highly experimental and exciting
+  - One blog post
+- Chris will click a button for Travis. Eventually.
+- New repo for pymc4 when needed, experimental code in pymc4-prototypes
+  - delete pymc4-prototypes when it is no longer useful?
+- `Ordered` done!
+- Rerun examples — add `check_model_point`, `ArviZ`, 
+- Deprecate plotting if arviz is working out
+- Journal club — maybe Augustina can present on ABC?  Two weeks from now?
+
+
+# Meeting Friday April 6, 2018
+
+## Agenda
 1. Plan a new release
   - Remaining issues/PRs (Sample prior PR and Ordered transform PR could wait)
   - Update docs
