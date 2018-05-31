@@ -4,14 +4,14 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe @ [http://appear.
 
 ## Agenda
 1. PyMC4 TensorFlow backend
-  * Updates from TensorFlow team
-  * Questions for TensorFlow team
-  *  Project roadmap (+PyMC Timeline )
+    * Updates from TensorFlow team
+    * Questions for TensorFlow team
+    *  Project roadmap (+PyMC Timeline )
 2. Travis CI housekeeping (someone just needs to do this eventually)
 3. GSOC 2018
-  * Project statuses
+    * Project statuses
 4. Version 3.5 planning
-  *`Ordered`, `draw_values`, `sample_prior`, `ArviZ`(?)
+    *`Ordered`, `draw_values`, `sample_prior`, `ArviZ`(?)
 5. Next journal club
 
 ## Notes
