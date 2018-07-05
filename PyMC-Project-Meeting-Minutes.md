@@ -1,5 +1,21 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe @ [http://appear.in/pymc](http://appear.in/pymc)
 
+# Meeting Friday June 1, 2018 
+
+
+## Agenda
+
+1. GSoC Project Updates
+    1. Agustina
+    2. Sharan
+    3. Bill
+2. Google collaboration updates
+3. ArviZ
+    1. xarray?
+4. Docathon
+5. Next journal club
+
+
 # Meeting Friday May 4, 2018
 
 ## Agenda
