@@ -6,11 +6,7 @@ This documents the recommended procedure for creating a new release of PyMC3. Ea
 
 1. Update `RELEASE-NOTES.md` with all important changes since the previous release.
 
-1. Increment the version number. This is currently located in three places:
-
-    * `setup.py`
-    * `pymc3\__init__.py`
-    * `docs\source\conf.py`
+1. Increment the version number. This is currently located in `pymc3\__init__.py`.
 
 1. Install for local development (with new version number), and run tests:
 
