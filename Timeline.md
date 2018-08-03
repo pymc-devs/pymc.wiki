@@ -4,7 +4,7 @@ This is extremely preliminary and very subject to change.  The goal here, as wit
 Currently (May 2018), we have no problem enthusiastically recommending PyMC3 for new projects, and plan to continue adding features.
 
 1. ~April 2018 - PyMC3 3.4~
-2. June 2018 - Confirm new target backend for PyMC4
+2. ~June 2018 - Confirm new target backend for PyMC4~
 3. August 2018 - PyMC3 3.5
     - This corresponds to end of GSoC 2018
     - Deprecate plotting, stats and diagnostics modules, switching to `arviz` 
