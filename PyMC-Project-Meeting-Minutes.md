@@ -1,4 +1,29 @@
-Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe @ [http://appear.in/pymc](http://appear.in/pymc)
+Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on Zoom.us
+
+# Meeting Friday July 6, 2018 
+
+## Agenda
+1. GSoC Project Updates (as availability permits)
+  1. Agustina
+  2. Sharan
+  3. Bill
+2. 3.4.2 release
+3. PyMC4 API next steps
+     a. TensorFlow backend updates
+4. ArviZ update
+5. Next journal club
+
+## Notes
+- PyMC4: Prepare for another Tensorflow Probability meeting
+  - clean up api proposal
+  - share blog post with api example
+  - ask graph question (every time the interceptor is used, the tensorflow graph gets larger)
+  - submit PR for half cauchy?
+  - make sure at least sharan and ferrine can be on call
+- Journal club:
+  - July 20?
+  - Yes, But Did it Work? Yao, Vehtari, Simpson, Gelman
+- Release in the next ~week
 
 # Meeting Friday June 1, 2018 
 
