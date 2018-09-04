@@ -4,9 +4,9 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](http
 
 ## Agenda
 1. GSoC Project Updates (as availability permits)
-  1. Agustina
-  2. Sharan
-  3. Bill
+  - Agustina
+  - Sharan
+  - Bill
 2. NumFOCUS summit
 3. ArviZ update
 4. Google TFP meeting debrief
