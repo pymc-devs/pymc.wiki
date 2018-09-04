@@ -1,5 +1,51 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](https://zoom.us/j/356640654)
 
+# Meeting Friday August 10, 2018
+
+## Agenda
+1. GSoC Project Updates (as availability permits)
+  1. Agustina
+  2. Sharan
+  3. Bill
+2. NumFOCUS summit
+3. ArviZ update
+4. Google TFP meeting debrief
+5. First face-to-face development meeting planning (what about vacations next year?🙂) 
+6. Next journal club
+
+
+## Notes
+1. GSoC updates:
+  a. Bill: cleaning up some (5!) PRs, fixing test suite to be more useful. CO2 example updated with input from climate scientist
+  b. Agustina: SMC-ABC is working, but brittle/hacky. Could be because SMC is changing underneath (PR is out now).  https://agustinaarroyuelo.github.io/jekyll/update/2018/08/08/final_evaluation.html
+  c. Sharan: PyMC4 meeting happened, `defun` could be very useful, and they probably understand our problem. https://github.com/sharanry/gsoc18 
+2. Google TFP meeting debrief
+  Engaged, willing to help
+  Still interested in eager vs. graph mode
+    - should we support both? 
+    - what do they prefer? 
+    - NUTS is only in eager mode, it seems
+    - If eager mode, what are the benefits over PyTorch
+      - Can we do NUTS in graph mode?
+  High overhead for calling, e.g. `logp` from python - “should only call it twice”
+3. NumFOCUS summit
+  1. End of September: either Austin or Colin might go.
+  2. Chris can forward email
+4. ArviZ update
+  1. Osvaldo is using it in a course this semester
+  2. Will be presentation in probprog on arviz
+  3. xarray might turn into a backend for pymc3
+  4. should deprecate plotting in a 3.5.x release
+5. Face to Face dev planning
+  1. Start planning on the fall - either mountain view or europe
+    1. Europe: Amsterdam or London might have hosts
+      1. Visa difficulties: amsterdam < london << USA
+      2. Will also have remote call in
+  b. Vanderbilt post-doc
+  c. Vacation meeting in Europe
+6. Journal club
+  1. 17 august to talk about variance networks (Maxim)
+
 # Meeting Friday July 6, 2018 
 
 ## Agenda
