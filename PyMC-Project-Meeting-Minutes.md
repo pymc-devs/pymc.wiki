@@ -1,5 +1,53 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](https://zoom.us/j/356640654)
 
+# Friday September 7, 2018
+
+## Agenda
+1. NumFOCUS summit
+2. AWS resource needs (infrastructure budget)
+  - NumFOCUS announcement
+3. First face-to-face development meeting planning 
+4. Arviz update and PyMC3 plotting deprecation road map
+5. PyMC4 development updates
+6. Type annotations 
+  - See https://github.com/pymc-devs/pymc3/pull/3181, the PR author rpgoldman@ contacted me some time ago on discourse about adding type checking to pymc3. He has a WIP branch (he said: “Note that I’m not putting type hints into pymc3 source code right now. Instead, I am providing type stubs so that programmers who call into PyMC3 can have their code type-checked.”) https://github.com/rpgoldman/pymc3/commits/type-stubs)
+7. Next journal club
+
+
+## Notes
+
+AWS needs:
+
+- running notebook suite
+- AWS specific or not?
+- Enterprise TravisCI
+- Benchmarking (add to airspeed velocity suite to directly compare GPU vs CPU on some tasks?)
+
+Face to Face meeting:
+
+- Firstish week of December
+  - 1 day of “developer sprint”
+  - 1/2 day of community workshop
+  - 1/2 day of conference style setting
+- “PyMC Developer Summit”, perhaps
+- Second in spring in North America (probably Mtn View, maybe Boston)
+
+Release plan
+
+- 3.6 release that is Py3-only and supports Arviz plotting
+
+Type Annotations
+
+- Start in 2019
+- Helps new developers get into the code base
+- Also helps users who are using the right tooling use pymc3
+- Go iteratively, not all at once
+
+Journal Club
+
+- Let’s do a poll to not leave someone alone again 😞 
+
+
 # Meeting Friday August 10, 2018
 
 ## Agenda
