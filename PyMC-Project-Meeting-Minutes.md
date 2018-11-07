@@ -1,5 +1,55 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](https://zoom.us/j/356640654)
 
+# Friday October 5, 2018 
+
+## Agenda
+
+1. NumFOCUS summit debriefing
+  - roadmap
+  - governance
+  - infrastructure
+  - culture/CoC
+  - fund-raising 
+2. Tensorflow backend for PyMC4
+  - Dustin and TFP
+    - Key question: how tight integration of interceptor in TFP?
+  - Face-to-face development meeting
+3. Arviz update and PyMC3 plotting deprecation road map
+4. Let’s get a proper website around here
+5. Next journal club
+  1. Hamiltonian Descent Methods (https://arxiv.org/abs/1809.05042)
+  2. Semi-implicit variational inference (https://arxiv.org/abs/1805.11183)
+
+
+## Notes
+
+1. Next journal club 
+  - Hamiltonian Descent Methods — seems too heavy
+  - Semi-implicit variational inference — softly planned in 2 weeks
+2. NumFOCUS summit debrief
+  - Mo money mo problems
+  - Should roadmaps have dates? 
+    - Misplaced expectations vs. estimates to work towards
+    - Start doing quick review at lab meeting
+    - PyMC4 roadmap should exist? (punt to later)
+  - Infrastructure desires
+    - Paying for CI or moving to Azure pipelines would save a lot of build time, but take upfront investment. Perhaps we can advertise (on the roadmap?!) that this is a task we’d like help with, and could support with a subscription to some CI service.
+    - Upgrade slack? or some other real-time discussion method?
+  - From Eric Schles at microsoft: “I meant to ask if you wanted funding things too?  I know some folks in boston that could be helpful.  Feel free to follow up over email - ericschles@gmail.com”
+3. In person meeting for PyMC4
+  1. Dustin not with TfP team, but still at google.
+    1. going to try to develop edward2 as an independent project with more control
+    2. tfp team is more focused on internal use - distributions, for example. dustin is interested in bayesian inference.
+    3. Sounds more interesting to follow edward2 along?
+    4. Should have more regular meetings with TfP team - can we ask for a roadmap for edward2 and tfp?
+    5. Another approach is to build stuff, using tensorflow probablility as an open source library, and not worrying about co-operating with the developing ecosystem (note: we are not obligated to work with google, nor does anyone work for google)
+4. New documentation
+  1. 99 designs has been good in the past - can get logos, css, color stuff
+    1. don’t want it to look like a template
+  2.  squarespace etc might be cool. 
+  3. Stan has merch on theirs!
+
+
 # Friday September 7, 2018
 
 ## Agenda
