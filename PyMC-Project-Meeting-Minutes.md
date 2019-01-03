@@ -1,5 +1,9 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](https://zoom.us/j/356640654)
 
+# December 2018
+
+**No meeting**
+
 # Friday November 9, 2018 
 
 ## Agenda
