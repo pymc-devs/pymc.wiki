@@ -21,18 +21,18 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](http
 ## Notes
 1. cut small release, start adding `.dev` to end of master version
 2. Invite luciano to slack at least to discuss the PR 
-  1. seems to be a preference to merge soon, since it does fix the problem
-  2. `draw_values` is doing a few jobs, which leads to problems like this and makes `.random` slow
-  3. we might do a refactor to address that after
-  4. some question about adding then removing a requirement
+  - seems to be a preference to merge soon, since it does fix the problem
+  - draw_values` is doing a few jobs, which leads to problems like this and makes `.random` slow
+  - we might do a refactor to address that after
+  - some question about adding then removing a requirement
 3. Check out design docs for PyMC4
-  1. Think about how much time designing vs coding
-  2. We are probably using tensorflow 2 instead of tf1
+  - Think about how much time designing vs coding
+  - We are probably using tensorflow 2 instead of tf1
 4. ArviZ seems like it could have wrappers mapping or make a strong API change
-  1. Let’s make a PR for `traceplot` after the next release and talk it over there.
+  - Let’s make a PR for `traceplot` after the next release and talk it over there.
 5. New website prototype will get pushed later today to a branch
-  1. Sphinx is a little hard to work with for “nice” design (need to hack both sphinx and docutils to really do that)
-  2. Possibly have a static site that links into a sphinx-generated site?
+  - Sphinx is a little hard to work with for “nice” design (need to hack both sphinx and docutils to really do that)
+  - Possibly have a static site that links into a sphinx-generated site?
 6. Journal club: a tensorflow/edward paper?
 
 # Friday October 5, 2018 
