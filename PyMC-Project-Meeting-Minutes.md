@@ -1,5 +1,40 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](https://zoom.us/j/356640654)
 
+# Friday November 9, 2018 
+
+## Agenda
+1. Cut a new release
+  - Readme and docs need updated
+  - Deployment stuff on conda-forge
+2. What to do about random draws https://github.com/pymc-devs/pymc3/pull/3214
+  1. Invite Luciano to dev summit?
+3. PyMC4 Developers Summit
+  - agenda
+  - logistics
+  - tensorflow materials
+4. ArviZ update and PyMC3 plotting deprecation road map
+5. PyMC website
+6. Next journal club
+  1. Hamiltonian Descent Methods (https://arxiv.org/abs/1809.05042)
+  2. Semi-implicit variational inference (https://arxiv.org/abs/1805.11183)
+
+## Notes
+1. cut small release, start adding `.dev` to end of master version
+2. Invite luciano to slack at least to discuss the PR 
+  1. seems to be a preference to merge soon, since it does fix the problem
+  2. `draw_values` is doing a few jobs, which leads to problems like this and makes `.random` slow
+  3. we might do a refactor to address that after
+  4. some question about adding then removing a requirement
+3. Check out design docs for PyMC4
+  1. Think about how much time designing vs coding
+  2. We are probably using tensorflow 2 instead of tf1
+4. ArviZ seems like it could have wrappers mapping or make a strong API change
+  1. Let’s make a PR for `traceplot` after the next release and talk it over there.
+5. New website prototype will get pushed later today to a branch
+  1. Sphinx is a little hard to work with for “nice” design (need to hack both sphinx and docutils to really do that)
+  2. Possibly have a static site that links into a sphinx-generated site?
+6. Journal club: a tensorflow/edward paper?
+
 # Friday October 5, 2018 
 
 ## Agenda
