@@ -11,7 +11,7 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](http
   - Readme and docs need updated
   - Deployment stuff on conda-forge
 2. What to do about random draws https://github.com/pymc-devs/pymc3/pull/3214
-  1. Invite Luciano to dev summit?
+  - Invite Luciano to dev summit?
 3. PyMC4 Developers Summit
   - agenda
   - logistics
@@ -19,8 +19,8 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](http
 4. ArviZ update and PyMC3 plotting deprecation road map
 5. PyMC website
 6. Next journal club
-  1. Hamiltonian Descent Methods (https://arxiv.org/abs/1809.05042)
-  2. Semi-implicit variational inference (https://arxiv.org/abs/1805.11183)
+  - Hamiltonian Descent Methods (https://arxiv.org/abs/1809.05042)
+  - Semi-implicit variational inference (https://arxiv.org/abs/1805.11183)
 
 ## Notes
 1. cut small release, start adding `.dev` to end of master version
