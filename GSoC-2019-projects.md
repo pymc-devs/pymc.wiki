@@ -16,16 +16,8 @@ Some applications, such as pharmacokinetic models and other compartment models, 
 
 ### Potential mentors:
 * Chris Fonnesbeck
-* Osvaldo Martin
 * Michael Osthege
 
-## Module for Approximate Bayesian computation (ABC)
-
-Most of the current sampling method in PyMC3 rely on the availability of log-likelihood function and ideally, its gradient. However, log-likelihood function is not always available, or sometimes it is available but expensive to evaluate. In these cases, Approximate Bayesian computation (ABC) could be a very powerful tool. We are planning to extend the current SMC sampler in PyMC3 into a full ABC module similar to [elfi](https://github.com/elfi-dev/elfi) or [pyABC](https://github.com/neuralyzer/pyabc). 
-
-### Potential mentors:
-* Junpeng Lao 
-* Osvaldo Martin
 
 ## Add better support for time-series models
 
