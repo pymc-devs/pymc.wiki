@@ -61,10 +61,3 @@ It's [currently possible](http://docs.pymc.io/notebooks/dp_mix.html) to implemen
 ### Potential mentors:
 * Austin Rochford
 
-## webmc3
-
-[webmc3](https://github.com/AustinRochford/webmc3) is web interface for exploring PyMC3 traces, inspired by [ShinyStan](https://github.com/stan-dev/shinystan) and built with [Dash](https://github.com/plotly/dash).  This project would add many more visualizations, sampling diagnostics, and possible model comparisons to webmc3.  In addition, the project could involve improving webmc3's layout and design.
-
-### Potential mentors:
-* Austin Rochford
-
