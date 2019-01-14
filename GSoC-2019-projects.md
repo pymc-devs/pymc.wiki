@@ -37,3 +37,14 @@ It's [currently possible](http://docs.pymc.io/notebooks/dp_mix.html) to implemen
 ### Potential mentors:
 * Austin Rochford
 
+## PyMC3 Random Variable Reimplementation and Symbolic Computation
+
+By converting existing PyMC3 random variables to Theano `Op`s, it becomes possible to perform more elaborate symbolic mathematics on models using Theano Optimizations.  These manipulations include
+- sophisticated and automatic determination of applicable samplers and optimization methods (e.g. MAP)
+- parameter expansions that improve the condition of sampling and optimization problems
+- generalized Gibbs(-within-*) and slice-sampling reformulations of models through scale mixture reformulations
+
+Furthermore, a number of symbolic tensor shape issues can be resolved in the context of these changes, along with a major extension and simplification of random variable and model sampling.
+
+### Potential mentors:
+* Brandon Willard
