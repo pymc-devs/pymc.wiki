@@ -8,6 +8,10 @@ PyMC3 is based on Theano, and uses it for creating and computing the graph that 
 
 TFP's focus is to provide a strong foundation upon which flexible statistical models for inference and prediction can be constructed from the ground up. However its focus is not to provide a high-level API which makes construction and fitting of common classes of models easy for applied users. Thus, the main goal for PyMC4 is to become a high-level interface for TFP that focuses on usability and high-level model specification and inference. Leveraging TFP will have many benefits for our developers and users alike. TensorFlow is widely supported and is a _de facto_ industry standard, making it a viable long-term solution for supporting computation for PyMC. With TFP, we can stand on the shoulders of giants and benefit from the work being done to build a highly performant and scalable statistical package with out-of-the-box support for GPUs and TPUs, as well as state-of-the-art inference algorithms including Markov Chain Monte Carlo and variational inference.
 
+### Potential mentors
+* ???
+* ???
+
 ## Bayesian Additive Regression Trees
 
 Bayesian Additive Regression Trees (BART) is a Bayesian nonparametric approach to estimating functions using regression trees. A BART model consist on a sum of regression trees with (homoskedastic) normal additive noise. Regression trees are defined by recursively partitioning the input space, and defining a local model in each resulting region of input space in order to approximate some unknown function. BARTs are useful and flexible model to capture interactions and non-linearities and have been proved useful tools for variable selection.
