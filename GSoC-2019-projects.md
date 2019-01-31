@@ -26,7 +26,11 @@ Some applications, such as pharmacokinetic models and other compartment models, 
 
 ## Replace backends with xarray
 
-We currently have various different backends. ArviZ uses xarray so we should convert our internal backend to xarray as well.
+We currently have various different backends. [ArviZ](https://arviz-devs.github.io/arviz/notebooks/XarrayforArviZ.html) uses xarray so we should convert our internal backend to xarray as well.
+
+### Potential mentors:
+* ???
+* ???
 
 ## Add better support for time-series models
 
