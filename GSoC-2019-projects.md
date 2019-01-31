@@ -54,6 +54,8 @@ Time-series models are an important model class. We already have [several time-s
 
 ## Dirichlet processes
 
+Dirichlet processes are an infinite-dimensional generalization of the Dirichlet distributions
+that can be used to set priors on unknown distributions. This can be useful, for example to build infinite component mixture models.
 It's [currently possible](http://docs.pymc.io/notebooks/dp_mix.html) to implement (truncated) Dirichlet processes in PyMC3, but the process is quite manual and involved.  This project would seek to add a (truncated) stick-breaking process distribution to PyMC3, along with several flavours of Dirichlet processes based on it.
 
 ### Potential mentors:
