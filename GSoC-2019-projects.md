@@ -1,8 +1,16 @@
 ## Getting started
 
-New contributors should first read the [developer](https://docs.pymc.io/developer_guide.html#model-context-and-random-variable) guiude and learn the basic of [Theano](http://deeplearning.net/software/theano/). Also they should read through some of the [examples](http://pymc-devs.github.io/pymc3/examples.html) in the [PyMC3 docs](http://pymc-devs.github.io/pymc3/). Before tackling a bigger project it is a good idea to start with some beginner friendly issues which can be found [here](https://github.com/pymc-devs/pymc3/labels/beginner_friendly). 
+New contributors should first read the [developer](https://docs.pymc.io/developer_guide.html#model-context-and-random-variable) guiude and learn the basic of [Theano](http://deeplearning.net/software/theano/). Also they should read through some of the [examples](http://pymc-devs.github.io/pymc3/examples.html) in the [PyMC3 docs](http://pymc-devs.github.io/pymc3/). Before tackling a bigger project it is a good idea to start with some beginner friendly issues which can be found [here](https://github.com/pymc-devs/pymc3/labels/beginner_friendly).
 
-## Help in creating the upcoming PyMC4 based on Tensorflow Probability.
+# Projects
+
+* [Help in creating the upcoming PyMC4 based on Tensorflow Probability](https://github.com/pymc-devs/pymc3/wiki/GSoC-2019-projects#help-in-creating-the-upcoming-pymc4-based-on-tensorflow-probability)
+* [Bayesian Additive Regression Trees](https://github.com/pymc-devs/pymc3/wiki/GSoC-2019-projects#bayesian-additive-regression-trees)
+* [ODE solvers](https://github.com/pymc-devs/pymc3/wiki/GSoC-2019-projects#ode-solvers)
+* [Replace backends with xarray](https://github.com/pymc-devs/pymc3/wiki/GSoC-2019-projects#replace-backends-with-xarray)
+* [Add better support for time-series models](https://github.com/pymc-devs/pymc3/wiki/GSoC-2019-projects#add-better-support-for-time-series-models)
+* [Dirichlet processes](https://github.com/pymc-devs/pymc3/wiki/GSoC-2019-projects#dirichlet-processes)
+* [Random variable reimplementation and symbolic computation](https://github.com/pymc-devs/pymc3/wiki/GSoC-2019-projects#random-variable-reimplementation-and-symbolic-computation)
 
 PyMC3 is based on Theano, and uses it for creating and computing the graph that comprises the probabilistic model. Given the discontinuation of support for Theano, we are moving to TensorFlow Probability (TFP), a library for probabilistic reasoning and statistical analysis in TensorFlow.
 
@@ -40,14 +48,18 @@ We currently have various different backends. [ArviZ](https://arviz-devs.github.
 
 Time-series models are an important model class. We already have [several time-series distributions](https://github.com/pymc-devs/pymc3/blob/master/pymc3/distributions/timeseries.py) like AR1, GARCH1 and Gaussian Random walks. This project seeks to add other models like ARIMA and [Prophet](https://github.com/facebookincubator/prophet).
 
-## Bayesian Nonparametrics
+### Potential mentors
+* ???
+* ???
+
+## Dirichlet processes
 
 It's [currently possible](http://docs.pymc.io/notebooks/dp_mix.html) to implement (truncated) Dirichlet processes in PyMC3, but the process is quite manual and involved.  This project would seek to add a (truncated) stick-breaking process distribution to PyMC3, along with several flavours of Dirichlet processes based on it.
 
 ### Potential mentors:
 * Austin Rochford
 
-## PyMC3 Random Variable Reimplementation and Symbolic Computation
+## Random variable reimplementation and symbolic computation
 
 By converting existing PyMC3 random variables to Theano `Op`s, it becomes possible to perform more elaborate symbolic mathematics on models using Theano Optimizations.  These manipulations include
 - sophisticated and automatic determination of applicable samplers and optimization methods (e.g. MAP)
