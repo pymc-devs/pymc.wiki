@@ -1,5 +1,46 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](https://zoom.us/j/356640654)
 
+PyMC3 Lab Meeting
+
+# Friday January 4, 2019
+
+## Agenda
+1. PyMC4 Development
+  - tf 2.0
+2. PyMC3 formatting standards
+  - Adopting new standards
+  - Add section to contributor’s guide?
+3. ArviZ update 
+4. PyMC website update
+5. Greek symbol kwargs
+6. GSoC projects
+7. Next journal club
+
+## Notes
+
+1. Add tf-2.0 to requirements.txt
+  - where is tf-2.0 being published from? where’s the source code?
+    - It might be here, which looks like it is internal google code…
+  - GSoC — should update wiki with new ideas and keep older good ideas
+2. Create document outlining the case for/against using Black for formatting
+3. ArviZ should implement
+  - probably use aliases (`traceplot = az.plot_trace`)
+  - good that numba is optional in arviz so it isn’t pulled in as a dependency
+4. Website looks good!
+5. Greek symbols
+  - Attending members mostly think nothing is wrong with it
+  - View of “this is confusing for beginners was presented”
+  - It can be viewed as “an Easter egg”
+6. GSOC 
+  - https://github.com/pymc-devs/pymc3/wiki/GSoC-2018-projects
+  - Start submitting applications to Google Jan 15
+  - Start thinking about projects (Feb 26 get decisions)
+  - Brandon Willard had some symbolic computation thoughts for PyMC3/PyMC4
+7. Next journal club
+  - https://arxiv.org/abs/1806.07366 ← “Neural Ordinary Differential Equations”
+  - https://arxiv.org/abs/1812.11592 ← “A Geometric Theory of Higher-Order Automatic Differentiation” 🔥 (two parts? next friday, same time for a ~30min “Differential Geometry 101”)
+
+
 # December 2018
 
 **No meeting**
