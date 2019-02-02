@@ -22,6 +22,7 @@ TFP's focus is to provide a strong foundation upon which flexible statistical mo
 * Thomas Wiecki
 * Junpeng Lao
 * Colin Carroll
+* Maxim Kochurov
 
 ## Bayesian Additive Regression Trees
 
@@ -37,6 +38,7 @@ Some applications, such as pharmacokinetic models and other compartment models, 
 
 ### Potential mentors:
 * Chris Fonnesbeck
+* Maxim Kochurov
 * Michael Osthege
 
 ## Replace backends with xarray
@@ -63,6 +65,7 @@ It's [currently possible](http://docs.pymc.io/notebooks/dp_mix.html) to implemen
 
 ### Potential mentors:
 * Austin Rochford
+* Maxim Kochurov
 
 ## Random variable reimplementation and symbolic computation
 
