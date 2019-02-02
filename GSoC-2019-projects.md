@@ -18,8 +18,10 @@ PyMC3 is based on Theano, and uses it for creating and computing the graph that 
 TFP's focus is to provide a strong foundation upon which flexible statistical models for inference and prediction can be constructed from the ground up. However its focus is not to provide a high-level API which makes construction and fitting of common classes of models easy for applied users. Thus, the main goal for PyMC4 is to become a high-level interface for TFP that focuses on usability and high-level model specification and inference. Leveraging TFP will have many benefits for our developers and users alike. TensorFlow is widely supported and is a _de facto_ industry standard, making it a viable long-term solution for supporting computation for PyMC. With TFP, we can stand on the shoulders of giants and benefit from the work being done to build a highly performant and scalable statistical package with out-of-the-box support for GPUs and TPUs, as well as state-of-the-art inference algorithms including Markov Chain Monte Carlo and variational inference.
 
 ### Potential mentors
-* ???
-* ???
+* Chris Fonnesbeck
+* Thomas Wickie
+* Junpeng Lao
+* Colin Carroll
 
 ## Bayesian Additive Regression Trees
 
@@ -42,16 +44,16 @@ Some applications, such as pharmacokinetic models and other compartment models, 
 We currently have various different backends. [ArviZ](https://arviz-devs.github.io/arviz/notebooks/XarrayforArviZ.html) uses xarray so we should convert our internal backend to xarray as well.
 
 ### Potential mentors:
-* ???
-* ???
+* Colin Carroll
+* Ravin Kumar
 
 ## Add better support for time-series models
 
 Time-series models are an important model class. We already have [several time-series distributions](https://github.com/pymc-devs/pymc3/blob/master/pymc3/distributions/timeseries.py) like AR1, GARCH1 and Gaussian Random walks. This project seeks to add other models like ARIMA and [Prophet](https://github.com/facebookincubator/prophet).
 
 ### Potential mentors
-* ???
-* ???
+* Ravin Kumar
+* Thomas Wickie
 
 ## Dirichlet processes
 
