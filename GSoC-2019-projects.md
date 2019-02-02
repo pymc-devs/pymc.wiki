@@ -19,7 +19,7 @@ TFP's focus is to provide a strong foundation upon which flexible statistical mo
 
 ### Potential mentors
 * Chris Fonnesbeck
-* Thomas Wickie
+* Thomas Wiecki
 * Junpeng Lao
 * Colin Carroll
 
@@ -53,7 +53,7 @@ Time-series models are an important model class. We already have [several time-s
 
 ### Potential mentors
 * Ravin Kumar
-* Thomas Wickie
+* Thomas Wiecki
 
 ## Dirichlet processes
 
