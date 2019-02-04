@@ -56,6 +56,8 @@ Time-series models are an important model class. We already have [several time-s
 ### Potential mentors
 * Ravin Kumar
 * Thomas Wiecki
+* Brandon Willard
+
 
 ## Dirichlet processes
 
