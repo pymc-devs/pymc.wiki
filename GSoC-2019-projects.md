@@ -1,6 +1,6 @@
 ## Getting started
 
-New contributors should first read the [developer](https://docs.pymc.io/developer_guide.html#model-context-and-random-variable) guiude and learn the basic of [Theano](http://deeplearning.net/software/theano/). Also they should read through some of the [examples](http://pymc-devs.github.io/pymc3/examples.html) in the [PyMC3 docs](http://pymc-devs.github.io/pymc3/). Before tackling a bigger project it is a good idea to start with some beginner friendly issues which can be found [here](https://github.com/pymc-devs/pymc3/labels/beginner_friendly).
+New contributors should first read the [developer](https://docs.pymc.io/developer_guide.html#model-context-and-random-variable) guide and learn the basic of [Theano](http://deeplearning.net/software/theano/). Also they should read through some of the [examples](http://pymc-devs.github.io/pymc3/examples.html) in the [PyMC3 docs](http://pymc-devs.github.io/pymc3/). Before tackling a bigger project it is a good idea to start with some beginner friendly issues which can be found [here](https://github.com/pymc-devs/pymc3/labels/beginner_friendly).
 
 # Projects
 
