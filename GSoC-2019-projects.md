@@ -71,12 +71,17 @@ It's [currently possible](http://docs.pymc.io/notebooks/dp_mix.html) to implemen
 
 ## Random variable reimplementation and symbolic computation
 
-By converting existing PyMC3 random variables to Theano `Op`s, it becomes possible to perform more elaborate symbolic mathematics on models using Theano Optimizations.  These manipulations include
-- sophisticated and automatic determination of applicable samplers and optimization methods (e.g. MAP)
+By converting existing PyMC3 random variables to Theano `Op`s, it becomes possible to perform more elaborate symbolic mathematics on models using Theano's optimization framework.  These manipulations include
+- sophisticated and automatic determination of applicable samplers and optimization methods (e.g. better sampler choices and MAP methods)
 - parameter expansions that improve the condition of sampling and optimization problems
-- generalized Gibbs(-within-*) and slice-sampling reformulations of models through scale mixture reformulations
+- generalized Gibbs(-within-*) and slice-sampling reformulations of models through scale mixture decompositions
 
 Furthermore, a number of symbolic tensor shape issues can be resolved in the context of these changes, along with a major extension and simplification of random variable and model sampling.
+
+Symbolic computation in PyMC3&mdash;using said random variable `Op`s&mdash;is currently underway in [`symbolic-pymc`](https://github.com/pymc-devs/symbolic-pymc).  This project would involve integrating elements from `symbolic-pymc` into PyMC3.
+
+Likewise, alpha-stage work is needed to help support symbolic computation in PyMC4/TensorFlow.
+
 
 ### Potential mentors:
 * Brandon Willard
