@@ -36,7 +36,20 @@ Bayesian Additive Regression Trees (BART) is a Bayesian nonparametric approach t
 
 ## ODE solvers
 
-Some applications, such as pharmacokinetic models and other compartment models, involve specifying and solving a set of ordinary differential equations. Such models would be greatly facilitated by the addition of an ODE solver to PyMC3.
+Some applications, such as pharmacokinetic models and other compartment models, involve specifying
+ and solving a set of ordinary differential equations. Such models would be greatly facilitated by
+ the addition of an ODE solver to PyMC3.
+
+The challenge lies in the implementation of one or more custom Theano `Op`s that perform not only
+ a fast forward-simulation of a user-specified ODE system, but also compute gradients.
+
+A variety of approaches can be taken to compute gradients ([see this thread](https://discourse.pymc.io/t/information-regarding-gsoc-2019/2319/3))
+ and this project seeks to implement and compare them with respect to performance and robustness.
+
+We care deeply about PyMC3's API and want to make ODE-methods easy to use with real-world
+ scenarios. For example, they should support situations where not all variables are observed at all
+ time-points. With the famous [Lotka-Volterra](https://en.wikipedia.org/wiki/Lotka%E2%80%93Volterra_equations)
+ model this happens when one has data for the number of predators, but not for the number of prey in a particular year.
 
 ### Potential mentors:
 * Chris Fonnesbeck
