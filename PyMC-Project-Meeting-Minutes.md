@@ -1,5 +1,56 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](https://zoom.us/j/356640654)
 
+# March 2019
+
+## Agenda
+1. Spring Developer Summit
+  - Location (if it is in Zurich junpenglao can host)
+  - Dates
+2. GSoC 2019
+  - Potential Students (see notes below)
+  - Add yourself to the list of mentors https://goo.gl/forms/JUsVA910ED08hiip1
+3. PyMC4 Development Updates
+4. Next journal club
+5. Paying for Slack? Yes!
+6. Nightly builds for pymc3
+7. Tensorflow Dev Summit
+  - Any burning questions?
+  - Would attendance be helpful?
+
+
+Notes
+- Meeting 
+  - Let’s figure out if London or Montreal is preferred?
+    - Zurich? Maybe not…
+  - Should do more video calls with google before then
+    - New Stan compiler is doing an “open weekly standup”, which google could choose to attend
+      - Colin might aim at helping with this starting mid-march
+- GSoC 2019
+- https://github.com/numfocus/gsoc/blob/master/2019/ideas-list.md
+- Potential Students
+  1. +GSoC 2019 student list 
+- PyMC4 progress
+  - Need to hook the `tfp` inference up to models
+    - Can also hook `pymc3` samplers up to `pymc4` models, looks at the slowdown
+  - 2 nice PRs: one to auto-transform variables, another to rename parameters of distributions.
+    - Eric will make a last change to the parameter renaming, and then we can merge
+    - Transform has a tiny bit of work, then should go in
+  - https://github.com/pymc-devs/pymc4/issues/84 Functional API by writing a Class as model
+  - AST parsing: Agreement in principle to test it out on PyMC4 with it being off by default
+
+Tensorflow Developer Summit
+
+- No burning questions for Tensorflow devs in general for TF Summit
+- TF devs are all busy porting code from Tensorflor 1 to Tensorflow 2. Guidelines of docs of good Tensorflow 2 code
+- We should probably care about writing for tensorflow 2 instead of tensorflow 1.
+- Maybe something on graph editing?
+
+- New release?
+  - Lots of nice shape stuff
+  - Give it a few days for `arviz` PR
+  - Maybe next week or two 
+
+
 # February 2019
 
 **No meeting**
