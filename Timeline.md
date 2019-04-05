@@ -5,9 +5,9 @@ Currently (May 2018), we have no problem enthusiastically recommending PyMC3 for
 
 1. ~April 2018 - PyMC3 3.4~
 2. ~June 2018 - Confirm new target backend for PyMC4~
-3. November 2018 - PyMC3 3.5.1
-    - Deprecate plotting, stats and diagnostics modules, switching to `arviz` 
-4. November 2018 - Theano support ends
+3. ~November 2018 - PyMC3 3.5.1~
+    ~- Deprecate plotting, stats and diagnostics modules, switching to `arviz`~
+4. ~November 2018 - Theano support ends~
 5. PyMC4 alpha
     - Python 3 only
     - Tensorflow backend
