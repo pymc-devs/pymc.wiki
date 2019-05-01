@@ -1,5 +1,34 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](https://zoom.us/j/356640654)
 
+# April 5, 2019
+
+## Agenda
+1. Spring Developer Summit
+    - Confirmed dates May 28-29, Montreal
+    - Prep calls
+        - First call agenda
+    - Review TF2 architecture before Montreal please!
+        - Look at `Sample` vs `Independent`, in particular
+2. GSoC 2019
+    * Potential students (and mentors)
+    * Application deadline (timeline I think there’s a separate NumFOCUS deadline)
+    * Evaluation rubric
+3. PyMC4 Development Updates
+    - Junpeng and Josh prototype
+4. Talks and conferences
+    - Austin 19th? in NYC
+    - Quansight webinar today
+    - Eric @ PyCon
+    - Ravin, Colin and Eric @ SciPy
+    - Junpeng will be in MTV for 2 weeks early May if there is anybody around
+5. Next journal club
+    - Brandon(?)
+
+## Notes
+- Let’s make sure we can still edit proposals after the 9th (when applications are due)
+- if so, let’s have a meeting then, and figure out a first pass of students to give thorough feedback to
+- We can have a “canned response” until then
+
 # March 2019
 
 ## Agenda
