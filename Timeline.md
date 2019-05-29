@@ -15,8 +15,8 @@ Currently (May 2018), we have no problem enthusiastically recommending PyMC3 for
       - There is an API that allows models to be specified, 
       - NUTS usually works
       - Inference plays well with diagnostics (`arviz`) This probably means dict of numpy arrays or pandas dataframe.
-6. PyMC3 3.6
-    - Remove plotting, stats and diagnostics modules in favor of `arviz`
+6. ~PyMC3 3.6~
+    - ~Remove plotting, stats and diagnostics modules in favor of `arviz`~
 7. PyMC4 beta
     - "beta" means:
       - API is pretty settled
