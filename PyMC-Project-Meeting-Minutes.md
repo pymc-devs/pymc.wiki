@@ -1,5 +1,60 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](https://zoom.us/j/356640654)
 
+# May 3, 2019 
+
+## Agenda
+1. Spring Developer Summit
+    - Followup call May 8
+1. GSoC 2019
+    - Final student choices
+    - Next steps
+1. PyMC4 Development Updates
+2. Next journal club
+    - Colin(?)
+
+
+## Notes
+
+Developer Summit:
+
+    — Dinner with Google folk first night (28th? Might interfere with Florence and the Machine!)
+    — Call on May 8
+        — What is tf2 vs tf1 standard? Write so a graph mode could work, but don’t use session.
+        —  Lots of ways to write a model. Will that settle down?
+        
+
+GSoC 2019
+
+    — Four spots instead of five. Don’t tell the students yet.
+    — Top four projects. Once public, (video-)meet with students
+    
+
+PyMC4:
+
+    — Rebump “observed” issue in `pymc4` repo
+    — Multiple chains is super cool. having 1k chains instead of 4 means you can do statistics instead of visually inspecting. Nice to use instead of MPI. See if stan has thought about this.
+    —Generators being able to “send” back is flexible and interesting. alternative to inheritance. 
+    
+
+Journal Club:
+
+    — Next Friday! “Neutra-lizing”
+
+Other Meetings:
+
+- Probabilistic and differentiable programming gathering in SF in June (Colin and probably Ravin)
+- Scipy: Eric is doing more PyMC3. Check out the work Ravin et. al. have been developing on a bayesian workflow
+- Workshop at Quantum Black in London (Thomas + Colin, maybe in the Fall)
+- PyData LA cfp coming up
+
+Hey! Let’s cut a release!
+
+- What’s missing? Might need to rerun one last GP notebook to be good with ArviZ.
+- @Thomas W has a few he might need to push
+    - Density regression
+- 3.7!
+    - don’t wait for ArviZ, we’ll just have a >= version.
+
 # April 5, 2019
 
 ## Agenda
