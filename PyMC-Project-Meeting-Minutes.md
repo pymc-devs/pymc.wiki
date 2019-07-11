@@ -1,5 +1,18 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](https://zoom.us/j/356640654)
 
+# June 7, 2019
+
+## Agenda
+1. GSoC 2019
+    - Status reports
+2. Azure CI
+3. PyMC4 Development Updates
+    - Development summit follow-up
+    - Generator model API
+4. Next journal club
+    - Selecting the Metric in Hamiltonian Monte Carlo
+    - Exact Gaussian processes on a million data points
+
 # May 3, 2019 
 
 ## Agenda
