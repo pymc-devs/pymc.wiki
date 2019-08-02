@@ -1,5 +1,30 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](https://zoom.us/j/356640654)
 
+# July 12, 2019 
+
+
+## Agenda
+1. GSoC 2019
+    - Status reports
+        - Symbolic pymc is going great
+        - Harivallabha said he’s willing to keep contributing but likely in a milder scale.
+2. PyMC4 Development Updates
+    - Observed variables
+    - analog of `pm.Normal.dist`
+3. NumFOCUS Summit (November)
+4. Next journal club
+    - Selecting the Metric in Hamiltonian Monte Carlo
+    - Exact Gaussian processes on a million data points
+
+## Notes
+
+Maybe schedule a review of open PyMC3 issues at a later meeting? Possibly this should be just for a subset of people interested in the maintenance of this code base (as opposed to people who want to focus on PyMC4).
+
+- Monthly bug hackathons are nice
+
+
+
+
 # June 7, 2019
 
 ## Agenda
