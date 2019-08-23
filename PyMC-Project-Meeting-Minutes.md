@@ -1,5 +1,53 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](https://zoom.us/j/356640654)
 
+# August 2, 2019
+
+
+## Agenda
+1. GSoC 2019
+    - Status reports, if available
+    - ode assimulo
+2. PyMC4 Development Updates
+    - Progress blockers
+3. PyMC3 Development Issues
+    1. Variable names regexp
+4. Next journal club
+
+
+## Notes
+
+2. PyMC4 Updates
+    - Can define Logp function
+    - No samplers
+    - Other distributions
+    - Max finds himself not having that much expertise in samplers so he can’t solve core path
+        - Could use Generalize and modularize the backend API
+    - Prior predictive samples are correct
+        - Static graph versus dynamic graph was the issue but it seems to have been resolved
+        - PyMC will have a small sampler meeting first
+        - In a week or two weeks
+
+
+3. PyMC3 Update
+    1. Should the strings for varnames be restricted?
+        1. I [RPG] believe the sense of the group was that arviz dims  could be limited to acceptable python variable names, since they are relative newcomers, but that restricting variable names might break too much legacy code.  We mentioned that spaces in variable names were commonly used as was unicode, especially for Greek letters. [new note: it might be nice to have something that could be interpretable as superscript or subscript, like TeX’s “^” and “_” — underscore being problematic for python, since it’s so commonly used as a substitute for “ “.]
+    2. Should the SMC portion be removed from sampler because it adds so many new keywords
+        1. SMC is never an automatically chosen method
+        2. The decision to do SMC is a big conscious step
+        3. SMC and SMC/ABC are already combined
+        4. The parallelization is a completely different sample size
+        5. Might have a positive effect of seeing SMC because its more visible
+        6. Osvaldo will move SMC (and SMC-ABC) to sample_smc
+        7. No effort was made to check that all the step functions were added
+            1. Possible that some may have been added and not documented
+    3. Any lingering issues that need to be addressed?
+        1. Categorical Memory Error: https://github.com/pymc-devs/pymc3/issues/3566
+    4. Next Journal club,
+        1. We also want to have a sampling meeting so we could skip Journal Club
+    5. Any other non agenda items?
+        1. None
+
+
 # July 12, 2019 
 
 
