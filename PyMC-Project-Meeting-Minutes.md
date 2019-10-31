@@ -1,5 +1,91 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](https://zoom.us/j/356640654)
 
+# October 2019
+
+No meeting held
+
+# September 6, 2019 
+
+
+## Agenda
+1. GSoC 2019 Wrap-up
+    - Joseph
+    - Demetri
+    - Martin
+    - Aniruddha
+    - Oriol 
+2. PyMC4 development updates (Will discuss in next meeting)
+3. Trademark protection (Will discuss in next meeting)
+
+
+## Notes
+
+### Joseph
+
+    Worked on Symbolic PyMC project
+    BaseMetaSymbol class was refactored to include a dispatcher
+    Why a gibbs sampler?
+        That was part of the proposal and trying to move towards it
+    How does graph printing work?
+        How does it work differently than tensorboard?
+    Is there an example of where we take a PyMC3 model and get a graph?
+        Yes, and Joseph has it working against a PyMC4 model as well
+
+### Demetri
+
+    Adding Differential Equation to PyMC4
+    The to fit parameters is usually is fit a least squares problem
+    Modeled after Stans functionality
+    Potentially would like to add functionality where user can hot swap gradients
+    Adrian - Solver might not the slowness, but Theano call overhead might be the issue.
+        We could put in numba functions instead of python functions
+        Tensorflow or Jax compile functions but only give wrapper functions and we don’t always get the underlying function
+        Might want to look at the library Adrian is writing
+        Another thing we can also look at is surrogate models, if we have a relatively small system then we could find different functions that approximate the solution of the ODE, like Chaos polynomial expansion. PyMC would only see the surrogate model
+        PyMC could work on the surrogate model
+    Colin - Are there notebooks on how to use this?
+        Yes, its in the PR
+
+### Martin
+
+    Osvaldo, Martin and Austin worked on Bayesian Additive Trees
+    Not working fully at the moment but the idea is to grow the tree in a Bayesian way looking at the data
+    Started out with a non PyMC implementation and then are working with Osvaldo to start implementing it into PyMC3 model
+    Working on a more flexible way to set priors currently
+    Thomas - Is the split values probabilistic or discrete? Taken from a uniform distribution. 
+    Do we get posteriors over the split values?
+        No
+    Is there a notebook or code example?
+        The model isn’t quite working yet but there is a notebook showing progress
+    Junpeng - Any areas of difficulty we can help with?
+        Talked to Osvaldo and Austin and in the beginning we have a problem replicating one of the priors but we do have a notebook
+        Two problems - One was PyMC codebase onboarding for Martin.
+        In a month we will likely have a model that works internally
+    
+
+### Aniruddha
+
+    Find slow ArviZ places, and optimize with Numba
+    Profiled each and every line of code with a line profiler, remove the bottleneck with Numba, and then benchmark improvement
+    ~30% improvement in stats and diagnostics
+    Next was plots, so most plots came from fast_kde, so if that was optimized then many plots could be optimized
+    The last thing working on was Ahead of time compilation with Numba, should be able to do it this month or so
+    To use the work, the user doesn’t have to do it’s enabled automatically, but have given everything in detail in the blog post
+    Junpeng
+        Was this tried on a cloud platform like colab?
+        Aniruddha, did not try anything across platform but numba is designed to work across platform so it should work
+
+### Oriol
+
+    Project was focused on Information Criteria. Check whether an MCMC run has converged or not
+    Got that done and additional diagnostic functionality as well
+    Resampling is holding up a diagnostic that is possible in PyStan. An issue is open
+    Second assessment is convergence assessment
+    Implemented additional functionality that Aki published in a recent paper
+    Third section was Model Checking 
+    Added LOO-PIT to ArviZ along with plotting
+
+
 # August 2, 2019
 
 
