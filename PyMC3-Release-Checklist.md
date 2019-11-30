@@ -8,19 +8,16 @@ This documents the recommended procedure for creating a new release of PyMC3. Ea
 
 1. Increment the version number. This is currently located in `pymc3\__init__.py`.
 
-1. Install for local development (with new version number), and run tests:
+1. Test that it installs with `pip` (with new version number), and run tests:
 
-    ```bash
-    python setup.py develop
-    pytest pymc3/tests
-    ```
-
-1. Test that it installs with `pip`:
-
-    * create test virtual environment (virtualenv)
+    * Create a new test virtual environment (or conda environment)
     * activate virtualenv
-    * install to virtualenv with `pip`
-    * deactivate and delete virtualenv
+    ```bash
+    python -m pip install -e .
+    python -m pip install pytest nose nose-parameterized
+    conda install -c conda-forge python-graphviz
+    python -m pytest -xv pymc3/tests
+    ```
 
 1. Push branch to GitHub and confirm TravisCI test pass. 
 
