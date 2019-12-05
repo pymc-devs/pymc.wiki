@@ -1,5 +1,37 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](https://zoom.us/j/356640654)
 
+# November 1, 2019 
+
+
+Agenda
+1. PyMC4 development updates
+    * deterministic remains a blocker
+        * make a PR to tfp (possibly in `experimental`)
+    * context vs yield
+        * yield seems nice 
+    * “Example driven development” can be useful
+        * translate notebooks, even if they don’t work
+2. NumFOCUS Summit
+3. PyMC3 release
+    * ODE PR (https://github.com/pymc-devs/pymc3/pull/3634)
+        * Need review, nothing is blocking the PR (michael is finishing his edits today)
+        * What to do with notebooks?
+        * Add big note to RELEASE_NOTES.md
+    * 3.8, try for Monday morning
+        * State of PyMC talk at PyData NYC @ 2:30pm monday
+4. NIPS presentation
+    * will be presented by Thomas and Maxim
+    * comments welcome for the poster
+    * prepare answers for tough questions (reviewer comments etc)
+    * FAQ at the poster itself
+    5. other goals:
+        1. meet with other PPL developers (pyro/numpyro)
+5. Xarray for Bayesians Examples/Challenges
+    * https://github.com/arviz-devs/xarray_examples
+6. PyDataLA Sprints
+    * Help tag issues that are small and beginner friendly when you see them!
+    * Will be on December 3rd
+
 # October 2019
 
 No meeting held
