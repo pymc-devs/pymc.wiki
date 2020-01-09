@@ -6,12 +6,13 @@ To be considered as a GSoC student, you should make a PR to PyMC3 or PyMC4. It c
 
 # Projects
 
-* [Help in creating the upcoming PyMC4 based on Tensorflow Probability](https://github.com/pymc-devs/pymc3/wiki/GSoC-2019-projects#help-in-creating-the-upcoming-pymc4-based-on-tensorflow-probability)
-* [Replace backends with xarray](https://github.com/pymc-devs/pymc3/wiki/GSoC-2019-projects#replace-backends-with-xarray)
-* [Add better support for time-series models](https://github.com/pymc-devs/pymc3/wiki/GSoC-2019-projects#add-better-support-for-time-series-models)
-* [Dirichlet processes](https://github.com/pymc-devs/pymc3/wiki/GSoC-2019-projects#dirichlet-processes)
+* [Help in creating the upcoming PyMC4 based on Tensorflow Probability](#help-in-creating-the-upcoming-pymc4-based-on-tensorflow-probability)
+* [Support more than one sampler in  PyMC4](#support-more-than-one-sampler-in-PyMC4)
+* [Replace backends with xarray](#replace-backends-with-xarray)
+* [Add better support for time-series models](#add-better-support-for-time-series-models)
+* [Dirichlet processes](#dirichlet-processes)
 
-## Help in creating the upcoming PyMC4 based on Tensorflow Probability 
+## Help in creating the upcoming PyMC4 based on Tensorflow Probability (We should split this into more than one project)
 PyMC3 is based on Theano, and uses it for creating and computing the graph that comprises the probabilistic model. Given the discontinuation of support for Theano, we are moving to TensorFlow Probability (TFP), a library for probabilistic reasoning and statistical analysis in TensorFlow.
 
 TFP's focus is to provide a strong foundation upon which flexible statistical models for inference and prediction can be constructed from the ground up. However its focus is not to provide a high-level API which makes construction and fitting of common classes of models easy for applied users. Thus, the main goal for PyMC4 is to become a high-level interface for TFP that focuses on usability and high-level model specification and inference. Leveraging TFP will have many benefits for our developers and users alike. TensorFlow is widely supported and is a _de facto_ industry standard, making it a viable long-term solution for supporting computation for PyMC. With TFP, we can stand on the shoulders of giants and benefit from the work being done to build a highly performant and scalable statistical package with out-of-the-box support for GPUs and TPUs, as well as state-of-the-art inference algorithms including Markov Chain Monte Carlo and variational inference.
@@ -23,6 +24,13 @@ TFP's focus is to provide a strong foundation upon which flexible statistical mo
 * Colin Carroll
 * Maxim Kochurov
 
+### Support more than one sampler in  PyMC4
+The main goal for PyMC4 is to become a high-level interface for TFP that focuses on usability and high-level model specification and inference. PyMC4 currently only supports one sampler, this sampler is not suitable for discrete variables, also this sampler could have problems for multimodal distributions. Thus, PyMC4 should support more than one sampler and also it should be able to auto-assign samplers in a similar fashion as PyMC3 does. This is related to [#187](https://github.com/pymc-devs/pymc4/issues/187) and [#171](https://github.com/pymc-devs/pymc4/issues/171)
+
+### Potential mentors
+* 
+* Osvaldo Martin
+*
 
 ## Replace backends with xarray
 
