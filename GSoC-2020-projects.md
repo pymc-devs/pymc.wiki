@@ -1,6 +1,6 @@
 ## Getting started
 
-New contributors should first read the [developer](https://docs.pymc.io/developer_guide.html#model-context-and-random-variable) guide and learn the basics of [Theano](http://deeplearning.net/software/theano/) (or Tensorflow 2 and Tensorflow Probability if you are looking to contribute to PyMC4). Also they should read through some of the [examples](http://pymc-devs.github.io/pymc3/examples.html) in the [PyMC3 docs](http://pymc-devs.github.io/pymc3/). 
+New contributors should first read the [developer](https://docs.pymc.io/developer_guide.html) guide and learn the basics of [Theano](http://deeplearning.net/software/theano/) (or Tensorflow 2 and Tensorflow Probability if you are looking to contribute to PyMC4). Also they should read through some of the [examples](http://pymc-devs.github.io/pymc3/examples.html) in the [PyMC3 docs](http://pymc-devs.github.io/pymc3/). 
 
 To be considered as a GSoC student, you should make a PR to PyMC3 or PyMC4. It can be something small, like a doc fix or simple bug fix. Some beginner friendly issues can be found [here](https://github.com/pymc-devs/pymc3/labels/beginner_friendly). 
 
