@@ -8,7 +8,8 @@ To be considered as a GSoC student, you should make a PR to PyMC3 or PyMC4. It c
 
 * [Support more than one sampler in  PyMC4](#support-more-than-one-sampler-in-PyMC4)
 * [Add Gaussian Proccess interface to PyMC4](#add-gaussian-proccess-interface-to-PyMC4)
-* [Add variational inference interface to PyMC4](#Add-variational-inference-interface-to-PyMC4)
+* [Add variational inference interface to PyMC4](#add-variational-inference-interface-to-PyMC4)
+* [Fork and streamline Theano to better serve PyMC3](#fork-and-streamline-Theano-to-better-serve-PyMC3)
 * [Replace backends with xarray](#replace-backends-with-xarray)
 * [Add better support for time-series models](#add-better-support-for-time-series-models)
 * [Dirichlet processes](#dirichlet-processes)
@@ -35,6 +36,13 @@ The main goal for PyMC4 is to become a high-level interface for [TensorFlow Prob
 ### Potential mentors
 * Maxim Kochurov
 * Luciano Paz
+
+## Fork and streamline Theano to better serve PyMC3
+PyMC3 is based on Theano, and uses it for creating and computing the graph that comprises the probabilistic model. Given the discontinuation of support for Theano, we have decided to fork the project and keep maintaining it until we have a PyMC4 version on par with PyMC3. This a vital project to ensure the functionality of PyMC3.
+
+### Potential mentors
+* Junpeng Lao
+* Brandon Willard
 
 
 ## Replace backends with xarray
