@@ -1,5 +1,27 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](https://zoom.us/j/356640654)
 
+# December 6, 2019
+
+
+## Agenda
+1. PyMC4 development updates
+2. Issue and PR review
+3. Observations vs. predictors(explanatory variables)
+4. PyMC3 default mass matrix adaptation
+
+
+## Notes
+
+Observations vs predictors:
+
+- Can we update weight variables in a linear regression example using `pm.Data`?
+- Should there be a notion of `pm.Constant`, to distinguish from `pm.Data` that goes into `observed=`?
+- If there are deterministics that depend on `pm.Data` or `tt.shared` variables, this breaks the posterior predictive checks: interaction of model and trace is hard for users to reason about.
+- ArviZ needs a “blessed” reference to the model instead of using a private attribute, like it does now.
+    - This also helps in the usecase where you have 2 models, one for inference, one for prediction, and want to be explicit about which to “bind to”
+
+
+
 # November 1, 2019 
 
 
