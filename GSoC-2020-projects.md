@@ -13,6 +13,7 @@ To be considered as a GSoC student, you should make a PR to PyMC3 or PyMC4. It c
 * [Replace backends with xarray](#replace-backends-with-xarray)
 * [Add better support for time-series models](#add-better-support-for-time-series-models)
 * [Dirichlet processes](#dirichlet-processes)
+* [Improve support for predictive sampling](#extend-and-improve-predictive-sampling)
 
 
 ## Support more than one sampler in  PyMC4
@@ -71,3 +72,7 @@ It's [currently possible](http://docs.pymc.io/notebooks/dp_mix.html) to implemen
 ### Potential mentors:
 * Austin Rochford
 * Maxim Kochurov
+
+## Extend and Improve Predictive Sampling
+
+PyMC3 has minimal support for predictive sampling, meaning that its models are difficult to use for predictive applications.  Predictive sampling is supported only for relatively limited cases related to model critiquing.  In particular, there is no built-in support for predictive sampling for unseen cases (out-of-sample prediction) of the sort needed for machine learning-style application. Issues involved including extending distribution transformations to forward sampling, handling changes in the shape of predictors and observed random variables, and automatically selecting variables from the posterior distribution in predictive sampling.
