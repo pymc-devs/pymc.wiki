@@ -1,5 +1,33 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](https://zoom.us/j/356640654)
 
+# February 7, 2019 
+
+
+## Agenda
+1. Google Summer of Code 2020
+    1. Review of deadlines
+    2. Project list review
+    3. Student candidates
+2. NumFOCUS Open Source Sprints
+    1. Bloomberg, April 4-5 in NYC 
+        1. Robert, maybe
+    2. May 2-3 in London
+    3. June 15 as part of PyData Amsterdam. 
+    4. Aug 20 something PyDataLA
+        1. Ravin
+3. Forking Theano: see Notes.
+4. Vectorized posterior predictive sampling: clean up the context handling, and then merge in the current form, keeping the separate entry point: fast_sample_posterior_predictive
+5. PyMC4 development updates
+    1. Proposed roadmap from Luciano +PyMC4 roadmap 
+6. Issue and PR review (as time permits)
+
+
+## Notes
+- Thomas forked Theano to Theano-PyMC. We should look to prepare a release and make it a PyMC3 dependency.
+- Might be good to have a mass matrix adaptation project for GSoC
+
+
+
 # December 6, 2019
 
 
