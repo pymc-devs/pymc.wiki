@@ -21,6 +21,7 @@ The main goal for PyMC4 is to become a high-level interface for [TensorFlow Prob
 
 ## Potential mentors
 * Junpeng Lao
+* Thomas Wiecki
 * Osvaldo Martin
 
 ### Add Gaussian Process and optimization methods interface to PyMC4
@@ -44,6 +45,7 @@ PyMC3 is based on Theano, and uses it for creating and computing the graph that 
 ### Potential mentors
 * Junpeng Lao
 * Brandon Willard
+* Ravin Kumar
 
 
 ## Replace backends with xarray
