@@ -1,6 +1,67 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](https://zoom.us/j/356640654)
 
-# February 7, 2019 
+# March 6, 2020
+
+## Agenda
+1. Google Summer of Code 2020
+    1. Need to start a document identifying students
+    2. Summary of applicants of intensity of students in each project so we can start a selection
+        1. Variational Inference.
+        2. Students are reaching out to Maxim directly
+2. Forking Theano
+    1. What are rules for merging things? 
+    2. Is there a general roadmap of things we should do?
+        1. Fixing tests/Getting CI running?
+        2. Porting over PRs from original Theano repo that look good
+    3. Not sure of best path forward, everyone contributes to this
+    4. Mentioned that there’s thing we can do. 
+        1. Colin has a big PR on original repository to the fork (https://github.com/Theano/Theano/pull/6729)
+        2. Should merge the ones we opened into our own fork
+        3. Add a github template informing folks where things will go
+        4. There’s a few that Brandon opened that added graph
+        5. Move all of our PRs over to the new repo
+        6. Drop python 2 support and related code path (Ask Colin on this one)
+            1. Hold off on making big code changes until we merge small prs
+        7. Fix tests first? Or pull in Colin's test too much?
+        8. One possible path
+            1. Transfer all our pull requests first
+            2. Comb through issues and other PRs on original theano repository and see what’s interesting
+            3. Get CI working and come up with a plan
+3. Merging contributor attribution
+    1. Should be fixed today 3/6
+4. PyMC4 development updates
+    1. GP PR
+        1. For those on call no one has time to look at PR
+    2. Still discussing if Gaussian process is necessary
+        1. Pr is trying to recreate a similar api compared to PyMC3
+        2. But there’s pros and cons for this
+        3. Chris is saying GP is hard to use because arrays need to be set ahead of time
+        4. If we can come up with a nice api with not a lot a code
+    3. What pull requests in TFP main repo would be useful in PyMC4
+        1. For example for compound step is one of those
+        2. Not sure how to proceed with that PR, whether it goes into PyMC4 or Compound Step
+            1. Better to leave this compound step on PyMC4, Junpeng is not confident they’ll add sampler
+            2. Compound step is controversial because it could be construed as inefficient
+            3. Would be a good Google Summer of Code project
+5. PyMC3 PRs
+    1. Several PRs are coming from us
+    2. Do something like a PR bash in the time coming
+    3. See if we can get those PRs merged
+    4. Go through PRs and label bugfix or feature
+    5. Focus on getting our fork of Theano first before clearing through PyMC3
+        1. There’s a few Theano ops we never merged into Theano so these could be good to push up
+        2. Let’s focus on getting our own fork working. Give some new momentum on PyMC development
+6. PY for vectorized posterior predictive
+    1. Robert has permission from Chris to just merge it
+    2. Bug review would be good
+    3. Try and do bug bash before GSOC
+7. Issue and PR review (as time permits)
+
+
+Notes
+
+
+# February 7, 2020
 
 
 ## Agenda
