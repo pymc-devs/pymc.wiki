@@ -1,4 +1,35 @@
-Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](https://zoom.us/j/356640654)
+Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
+
+# May 1, 2020
+
+## Agenda
+
+1. Google Summer of Code 2020
+    - Waiting for NumFOCUS to make decisions. Nothing to be done until the students have acceptance notes.
+2. Tidelift
+    - Waiting for more information from Chris about Tidelift — Would it be for funding?
+3. Returning `InferenceData` from `sample`
+    Pain points for deploying model:
+    - Parallelism — how do we assure ourselves that we are using all the resources of a particular high performance computing environment. Do we want multiple cores? Multiple chains? GPUs?
+    - Decomposing operations onto a pipeline is difficult. Saving and reloading traces is a problem. Hence interest in replacing `MultiTrace` with `InferenceData` — no decision on that taken during meeting —> save it for future lab meeting. See [discussion on GitHub](https://github.com/pymc-devs/pymc3/pull/3883#issuecomment-615328493).
+4. PyMC3 dependency issues
+    1. Matplotlib / Seaborn conflicts (issue [#3849](https://github.com/pymc-devs/pymc3/issues/3849))
+        - Big pain point. Include fix in next release. Alex will pin Matplotlib (<= 3.0.0 ?) to the appropriate release in dependencies.
+    2. Updating theano
+        - Not discussed —> save it for future lab meeting.
+    3. Synchronizing PyMC3 and ArviZ versions
+        - ArviZ already pinned to 0.7 in dependencies. PyMC stats and diagnostics docs should link to ArviZ’s. Alex will see how to do that with Colin.
+5. PyMC4 development updates
+    1. Docs with mkdocs
+        - Eric is experimenting with it and will get back to us.
+    b. TFP / JAX / NumPyro
+        - Would these be interesting back-ends? Eric will experiment with [mcx](https://github.com/rlouf/mcx) and get back to us.
+6. Issue and PR review (as time permits)
+    - Initialization [seems more sensitive](https://github.com/pymc-devs/pymc3/issues/3884) on the master branch, making `init="adapt_diag"` and using `testvals` very often necessary. Where can it come from? What changed on the master branch? Robert will try to investigate this through the test suite.
+7. Miscellaneous
+    - Kevin Systrom (Instagram founder) engaging with PyMC — see [https://rt.live](https://rt.live). Other interest from health care organizations. Big enthusiasm from PyMC devs to keep this momentum going.
+    - Cutting 3.9 release soon? Adopting faster release cycles to reduce the gap between master and the latest released version? This would also make the docs and notebooks gallery more up to date with current functionnalities. Would a 6 months release cycle be appropriate? Or doing patch releases? No decision on that taken during meeting —> save it for future lab meeting.
+    - Several Wiki pages seem out of date. Michael will review and modify or delete them.
 
 # March 6, 2020
 
@@ -56,9 +87,6 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe on [Zoom.us](http
     2. Bug review would be good
     3. Try and do bug bash before GSOC
 7. Issue and PR review (as time permits)
-
-
-Notes
 
 
 # February 7, 2020
