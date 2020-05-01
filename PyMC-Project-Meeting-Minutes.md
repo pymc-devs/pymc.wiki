@@ -22,7 +22,7 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 5. PyMC4 development updates
     1. Docs with mkdocs
         - Eric is experimenting with it and will get back to us.
-    b. TFP / JAX / NumPyro
+    2. TFP / JAX / NumPyro
         - Would these be interesting back-ends? Eric will experiment with [mcx](https://github.com/rlouf/mcx) and get back to us.
 6. Issue and PR review (as time permits)
     - Initialization [seems more sensitive](https://github.com/pymc-devs/pymc3/issues/3884) on the master branch, making `init="adapt_diag"` and using `testvals` very often necessary. Where can it come from? What changed on the master branch? Robert will try to investigate this through the test suite.
