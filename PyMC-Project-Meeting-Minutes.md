@@ -21,7 +21,7 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
         - ArviZ already pinned to 0.7 in dependencies. PyMC stats and diagnostics docs should link to ArviZ’s. Alex will see how to do that with Colin.
 5. PyMC4 development updates
     1. Docs with mkdocs
-        - Eric is experimenting with it and will get back to us.
+        - Eric is experimenting with it and will get back to us. (see [#3900](https://github.com/pymc-devs/pymc3/issues/3900))
     2. TFP / JAX / NumPyro
         - Would these be interesting back-ends? Eric will experiment with [mcx](https://github.com/rlouf/mcx) and get back to us.
 6. Issue and PR review (as time permits)
