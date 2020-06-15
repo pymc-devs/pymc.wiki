@@ -20,7 +20,7 @@ RANDOM_SEED = 8927
 np.random.seed(RANDOM_SEED)
 az.style.use('arviz-darkgrid')
 ```
-A good practice is also to set a random seed as above, to improve reproducibility.
+A good practice is also to set a random seed as above, to improve reproducibility. Also, please check convergence (e.g. `assert all(r_hat < 1.03)` because we sometime re-run notebooks automatically without carefully checking each one.
 
 3. Once you're finished with your NB, add a very last cell with [the watermark package](https://github.com/rasbt/watermark). This will automatically print the versions of Python and the packages you used to run the NB -- reproducibility rocks!
 ```python
