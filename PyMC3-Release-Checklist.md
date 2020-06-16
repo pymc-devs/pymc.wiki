@@ -11,10 +11,11 @@ After the last step, the [GitHub Action "release-pipeline"](https://github.com/p
 + The `release-pipeline` has a `test-install-job`, which could fail if the PyPI index did not update fast enough.
 
 ## Post-release steps
++ update the version number on https://github.com/conda-forge/pymc3-feedstock by doing a PR there (see the repos PR history for examples)
 + create a new "on deck" section in the `RELEASE-NOTES.md`
 + re-run notebooks with the new release
 + build documentation
-+ update the version number on https://github.com/conda-forge/pymc3-feedstock by doing a PR there
+
 
 # Old workflow:
 
