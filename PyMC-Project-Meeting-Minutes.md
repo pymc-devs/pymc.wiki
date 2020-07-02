@@ -1,5 +1,46 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
+# June 5, 2020
+
+## Agenda
+1. Google Summer of Code 2020
+    1. schedule (bi)weekly meetings to sync up
+    2. push for blogposts (blog seems to be now a NumFOCUS requirement: https://github.com/numfocus/gsoc/blob/master/CONTRIBUTING-students.md#during-the-summer)
+2. Tidelift
+3. Versioning
+    1. introducing 3.x.x pattern
+    2. Eric & Michael will try to increase release automation
+    3. major ~quarterly
+    4. bugifxes ~monthly & by priority
+    5. PyMC4 will be 4.x.x
+4. PyMC3 development updates
+    1. 3.9 release
+        1. Lots of `ValueError: Mass matrix contains zeros on the diagonal` on master — is `jitter+adapt_diag` more unstable than on 3.8? See here for instance, or lots of questions on Discourse.
+                - Few instance of this error in the last two weeks, either on GitHub or Discourse — good sign? Maybe was just a false positive?
+                - Wait for 3.9 and see if there really is a problem.
+                - Current workaround (changing initialization method to `adapt_diag` is not ideal insofar as it makes users loose some of the benefits of running parallel chains.
+        2. New option to return `InferenceData` through `pm.sample` (merged). Set this as the default returned type in 3.1?.0?
+                - Release the feature silently in 3.9 so that we can all test it internally
+                - Implement `FutureWarning` in 3.10 and also potentially in 3.11
+                - Set `InferenceData` as the new default in 3.11 or 3.12 (~end of year)
+        3. Theano fork releases?
+            - Fix index issue, especially because Numpy will break one day.
+            - Release with major PyMC version — 3.9? 3.10?
+    2. Testing
+        1. do we need to figure out how to further decompose our testing as it grows?
+        2. how can we test to reduce breakage between ArviZ and PyMC3? 
+            - Migrate `from_pymc3` from ArviZ to PyMC code base, to ease bug fixes and new features development. This would also make `InferenceData` native to PyMC3, as it is in PyMC4
+            - Necessity to test against latest ArviZ release and ArviZ master in CI
+5. PyMC4 development updates
+    1. From slack discussion is TFP a good backend or symjax? (symjax meeting was rescheduled)
+6. PyMC4 logo design
+
+
+## Notes
+
+Move to Google Meet for future meetings
+
+
 # May 1, 2020
 
 ## Agenda
