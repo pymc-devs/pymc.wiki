@@ -1,5 +1,6 @@
 # PyMC3 Release workflow
 + make sure that `__init__.py` specifies the new version number
++ track all relevant issues and PRs via a version-specific milestone
 + make sure that there are no major known bugs that should not be released
 + check that the CI pipelines on master are all green
 + create a Release with the Tag as ´v1.2.3´ and a human-readable title like the ones on previous releases
