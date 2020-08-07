@@ -1,5 +1,20 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
+# Friday July 3, 2020 
+
+## Agenda
+1. Google Summer of Code 2020
+    1. General updates
+2. PyMC3 development
+    1. When do we drop py36? (see PR)
+    2. Migration of `from_pymc3` from ArviZ to PyMC code base
+    3. Theano fork releases
+    4. Symjax developments / Symbolic PyMC integration
+3. PyMC4 development updates
+4. Journal club
+    1. Next meeting July 10
+    2. https://arxiv.org/pdf/2004.12550.pdf
+
 # June 5, 2020
 
 ## Agenda
