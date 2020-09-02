@@ -1,5 +1,26 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
+# Friday August 8, 2020
+
+## Agenda
+
+1. Google Summer of Code 2020
+    1. General updates
+2. PyMC3 Development
+    1. Fixing the test env (we can’t merge PRs right now): candidate fixing PR
+    2. Compile docs to 3.9.3 (currently on 3.8)
+    3. Communication of releases
+        1. Theano 1.0.5
+        2. PyMC 3.9.3
+    4. How do we proceed with the MLDA PR?
+3. Theano-PyMC Development
+4. PyMCon
+    1. Help recruit volunteers, particularly a technology chair
+    2. Share CFP with 2 people you know
+    3. Refer sponsors (The money will go to PyMC)
+5. Journal club
+    1. Next meeting Aug. 14: any topic proposals?
+
 # Friday July 3, 2020 
 
 ## Agenda
