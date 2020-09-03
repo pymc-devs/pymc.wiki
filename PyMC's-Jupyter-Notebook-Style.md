@@ -4,7 +4,7 @@ PyMC3 has a very rich notebook (NB) gallery. With the goal of standardizing and 
     - Absolute imports first (`import xyz as x`)
     - Relative imports second (`from xyz import function)`
 
-In each section, sort imports alphabetically. For instance:
+In each section, sort imports alphabetically, then leave a blank space after each section. For instance:
 ```python
 import arviz as az
 import matplotlib.pyplot as plt
