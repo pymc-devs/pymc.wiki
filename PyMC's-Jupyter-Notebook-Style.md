@@ -1,11 +1,15 @@
 PyMC3 has a very rich notebook (NB) gallery. With the goal of standardizing and giving an identity to this gallery, here are a few steps to check when you create or update a NB:
 
-1. The import statements follow the following order:
+1. The import statements follow the following order, separate between standard-library imports and third-parties:
     - Absolute imports first (`import xyz as x`)
     - Relative imports second (`from xyz import function)`
 
 In each section, sort imports alphabetically, then leave a blank space after each section. For instance:
 ```python
+import os
+
+from glob import glob
+
 import arviz as az
 import matplotlib.pyplot as plt
 import pymc3 as pm
@@ -13,6 +17,19 @@ import pymc3 as pm
 from pandas.plotting import scatter_matrix
 from scipy.special import expit as logistic
 ```
+
+You can check that your imports are sorted correctly using [isort](https://github.com/PyCQA/isort) via [nbQA](https://github.com/nbQA-dev/nbQA), by running the following from the command line:
+
+```bash
+nbqa isort your_notebook.ipynb --treat-comment-as-code '# %%' --lines-between-types 1 --check-only
+```
+
+or, to let it sort your imports for you,
+
+```bash
+nbqa isort your_notebook.ipynb --treat-comment-as-code '# %%' --lines-between-types 1 --nbqa-mutate
+```
+
 2. In a cell just below the cell where you imported matplotlib (usually the first one), set the ArviZ style and display format (this has to be in another cell than the MPL import because of the way MPL sets its defaults):
 ```python
 %config InlineBackend.figure_format = 'retina'
