@@ -31,7 +31,7 @@ PyMC3 has a very rich notebook (NB) gallery. With the goal of standardizing and 
     nbqa isort your_notebook.ipynb --treat-comment-as-code '# %%' --lines-between-types 1 --nbqa-mutate
     ```
 
-    This will be checked as part of the CI process - see [here](https://github.com/pymc-devs/pymc3/blob/master/.github/workflows/pre-commit.yml).
+    This will be checked as part of the CI process - see [here](https://github.com/pymc-devs/pymc3/blob/master/.pre-commit-config.yaml).
 
 2. In a cell just below the cell where you imported matplotlib (usually the first one), set the ArviZ style and display format (this has to be in another cell than the MPL import because of the way MPL sets its defaults):
 
