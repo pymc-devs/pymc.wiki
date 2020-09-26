@@ -22,13 +22,13 @@ PyMC3 has a very rich notebook (NB) gallery. With the goal of standardizing and 
     You can check that your imports are sorted correctly using [isort](https://github.com/PyCQA/isort) via [nbQA](https://github.com/nbQA-dev/nbQA), by running the following from the command line:
 
     ```bash
-    nbqa isort your_notebook.ipynb --treat-comment-as-code '# %%' --lines-between-types 1 --check-only
+    nbqa isort your_notebook.ipynb --check-only
     ```
 
     or, to let it sort your imports for you,
 
     ```bash
-    nbqa isort your_notebook.ipynb --treat-comment-as-code '# %%' --lines-between-types 1 --nbqa-mutate
+    nbqa isort your_notebook.ipynb
     ```
 
     This will be checked as part of the CI process - see [here](https://github.com/pymc-devs/pymc3/blob/master/.pre-commit-config.yaml).
