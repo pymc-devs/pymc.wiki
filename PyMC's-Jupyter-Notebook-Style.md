@@ -36,7 +36,6 @@ PyMC3 has a very rich notebook (NB) gallery. With the goal of standardizing and 
 2. In a cell just below the cell where you imported matplotlib (usually the first one), set the ArviZ style and display format (this has to be in another cell than the MPL import because of the way MPL sets its defaults):
 
     ```python
-    %config InlineBackend.figure_format = 'retina'
     RANDOM_SEED = 8927
     np.random.seed(RANDOM_SEED)
     az.style.use('arviz-darkgrid')
