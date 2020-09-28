@@ -1,5 +1,38 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
+# Friday September 4, 2020
+
+## Agenda
+
+1. PyMC3 Development Updates
+    1. Increase in issues with parallel processing on different platforms: is this a coincidence or could this be a bug?
+        1. Adrian suspects a bug in OpenBLAS that causes deadlocks with worker threads
+        2. Models must be pickled on Windows AND OSX starting with Python 3.8 (on OSX the default changed from “fork” to “spawn”, but can be changed back manually via a new kwarg - see PR #3991)
+        3. Adrian did a PR that improves the error message when pickling fails: https://github.com/pymc-devs/pymc3/pull/3991
+        4. Most issues seem to be related/fixable by how the user implement stuff in notebooks. We’ll create a Wiki page with known problems and workarounds
+    2. Should we aim for a virtual hackathon preceded by issue review sometime?
+        1. Issue with list of NBs needing manual style update: https://github.com/pymc-devs/pymc3/issues/3959
+        2. InferenceData/posterior predictive related
+    3. Any big new feature targets?
+        1. MLDA coming soon
+        2. pm.DifferentialEquation move to sunode?
+        3. Theano-JAX  / symbolic PyMC discussion → deferred to next meeting
+    4. Communicate collectively around PyMC being in Tidelift subscription now
+    5. Set up dates and process for annual fund-raisers (Bayes Days, Laplace Day, etc.)
+2. Theano-PyMC Development Updates
+    1. Adding Theano-PyMC to Tidelift
+3. PyMCon
+    1. We got a lot of great proposals!!
+    2. Will need volunteers to run the conference
+        1. Please volunteer or help find volunteers
+        2. Can we get 1 or 2 people to help with sprints?
+    3. Will opening attendee registration this month
+    4. Oriol and Alex got Tidelift to sponsor PyMCon!
+    5. Things will really pickup by next Lab meeting
+4. ArviZ is now NumFOCUS sponsored
+5. Journal club
+    1. September paper?
+
 # Friday August 8, 2020
 
 ## Agenda
