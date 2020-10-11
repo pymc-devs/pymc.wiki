@@ -7,15 +7,15 @@ Steps to get set up are (run these within your virtual environment):
 
 1. install:
   
-  ```bash
-  pip install pre-commit
-  ```
+    ```bash
+    pip install pre-commit
+    ```
   
 2. enable:
   
-  ```bash
-  pre-commit install
-  ```
+    ```bash
+    pre-commit install
+    ```
   
 Now, whenever you stage some file, then when you run `git commit -m "<some descriptive message>"`, `pre-commit` will run
 the checks defined in `.pre-commit-config.yaml` and will block your commit if any of them fail. If any hook fails, you
