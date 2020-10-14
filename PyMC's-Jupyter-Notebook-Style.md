@@ -53,8 +53,7 @@ PyMC3 has a very rich notebook (NB) gallery. With the goal of standardizing and 
     ```
 
     `watermark` should be in your virtual environment if you installed our `requirements-dev.txt`. Otherwise, just run `pip install watermark`.
-
-    This will also be checked by `pre-commit`.
+    This will also be checked by `pre-commit` (because we all forget to do things sometimes 😳).
 
 You're all set now 🎉 You can push your changes, open a pull request, and, once it's merged, rest with the feeling of a job well done 👏 
 Thanks a lot for your contribution to open-source, we really appreciate it!
