@@ -5,7 +5,7 @@ PyMC3 has a very rich notebook (NB) gallery. With the goal of standardizing and 
     ```python
     RANDOM_SEED = 8927
     np.random.seed(RANDOM_SEED)
-    az.style.use('arviz-darkgrid')
+    az.style.use("arviz-darkgrid")
     ```
 
     A good practice is also to set a random seed as above, to improve reproducibility. Also, please check convergence (e.g. `assert all(r_hat < 1.03)`) because we sometime re-run notebooks automatically without carefully checking each one.
