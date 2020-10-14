@@ -14,22 +14,18 @@ PyMC3 has a very rich notebook (NB) gallery. With the goal of standardizing and 
 
     ```bash
     pip install -U pre-commit
+    ```
+
+    and then enable it with
+    
+    ```bash
     pre-commit install
     ```
 
-    Then, to run the code-quality checks, you can do, e.g.:
+    Then, the code-quality checks will run automatically whenever you commit any changes. To run the code-quality checks manually, you can do, e.g.:
 
     ```bash
     pre-commit run --files notebook1.ipynb notebook2.ipynb
-    ```
-
-    replacing `notebook1.ipynb` and `notebook2.ipynb` with any notebook you've modified.
-
-3. (note: this step will eventually be merged in with step 2) You should format your notebook using [black](https://github.com/psf/black), which can be run via [nbqa](https://github.com/nbQA-dev/nbQA), e.g.:
-
-    ```python
-    pip install -U nbqa
-    nbqa black notebook1.ipynb notebook2.ipynb
     ```
 
     replacing `notebook1.ipynb` and `notebook2.ipynb` with any notebook you've modified.
@@ -49,8 +45,7 @@ PyMC3 has a very rich notebook (NB) gallery. With the goal of standardizing and 
     # fmt: on
     ```
 
-
-4. Once you're finished with your NB, add a very last cell with [the watermark package](https://github.com/rasbt/watermark). This will automatically print the versions of Python and the packages you used to run the NB -- reproducibility rocks!
+3. Once you're finished with your NB, add a very last cell with [the watermark package](https://github.com/rasbt/watermark). This will automatically print the versions of Python and the packages you used to run the NB -- reproducibility rocks!
 
     ```python
     %load_ext watermark
@@ -58,6 +53,8 @@ PyMC3 has a very rich notebook (NB) gallery. With the goal of standardizing and 
     ```
 
     `watermark` should be in your virtual environment if you installed our `requirements-dev.txt`. Otherwise, just run `pip install watermark`.
+
+    This will also be checked by `pre-commit`.
 
 You're all set now 🎉 You can push your changes, open a pull request, and, once it's merged, rest with the feeling of a job well done 👏 
 Thanks a lot for your contribution to open-source, we really appreciate it!
