@@ -1,5 +1,64 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
+# Friday October 02, 2020
+
+## Agenda
+
+1. Theano-JAX discussion
+    1. Consensus: We will focus our efforts on the new backend (currently “theano-pymc”) which has already become (on master) and will remain the backend for our library (“PyMC3”).
+    2. Codebase roadmap:
+        1. pymc-devs/pymc3 → this is and will remain our library
+            1. current 3.9.3
+            2. next 3.10.0 (will use theano-pymc as the backend)
+            3. 4.0 (will use re-named backend and may have RandomVariable if it works out)
+        2. pymc-devs/pymc4 → this was an experimental project that we’re not going to continue
+            1. Message is that PyMC4 with TFP backend is not developed anymore — although we learned a lot with it and got great ideas — but the future is PyMC3 with the amazing, new Theano-JAX backend.
+    3. Proposal: move to Theano-JAX as next PyMC backend
+        1. General agreement + Theano-PyMC (because JAX doesn’t yet support Windows)
+        2. We’re retaining Theano as the backend and adding JAX as compiler, which is a new feature and allows the use of new, vastly faster samplers. But current compilers (C through classic Theano) and PyMC3 samplers are still there, as well as the PyMC3 modeling API.
+
+TABLEDProposal: Rename Theano-pymc and move to its own, repo. Instead of being a fork of Theano.
+
+        1. jeanet? jeano? pymc-backend?
+        2. Aesara? → daughter of Theano ;)
+        3. Renaming: gives a clear message that this is a new Theano and that PyMC3 is not dead
+        4. Not renaming: conveys continuity and avoids confusion for users
+        5. Consensus for renaming, although we won’t choose the name today.
+        6. Timing of the renaming? This means different entry for PyPi and different import names. Renaming will be for next major version, so that PyMC3 will always work with a backend called Theano. And then PyMC4 will run on Aesara / Jeanet, whatever name we came up with for Theano-PyMC
+    5. PyMC samplers → Not discussed
+        1. use exclusively our own
+        2. use exclusively third-party samplers
+        3. have both (but with the "commitment" of developing   and improving our own
+    6. Variational inference → Not discussed
+        1. what are the implications for VI?
+    7. Project organization → Not discussed
+    8. Follow-up tasks
+        1. Prepare statement about PyMC3/PyMC4 future
+        2. The roadmap on the Wiki should be updated based on the decisions above
+2. Developer meeting attendance
+    1. Who is permitted to attend lab meetings?
+        1. Should be open if we can → live-streams?
+        2. We have the Discourse for public discussions, which will be even more important with Discourse. Update the README with link to discourse https://github.com/pymc-devs/pymc3/issues/4154
+        3. The current way of waiting to observe people making consistent, useful PRs works well.
+        4. The monthly meetings will remain private, insofar as they are purely useful for developers of the project and aren’t even a requirement of our project.
+    2. Developing explicit criteria for (1) meetings, (2) Slack, and (3) repository access
+    3. Do we need a public meeting or regular blog post to update user base?
+3. PyMCon updates
+    1. Speakers announced and registration is open. Tell all your friends
+    2. Really could use volunteers to help out with critical and day to day tasks
+        1. Either direct volunteer help from people here or reaching out in your network for reliable people
+        2. Async tasks prior to conference, day of volunteer help 
+        3. And abbreviated task list is here: https://docs.google.com/spreadsheets/d/1g0rQs4yxSE_ILk1d6fPlxNUmtk_sOyL0RUn1vVfjU1U/edit#gid=0
+            1. Join the slack 
+    3. Announce, with a talk, pymc4 (the theano-pymc one)
+        1. Ravin will touch on this topic during PyMC Welcome talk
+    4. How will PyMCon income be used?
+        1. Note from Ravin: Can we punt this to next lab meeting? Let’s make the money first before deciding how to spend it
+        2. Hire one (or more) intern(s) to work on PyMC4 via outreachy
+        3. setting up gpu testing for theano-pymc
+        4. Ravin would like to buy tshirts or other swag for organizers 
+
+
 # Friday September 4, 2020
 
 ## Agenda
