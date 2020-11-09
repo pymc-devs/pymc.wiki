@@ -36,5 +36,11 @@ SKIP=pyupgrade git commit -m "<descriptive message>"
 You can manually run all `pre-commit` hooks on all files with
 
 ```bash
-pre-commit run --all
+pre-commit run --all-files
+```
+
+or, if you just want to manually run it on a subset of files,
+
+```bash
+pre-commit run --files <file_1> <file_2> ... <file_n>
 ```
