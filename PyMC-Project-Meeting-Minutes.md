@@ -1,5 +1,78 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
+# Friday November 6, 2020
+
+
+## Agenda
+
+1. PyMC3/Theano-JAX discussion
+    1. Variational inference 
+        1. what are the implications for VI?
+    2. Project organization
+        1. Theano-PyMC name
+            1. Two proposals for new name: Jeanet and Aesara
+            2. Gonna be used for next major version (4.0), which will use new RandomVariable op (and all the nice benefits it has on dynaminc shape handling and forward sampling functions)
+        2. Renaming PyMC4 work (PyMC-TFP?)
+    3. Roadmap
+        1. Samplers
+            1. Use TFP / Numpyro / MCX jaxified samplers thanks to JAX linker → for 3.10
+            2. Writing pure Theano samplers would be included in next major version, e.g 4.0
+2. Funding
+    1. NASA ROSES grant
+        1. Use of grant funds
+        2. Writing 3-page proposal
+        3. Joint submission with Stan?
+            1. And Arviz
+            2. Discussions already happening between ArviZ and Stan
+            3. Next step: setup common discussions with ArviZ, Stan and PyMC folks
+    2. Use of NumFOCUS funds for student projects
+3. Documentation
+    1. Feedback from PyMCon
+    2. docs.pymc.io vs. pymc3.readthedocs.io
+    3. Moving notebooks out of main repository
+        1. Move it to a new dedicated repo, with sub-directories for topics
+    4. Build automation
+4. Release new version
+5. PyMCon: What did people think?
+    1. Takeaways for next time (while we still remember them)
+    2. Please fill out this retrospective if you get a chance
+        1. https://docs.google.com/document/d/15DgRO3GHNiQXDMbFkXgDXI6jKnb_PtJEPiYRxyA5VsI/edit
+
+
+## Notes
+
+1. Theano
+    1. Should we rename Theano PYMC?
+        1. Yes
+    2. Do we have people to help?
+        1. Ravin will jump in
+        2. Osvaldo knows some people
+    3. What about the samplers?
+        1. Osvaldo mentioned there may be issues
+        2. Thomas says we just rely on other peoples samplers for the time being
+            1. Those samples come from mcx, numpyro, and tfp
+        3. Thomas said the whole thing doesn’t need to be theanofied but just parts of it
+            1. The end goal is the whole sampler is theano, but that is difficult
+            2. The key insight is that Theano used to think of Theano as a fixed set of ops, like lego bricks you can build certain things
+            3. If you want to build a nuts sampler you can't build new pieces
+            4. The key understanding is now that we own Theano we can build our own custom ops in Jax, and then assembled in that way
+        4. Chris, low hanging fruit for things is to update documentation is to make it more user friendly
+        5. Ravin, can we start deleting chunks of Theano?
+            1. Chris: Yes, provided its modular
+        6. Max: What are implications for VI?
+            1. Random Ops not working for now
+            2. NotImplementedError: No JAX conversion for the given `Op`: RandomFunction{normal}
+            3. It is a blocker for VI
+        7. Chris: What are things were do for 3.10
+            1. Thomas: Just jax based samples that work under Jax backend
+        8. Chris: Would anything break?
+            1. Max: He thinks because Theano relies on buffers and stuff
+            2. Also Max: my concern about shared variables is not more a concern
+        9. Random Variable explainer
+            1. For now, instead of random variables we have placeholders
+            2. Forward sampling in PyMC3 is ridiculously complicated, RandomOps will mean we can delete the forward sampling code
+
+
 # Friday October 02, 2020
 
 ## Agenda
