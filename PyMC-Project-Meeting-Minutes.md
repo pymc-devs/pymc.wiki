@@ -1,5 +1,30 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
+
+# Friday December 4, 2020
+## Agenda
+1. PyMC3/aesara discussion
+    1. Development updates
+        1. 3.10. release is very close
+            1. need to fix the recursion problem with DensityDist (it’s a regression w.r.t. 3.9.3)
+            2. more?
+        2. Dev speed on Aesara is going up, with more people helping out, but we still need more.
+    2. What happens after 3.10 (roadmap to 4.0.0)
+        1. Shape handling done right!
+        2. Changing defaults in the API
+        3. InferenceData all the way - we have PRs to support it of prior/posterior predictive and so on.. 4.0.0 is the chance to make it the new default.
+        4. Documentation overhaul! There’s some structure to be fixed. Getting rid of warnings, maybe moving to a new docs theme? Similarity with Aesara?
+        5. Dependency on Aesara v2.0.0 - this means we should push Theano-PyMC/Aesara on a fast dev cycle to get it ready!
+2. Collaborative Sampling Library
+    1. Meeting with Remi/Neeraj/Du Phan
+3. Funding
+    1. NASA/ROSES grant
+        1. Should https://github.com/aseyboldt/sunode be included, especially w.r.t. satellites?
+4. Journal Club next Friday
+    - Bayesian Workflow Paper: https://arxiv.org/abs/2011.01808
+    - Presented by Ravin, who has read all 77 pages, thouroughly.
+
+
 # Friday November 6, 2020
 
 
