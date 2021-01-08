@@ -1,61 +1,48 @@
 # PyMC3 Installation on Windows
+The essence of a solid PyMC3 installation on Windows is to install most of the dependencies through `conda`.
+The reason installation via PyPI is difficult is that `Theano` requires compilation against MKL, which is difficult to set up, while Conda comes with its own compilers and MKL installation.
 
-The latest release of PyMC3 can be installed from Conda Forge (conda-forge):
+__!! Do not `pip install` without first installing dependencies with `conda`!!__
 
-    conda install -c conda-forge pymc3
+```
+# starting out with a fresh environment
+conda install -n mypm3env python=3.8 mkl-service libpython m2w64-toolchain scipy matplotlib pandas
 
-While strongly discouraged due to installation problems you could try to install PyMC3 and its dependencies via PyPI using `pip`:
+# or with an existing one
+conda install mkl-service libpython m2w64-toolchain scipy
+```
 
-    pip install pymc3
+After that, PyMC3 can be installed with
 
-The reason installation via PyPI is difficult, especially on Windows and OSX, is that `Theano` requires compilation against MKL, which is difficult to set up, while Conda comes with its own compilers and MKL installation.
-.. note:
+```
+pip install pymc3
+```
 
-> Running `pip install pymc` will install PyMC 2.3, not PyMC3, from PyPI.
+or 
 
-The current development branch of PyMC3 can be installed from GitHub, also using `pip`:
+```
+conda install -c conda-forge pymc3
+```
 
-    pip install git+https://github.com/pymc-devs/pymc3
+## Developer Installation
+If you want to tinker with PyMC3 itself, first clone the repository and then make an "editable" installation:
 
-Make sure to install the [Theano-PyMC](https://github.com/pymc-devs/Theano-PyMC) version that is pegged in `PyMC3`'s `requirements.txt`.
-For more information, see the [Theano-PyMC](https://github.com/pymc-devs/Theano-PyMC) Installation section, below.
+```
+git clone https://github.com/pymc-devs/pymc3/
+cd pymc3
+pip install --editable .
+```
 
-Lastly, another option is to clone the repository and install PyMC3 using
-`python setup.py install` or `python setup.py develop`.
+## Upgrading from `Theano` to `Theano-PyMC`
+If you have the original Theano installed, please remove it and install Theano-PyMC via Conda Forge:
 
-# Theano-PyMC Installation
+```
+conda remove theano
+conda install -c conda-forge theano-pymc
+```
 
-PyMC3 is tested on Python 3.6, 3.7, and 3.8 and depends on NumPy, SciPy, and pandas
-(see [requirements.txt](https://github.com/pymc-devs/pymc3/blob/master/requirements.txt) for version
-information).
-
-Moreover, as of Late 2020, PyMC3 now requires [Theano-PyMC](https://github.com/pymc-devs/Theano-PyMC) instead of [Theano](https://github.com/Theano/Theano).
-
-That being said, you can install PyMC3 using the `requirements.txt`
-file.
-
-This requires cloning the repository to your computer:
-
-
-    git clone https://github.com/pymc-devs/pymc3
-    cd pymc3
-    pip install -r requirements.txt
-
-
-* If you have Theano installed, please remove it and install Theano-PyMC via Conda Forge, seen below:
-
-    conda remove theano
-
-* If you have an outdated version of Theano-PyMC, then re-install the module via Conda Forge:
-
-    conda remove theano-pymc -y
-    conda install -c conda-forge theano-pymc -y
-
-# Arviz Installation
-
-Plotting is done using [ArviZ](https://arviz-devs.github.io/arviz/) - if you follow the installation instructions above, then it will be installed alongside `PyMC3`.
-
-# Optional
-
-In addtion to the above dependencies, the GLM submodule relies on
-[Patsy](http://patsy.readthedocs.io/en/latest/).
+## Optional Dependencies
+* The GLM submodule relies on [Patsy](http://patsy.readthedocs.io/en/latest/).
+* `pm.model_to_graphviz` depends on Graphviz and `pydot`:
+  * `conda install -c python-graphviz`
+  * `pip install pydot`
