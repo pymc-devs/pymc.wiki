@@ -1,4 +1,4 @@
-# PyMC3 Installation
+# PyMC3 Installation on MacOS
 
 The latest release of PyMC3 can be installed from Conda Forge (conda-forge):
 
