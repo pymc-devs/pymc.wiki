@@ -1,11 +1,13 @@
 # PyMC3 installation on MacOS
 
-* The latest release of PyMC3 can be installed from Conda Forge (conda-forge):
+The latest release of PyMC3 can be installed from Conda Forge (conda-forge):
+
 ```console
 conda install -c conda-forge pymc3
 ```
 
-* While strongly discouraged due to installation problems you could try to install PyMC3 and its dependencies via PyPI using `pip`:
+While strongly discouraged due to installation problems you could try to install PyMC3 and its dependencies via PyPI using `pip`:
+
 ```console
 pip install pymc3
 ```
@@ -14,7 +16,7 @@ The reason installation via PyPI is difficult, especially on Windows and OSX, is
 
 _Note that running `pip install pymc` will install PyMC 2.3, not PyMC3, from PyPI._
 
-* The current development branch of PyMC3 can be installed from GitHub, also using `pip`:
+The current development branch of PyMC3 can be installed from GitHub, also using `pip`:
 ```console
 pip install git+https://github.com/pymc-devs/pymc3
 ```
@@ -22,7 +24,7 @@ pip install git+https://github.com/pymc-devs/pymc3
 Make sure to install the [Theano-PyMC](https://github.com/pymc-devs/Theano-PyMC) version that is pegged in `PyMC3`'s `requirements.txt`.
 For more information, see the [Theano-PyMC](https://github.com/pymc-devs/Theano-PyMC) installation section, below.
 
-* Lastly, another option is to clone the repository and install PyMC3:
+Lastly, another option is to clone the repository and install PyMC3:
 ```console
 git clone https://github.com/pymc-devs/pymc3
 cd pymc3
