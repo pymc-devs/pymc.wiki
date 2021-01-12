@@ -6,10 +6,20 @@ To be considered as a GSoC student, you should make a PR to PyMC3. It can be som
 
 # Projects
 
+* [Improve JAX sampling](#improve-jax-sampling)
 * [Replace backends with xarray](#replace-backends-with-xarray)
 * [Add better support for time-series models](#add-better-support-for-time-series-models)
 * [Dirichlet processes](#dirichlet-processes)
 
+## Improve JAX sampling
+
+We recently added a JAX transpilation option to Theano. This allows PyMC3 model logp graphs to be executed on JAX instead of C and be run on the CPU, GPU or TPU. We can then also combine this with a [MCMC sampler written in JAX](https://github.com/blackjax-devs/blackjax/) to get rid of the Python call overhead all together and speed up PyMC3 a lot. See [this NB about the stochastic volatility model](https://gist.github.com/twiecki/a77104299535b64b58953de3c84df56f) for some early experiments.
+
+### Potential mentors:
+* Thomas Wiecki
+* Brandon Willard
+* Junpeng Lao
+* Colin Carroll 
 
 ## Replace backends with xarray
 
