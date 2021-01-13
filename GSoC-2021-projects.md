@@ -7,6 +7,8 @@ To be considered as a GSoC student, you should make a PR to PyMC3. It can be som
 # Projects
 
 * [Improve JAX sampling](#improve-jax-sampling)
+* [Improve BART implementation](#improve-BART-implementation)
+* [Make SMC-ABC faster and more flexible](#Make-SMC-ABC-faster-and-more-flexible)
 * [Replace backends with xarray](#replace-backends-with-xarray)
 * [Add better support for time-series models](#add-better-support-for-time-series-models)
 * [Dirichlet processes](#dirichlet-processes)
@@ -20,6 +22,21 @@ We recently added a JAX transpilation option to Theano. This allows PyMC3 model 
 * Brandon Willard
 * Junpeng Lao
 * Colin Carroll 
+
+## Improve BART implementation
+
+BART (Bayesian Additive Regression Trees) is a non-parametric method to approximate functions, based on the sum of many trees. It has been show great performance in many applied problems requiring minimal user intervention. Besides predictions it has also being used for variable selection problems and Causal Inference. A working implementation of BART is available in PyMC3. This implementation includes a sampler specific for trees (as gradient-based methods) do not work with this kind of structures. Part of the time in this project will be devoted to improve this sampler efficiency specially in the light of the recent changes to Theano-pymc (Aesara). Other potential areas of improvements include the implementation of smooth BART, sparse inducing priors for variable selection and documentation about how to effectively use BART. Finally better integration with the rest of the PyMC3 functionality.
+
+### Potential mentors:
+* Osvaldo Martin
+
+
+## Make SMC-ABC faster and more flexible
+
+Approximate Bayesian Computation is a method to perform Bayesian inference in the absence of an explicit likelihood. Instead of a likelihood ABC use a simulator, i.e. any parameterized function capable of returning simulated data. ABC allows to find parameters of such function that are compatible with the data. PyMC3 implements ABC using a Sequential Monte Carlo sampler with an Independent Metropolis-Hasting Kernel. This sampler has been show to be useful for solving ABC problems. This projects involves making improvements to the SMC sampler in the light of the recent changes to Theano-pymc (Aesara), specially increasing efficiency by running SMC chains in parallel. Additionally this projects involves working to improve the flexibility of the SMC-ABC implementation making it competitive with other ABC implementations in Python.
+
+### Potential mentors:
+* Osvaldo Martin
 
 ## Replace backends with xarray
 
