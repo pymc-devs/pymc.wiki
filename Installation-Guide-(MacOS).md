@@ -1,17 +1,10 @@
 # PyMC3 installation on MacOS
 
-We recommend using [Anaconda](https://www.anaconda.com/) to install Python3 on MacOS, which allows for packages like PyMC3 to be installed using its `conda` utility. If you are running MacOS on Apple M1 hardware, you will instead need to install Python with [Miniforge](https://github.com/conda-forge/miniforge), as Anaconda does not yet support this new hardware.
-
+We recommend using [Anaconda](https://www.anaconda.com/) to install Python3 on MacOS, which allows for packages like PyMC3 to be installed using its `conda` utility. 
 The latest release of PyMC3 can be installed from Conda-Forge:
 
 ```console
 conda install -c conda-forge pymc3
-```
-
-or, using Miniforge, since it uses Conda-Forge as its default repository:
-
-```console
-conda install pymc3
 ```
 
 While strongly discouraged due to installation problems you could try to install PyMC3 and its dependencies via PyPI using `pip`:
