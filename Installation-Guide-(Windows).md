@@ -44,5 +44,5 @@ conda install -c conda-forge theano-pymc
 ## Optional Dependencies
 * The GLM submodule relies on [Patsy](http://patsy.readthedocs.io/en/latest/).
 * `pm.model_to_graphviz` depends on Graphviz and `pydot`:
-  * `conda install -c python-graphviz`
+  * `conda install -c conda-forge python-graphviz`
   * `pip install pydot`
