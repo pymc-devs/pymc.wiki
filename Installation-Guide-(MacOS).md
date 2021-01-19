@@ -11,6 +11,7 @@ conda install -c conda-forge mkl pymc3
 While strongly discouraged due to installation problems you could try to install PyMC3 and its dependencies via PyPI using `pip`:
 
 ```console
+pip install theano-pymc
 pip install pymc3
 ```
 
