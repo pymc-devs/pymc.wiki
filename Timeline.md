@@ -1,16 +1,18 @@
-# 2020-12-15 PyMC Timeline
+# 2021-01-27 PyMC Timeline
 What a year! What started out as a very diffuse outlook has converged to an exciting future for `PyMC3`: [We decided to stick with `Theano` as our backend, while turning it into a next-generation graph computation engine](https://pymc-devs.medium.com/the-future-of-pymc3-or-theano-is-dead-long-live-theano-d8005f8a0e9b).
 
 This means that the library you know as [`PyMC3`](https://github.com/pymc-devs/pymc3) will prevail, albeit with _some_ breaking changes coming up.
 
 Let's start with some basics:
 + With [PyMC3 v3.10.0](https://github.com/pymc-devs/pymc3/blob/master/RELEASE-NOTES.md#pymc3-3100-7-december-2020) we switched the backend from `Theano v1.0.5` to `Theano-PyMC v1.0.11`. [`Theano-PyMC`](https://github.com/pymc-devs/Theano-PyMC) is our fork that we are currently refactoring.
-+ We are continuing to refactor `Theano-PyMC` for an easier development, while making some [incremental releases](https://github.com/pymc-devs/Theano-PyMC/releases).
-+ In parallel, we're keeping the PyMC3 master branch up to date and are currently working towards a [`3.11.0` release](https://github.com/pymc-devs/pymc3/milestone/20). `3.11.0` will include some breaking changes such as treating `(1,)` shapes as vectors and dropping Python 3.6 support.
++ With [PyMC3 v3.11.0](https://github.com/pymc-devs/pymc3/blob/master/RELEASE-NOTES.md#pymc3-3110-21-january-2021) we made some long due breaking changes and fixes in PyMC3 and pinned to [`Theano-PyMC v1.1.0`](https://github.com/pymc-devs/Theano-PyMC/releases/tag/rel-1.1.0) that also breaks a few things. These breaking changes in both libraries are however easy to adapt to.
++ [`PyMC3 3.11.1`](https://github.com/pymc-devs/pymc3/milestone/21) with some more bugfixes is just around the corner.
 
-You could say that `3.10` ---> `3.11` -?-> `3.12` is a "rough ride", but the biggest change is still coming up:
+You could say that `3.10` → `3.11` is a "rough ride", but the biggest change is still coming up:
 
-A new **`RandomVariable Op`** was recently merged into `Theano-PyMC`. By switching the inner workings of PyMC3 from its `pm.Distribution` class to the new `RandomVariable`, we will open the door to many exciting possibilities. It will also dramatically simplify the inner workings of PyMC3, solving most if not all [shape problems](https://github.com/pymc-devs/pymc3/issues?q=is%3Aopen+is%3Aissue+label%3A%22shape+problem%22) and allowing us to delete huge chunks of internal code.
+A new **`RandomVariable Op`** was recently merged into `Theano-PyMC`.
+By switching the inner workings of PyMC3 from its `pm.Distribution` class to the new `RandomVariable`, we will open the door to many exciting possibilities (see [PR #4440](https://github.com/pymc-devs/pymc3/pull/4440)).
+It will also dramatically simplify the inner workings of PyMC3, solving most if not all [shape problems](https://github.com/pymc-devs/pymc3/issues?q=is%3Aopen+is%3Aissue+label%3A%22shape+problem%22) and allowing us to delete huge chunks of internal code.
 
 `Theano-PyMC` will be renamed to `Aesara` and get a [`2.0` release](https://github.com/pymc-devs/Theano-PyMC/milestone/3).
 The rename of Theano to `Aesara` and the switch of the PyMC3 internals to `RandomVariable` mandate a `PyMC3 4.0` release.
@@ -25,9 +27,9 @@ Superseding `3.x` with `4.0` focuses users and developers to that one library.
 
 ### How we'll pull it off
 As mentioned earlier, we're continuing on a slightly faster release cycle from `3.10` onwards. Here we'll focus on the following:
-+ Outsourcing docs to [`pymc-examples`](https://github.com/pymc-devs/pymc-examples)
 + Taking out deprecated functionality and streamlining the API to facilitate switching to `4.0`
 + Not touching obsolete parts that will be replaced/removed for `RandomVariable`-based models.
++ We are continuing to refactor Theano-PyMC for an easier development, while making some [incremental releases](https://github.com/pymc-devs/Theano-PyMC/releases).
 
 The switch to `RandomVariable` and `Aesara 2.0` is prepared on a `v4` branch on the main repo. This way the PR and Issue numbering remains compatible, and we can do a "The big one" PR into `master` to bump us to `4.0`.
 + Some things are still `ToDo` in the backend. See [Milestones](https://github.com/pymc-devs/Theano-PyMC/milestones?with_issues=no).
@@ -47,5 +49,5 @@ We manage this through milestones on [PyMC3](https://github.com/pymc-devs/pymc3/
 * Issues outside of milestones are considered "backlog". They don't block a release, but fixing them is still an important contribution.
 
 ## tl;dr:
-We're transplanting the inner organs of PyMC3. It's tricky, but with `4.0` your favorite library will supercharge modern probabilistic programming.
-
+We're transplanting the inner organs of PyMC3.
+It's tricky, but with `4.0` your favorite library will supercharge modern probabilistic programming.
