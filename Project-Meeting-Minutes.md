@@ -1,5 +1,49 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
+# Friday January 8, 2021
+
+## Agenda
+
+1. PyMC3/aesara discussion
+    1. Current Topics: Documentation, Maintenance & Bugs
+        1. Documentation migration: Notebooks are now a submodule and live in /pymc-examples instead. → We should put a pointer into the Readme
+            1. This is now done. README needs a bit cleanup. Marco G is working on this.
+        2. MacOS performance/installation problems  → We should improve our install instructions (in the Readme) and explicitly tell people to install dependencies through conda before using pip install on Theano/PyMC3
+            1. Make these installation instructions clearer and adapt them to the OS: one Wiki page for each OS install and link those in the README
+    2. Release Roadmap
+        1. Theano-PyMC 1.1.0 (imminent)
+            1. Currently, PyMC 3.10.0 only works with Theano-PyMC <= 1.0.12
+            2. The `PureOp` and `Op` were renamed to `Op` and `COp` respectively, because you can have an `Op` which doesn’t have a C implementation —> every custom `Op` that someone wrote will have to now inherit from `Op` instead of `PureOp`
+            3. The linkers were all moved to their module
+            4. The `gof` module is gonna be renamed to `graph`
+            → easy to migrate to though, not a lof breaking changes for users
+            → have to continue pinning Theano-PyMC in PyMC3
+        2. PyMC3 3.11.0 (depends on the above)
+            1. Will be pinned to Theano-PyMC 1.1.0, while PyMC 3.10.0 will stay pinned to Theano-PyMC 1.0.12
+        3. Criteria and Timing of Aesara 2.0
+            1. We should define such a date soon, while continuing the refactoring of the non-public code without breaking user-facing stuff.
+            2. We can continue to make major improvements like graphs rewrites in Aesara 2.1.0
+            3. `RandomVariable` is now merged in Theano-PyMC, so we can already migrate PyMC to using them, as well as getting rid of the forward sampling code.
+                1. Open issues on the PyMC3 repo to start this transition
+                2. Pretty big investment, need more than 1 person doing it
+                3. 100% a PyMC3 API refactor
+                4. Need to replace each distribution `.random` method by `RandomVariable`, including everything that uses this machinery (i.e forward sampling methods).
+                    1. Can take a look at this blog post, but we probably a minimal reproducible example of this transition to kickstart developers’ work? 
+                    2. This is actually a refactor of `pm.Model` and distributions’ `random` at the same time.
+                    3. Once this PR is done, it should be quite easy for people to implement the little changes that come out from this big change.
+                    → We should make this change as soon as possible, so that PyMC3 4.0.0 is the release directly following 3.11
+            4. See the timeline document for more information
+2. Community Updates
+    1. Collaborative Sampling Library? —> postponed to next meeting, to get people who are able to update us on that
+    2. Apply to outreachy?
+        1. Summary: Outreachy is a GSoC like project targeted at under represented minorities. Moreover, unlike next GSoC that has reduced the coding period to half the time it used to be, outreachy internships are still 3 months.
+        2. Cost: $6500. 
+3. Funding
+    1. Update on NASA/ROSES grant
+4. Journal Club next Friday (2020-01-15)
+    1. Paper suggestions?
+
+
 
 # Friday December 4, 2020
 ## Agenda
