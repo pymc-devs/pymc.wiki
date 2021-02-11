@@ -2,7 +2,7 @@
 
 New contributors should first read the [developer](https://docs.pymc.io/developer_guide.html) guide and learn the basics of [Theano-PyMC/Aesara](https://github.com/pymc-devs/Theano-PyMC). Also they should read through some of the [examples](http://pymc-devs.github.io/pymc3/examples.html) in the [PyMC3 docs](http://pymc-devs.github.io/pymc3/). 
 
-To be considered as a GSoC student, you should make a PR to PyMC3. It can be something small, like a doc fix or simple bug fix. Some beginner friendly issues can be found [here](https://github.com/pymc-devs/pymc3/labels/beginner_friendly). 
+To be considered as a GSoC student, you should make a PR to PyMC3. It can be something small, like a doc fix or simple bug fix. Some beginner friendly issues can be found [here](https://github.com/pymc-devs/pymc3/labels/beginner%20friendly). 
 
 If you are a student interested in participating, please contact us [via our Discourse site](https://discourse.pymc.io/).
 
