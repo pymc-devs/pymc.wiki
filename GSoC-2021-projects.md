@@ -4,6 +4,8 @@ New contributors should first read the [developer](https://docs.pymc.io/develope
 
 To be considered as a GSoC student, you should make a PR to PyMC3. It can be something small, like a doc fix or simple bug fix. Some beginner friendly issues can be found [here](https://github.com/pymc-devs/pymc3/labels/beginner_friendly). 
 
+If you are a student interested in participating, please contact us [via our Discourse site](https://discourse.pymc.io/).
+
 # Projects
 
 * [Improve JAX sampling](#improve-jax-sampling)
