@@ -14,6 +14,7 @@ If you are a student interested in participating, please contact us [via our Dis
 * [Replace backends with xarray](#replace-backends-with-xarray)
 * [Add better support for time-series models](#add-better-support-for-time-series-models)
 * [Dirichlet processes](#dirichlet-processes)
+* [New version refactoring](#new-version-refactoring)
 
 ## Improve JAX sampling
 
@@ -68,3 +69,10 @@ It's [currently possible](http://docs.pymc.io/notebooks/dp_mix.html) to implemen
 * Austin Rochford
 * Maxim Kochurov
 
+## New Version Refactoring
+
+We're currently working on the [next version of PyMC3](https://github.com/pymc-devs/pymc3/issues/4463) and there's a lot of refactoring to do.  Among the most important refactorings is the creation of new `RandomVariable` `Op`s to replace our existing `Distribution` classes.  This project is a great way to learn the internals of both PyMC3 and Aesara, all while affecting dramatic performance and capability improvements to PyMC3 at large.
+
+### Potential mentors:
+* Brandon Willard
+* Thomas Wiecki
