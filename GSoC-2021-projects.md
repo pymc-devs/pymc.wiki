@@ -11,6 +11,7 @@ If you are a student interested in participating, please contact us [via our Dis
 * [Improve JAX sampling](#improve-jax-sampling)
 * [Improve BART implementation](#improve-BART-implementation)
 * [Make SMC-ABC faster and more flexible](#Make-SMC-ABC-faster-and-more-flexible)
+* [Improve Bambi syntax](#Improve-Bambi-syntax)
 * [Replace backends with xarray](#replace-backends-with-xarray)
 * [Add better support for time-series models](#add-better-support-for-time-series-models)
 * [Dirichlet processes](#dirichlet-processes)
@@ -40,6 +41,16 @@ Approximate Bayesian Computation is a method to perform Bayesian inference in th
 
 ### Potential mentors:
 * Osvaldo Martin
+
+
+## Improve Bambi syntax
+
+Bambi is a high-level Bayesian model-building interface based on PyMC3. It is designed to make it extremely easy to fit Bayesian mixed-effects models common in biology, social sciences and other disciplines. It current syntax for model specification, which is based on Patsy, is limited and could be improved for a better used experience. 
+
+###
+Potential mentors
+* Osvaldo Martin
+*
 
 ## Replace backends with xarray
 
