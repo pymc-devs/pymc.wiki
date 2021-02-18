@@ -44,12 +44,12 @@ Approximate Bayesian Computation is a method to perform Bayesian inference in th
 * Osvaldo Martin
 
 
-## Improve Bambi syntax
+## Extend available models and improve formula syntax in Bambi
 
-Bambi is a high-level Bayesian model-building interface based on PyMC3. It is designed to make it extremely easy to fit Bayesian mixed-effects models common in biology, social sciences and other disciplines. It current syntax for model specification, which is based on Patsy, is limited and could be improved for a better used experience. 
+Bambi is a high-level Bayesian model-building interface built on top of PyMC3. It is designed to make it extremely easy to fit Bayesian mixed-effects models common in biology, social sciences and other disciplines. Nevertheless, it still lacks support for a variety of non linear models like splines, BARTs or Gaussian Processes. In addition, the formula syntax lacks flexibility to specify group specific effects
+(a.k.a. random effects). This project aims to improve the current formula syntax as well as expanding the models one can fit with Bambi.
 
-###
-Potential mentors
+### Potential mentors
 * Osvaldo Martin
 * Ravin Kumar
 
