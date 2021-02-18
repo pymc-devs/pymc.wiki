@@ -11,7 +11,7 @@ If you are a student interested in participating, please contact us [via our Dis
 * [Improve JAX sampling](#improve-jax-sampling)
 * [Improve BART implementation](#improve-BART-implementation)
 * [Make SMC-ABC faster and more flexible](#Make-SMC-ABC-faster-and-more-flexible)
-* [Improve Bambi syntax](#Improve-Bambi-syntax)
+* [Extend available models and improve formula syntax in Bambi](#Extend-available-models-and-improve-formula-syntax-in-Bambi)
 * [Replace backends with xarray](#replace-backends-with-xarray)
 * [Add better support for time-series models](#add-better-support-for-time-series-models)
 * [Dirichlet processes](#dirichlet-processes)
