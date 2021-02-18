@@ -25,7 +25,7 @@ Lastly, another option is to clone the repository and install PyMC3 using
 
 # Theano-PyMC Installation
 
-PyMC3 is tested on Python 3.6, 3.7, and 3.8 and depends on NumPy, SciPy, and pandas
+PyMC3 is tested on Python 3.7 and 3.8 and depends on NumPy, SciPy, and pandas
 (see [requirements.txt](https://github.com/pymc-devs/pymc3/blob/master/requirements.txt) for version
 information).
 
