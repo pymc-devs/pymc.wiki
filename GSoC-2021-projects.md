@@ -16,6 +16,7 @@ If you are a student interested in participating, please contact us [via our Dis
 * [Add better support for time-series models](#add-better-support-for-time-series-models)
 * [Dirichlet processes](#dirichlet-processes)
 * [New version refactoring](#new-version-refactoring)
+* [A toolbox to manage dimension metadata for GP models](#a-toolbox-to-manage-dimension-metadata-for-GP-models)
 
 ## Improve JAX sampling
 
