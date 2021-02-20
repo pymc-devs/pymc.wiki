@@ -98,3 +98,4 @@ In this GSoC project the goal is to analyze common challenges and come up with a
 
 ### Potential mentors:
 * Michael Osthege
+* Eric Ma
