@@ -4,7 +4,7 @@ This page aggregates information regarding PyMC3's proposal for Google's Season 
 
 ## Introductory Course Materials for New Users
 
-## Updating Documentation for Aesara Backend
+## Updating Documentation for Aesara Backend Changes
 
 # Contact Us
 
