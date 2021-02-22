@@ -1,0 +1,1 @@
+This page aggregates information regarding PyMC3's proposal for Google's Season of Docs 2021.
