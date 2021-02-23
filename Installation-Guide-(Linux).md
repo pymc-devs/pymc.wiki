@@ -44,12 +44,12 @@ This requires cloning the repository to your computer:
 
 * If you have Theano installed, please remove it and install Theano-PyMC via Conda Forge, seen below:
 
-    conda remove theano
+      conda remove theano
 
 * If you have an outdated version of Theano-PyMC, then re-install the module via Conda Forge:
 
-    conda remove theano-pymc -y
-    conda install -c conda-forge theano-pymc -y
+      conda remove theano-pymc -y
+      conda install -c conda-forge theano-pymc -y
 
 # Arviz Installation
 
