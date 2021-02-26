@@ -6,7 +6,7 @@ This means that the library you know as [`PyMC3`](https://github.com/pymc-devs/p
 Let's start with some basics:
 + With [PyMC3 v3.10.0](https://github.com/pymc-devs/pymc3/blob/master/RELEASE-NOTES.md#pymc3-3100-7-december-2020) we switched the backend from `Theano v1.0.5` to `Theano-PyMC v1.0.11`. [`Theano-PyMC`](https://github.com/pymc-devs/Theano-PyMC) is our fork that we are currently refactoring.
 + With [PyMC3 v3.11.0](https://github.com/pymc-devs/pymc3/blob/master/RELEASE-NOTES.md#pymc3-3110-21-january-2021) we made some long due breaking changes and fixes in PyMC3 and pinned to [`Theano-PyMC v1.1.0`](https://github.com/pymc-devs/Theano-PyMC/releases/tag/rel-1.1.0) that also breaks a few things. These breaking changes in both libraries are however easy to adapt to.
-+ [`PyMC3 3.11.1`](https://github.com/pymc-devs/pymc3/milestone/21) with some more bugfixes is just around the corner.
++ [`PyMC3 3.11.1`](https://github.com/pymc-devs/pymc3/blob/master/RELEASE-NOTES.md#pymc3-3111-12-february-2021) added a bunch of bugfixes.
 
 You could say that `3.10` → `3.11` is a "rough ride", but the biggest change is still coming up:
 
@@ -14,8 +14,9 @@ A new **`RandomVariable Op`** was recently merged into `Theano-PyMC`.
 By switching the inner workings of PyMC3 from its `pm.Distribution` class to the new `RandomVariable`, we will open the door to many exciting possibilities (see [PR #4440](https://github.com/pymc-devs/pymc3/pull/4440)).
 It will also dramatically simplify the inner workings of PyMC3, solving most if not all [shape problems](https://github.com/pymc-devs/pymc3/issues?q=is%3Aopen+is%3Aissue+label%3A%22shape+problem%22) and allowing us to delete huge chunks of internal code.
 
-`Theano-PyMC` will be renamed to `Aesara` and get a [`2.0` release](https://github.com/pymc-devs/Theano-PyMC/milestone/3).
-The rename of Theano to `Aesara` and the switch of the PyMC3 internals to `RandomVariable` mandate a `PyMC3 4.0` release.
+`Theano-PyMC` was renamed and released with [`Aesara v2.0`](https://github.com/pymc-devs/aesara/releases/tag/rel-2.0.0).
+The [rename of Theano to `Aesara`](https://github.com/pymc-devs/pymc3/pull/4471) and the switch of the PyMC3 internals to `RandomVariable` mandate a `PyMC3 4.0` release.
+The development for that happens on the [`v4` branch]()
 
 ### Why not start fresh with a new package "PyMC4"?
 Yeah, about that...
