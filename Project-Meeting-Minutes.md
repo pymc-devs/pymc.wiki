@@ -1,5 +1,66 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
+# Friday February 5, 2021 
+
+## Agenda
+1. PyMC3/Aesara discussion
+    1. Status update
+        1. PyMC3 3.11.1 release
+        2. Upgrade of PyMC3 backend from Theano-PyMC to Aesara
+        3. RandomVariable PR
+        4. We’ll switch to Semantic Versioning starting in 4.0
+    2. Documentation, Maintenance & Bugs
+2. Summer internships
+    1. Google Summer of Code 2021
+    2. Outreachy
+    3. Google Season of Docs?
+3. Funding
+    1. Update on NASA/ROSES grant
+4. Journal Club 
+    1. Paper suggestions?
+
+
+## Notes
+- Will have further discussion of “how much” semantic versioning we will use
+    - Marco G points out that it will mean maintaining branches for each major/minor/bugfix version
+        - this adds maintainer version, but probably not contributor
+    - Also a question of how long we port back bug-fixes to old versions
+        - Seems like there’s a consensus that it is too much work to maintain things that are not at HEAD
+        - [editor] I’m a little behind, apologies if I missed the counterpoint here
+- Doc/maint/bugs
+    - Michael O may be able to run all the notebooks and ping on the stuff that is not passing for 3.11.1
+- Aesara
+    - There’s a random variable PR that’s quite big. coming along pretty quickly.
+    - Check out bullet points here and can start making PRs to the 4.0 branch
+        - Should we make v4 the master branch? 
+            - Brandon says we might want to wait until “majority passes” instead of “majority fails”
+            - Lots of distributions need random variable operators - pretty straightforward, but a little bit of effort.
+        - How do we make sure nobody makes PRs that work on old version, but not v4?
+            - Let’s definitely communicate quickly with new PRs about the changes
+            - Add notice to pull request template (should @ tag someone here)
+        - Question: why dispatch pattern rather than OOP?
+            - [Arguably] cleaner
+            - Hard to annotate nodes with methods. Can work, but it is a kludge.
+                - The stuff that is carried around is in the `.tag`
+                - Should update to use aesara’s printing subsystem for graphviz stuff
+- GSoC
+    - List of ideas here
+    - We should perhaps apply to Outreachy
+        - GSoC is half the time of coding, so projects are smaller
+        - Outreachy focuses on underrepresented groups, still 3 months
+        - Costs $6500 to do Outreachy (price of 1 intern, but gives access to possibly more than 1)
+        - Check (with @Chris F ) if we have the money
+    - GSoD is later in the year, but good idea
+        - Can create a wiki page (@Sayam K?) with ideas to add to until then
+- NASA/ROSES
+    - Stan/ArviZ in on grant
+    - Takes ~180 days to decide. Let’s see in November/December!
+    - Is there contract negotiation?
+        - NumFOCUS gets some money, and will hopefully handle haggling with NASA (in case this comes out well 😄 )
+    - Ask Ravin if you want to see the grant!
+- Papers
+    - Lots of people have papers almost out, but there are robots to maintain in the meantime
+
 # Friday January 8, 2021
 
 ## Agenda
