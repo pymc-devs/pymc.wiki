@@ -14,14 +14,19 @@ source: https://documentation.divio.com/
 
 
 ## Introductory Course Materials for New Users
+(Michael) We have two places with notebooks: Examples and Gallery. I'm often confused by myself and have to look in both places when I'm looking for a specific notebook. I think we should merge the two.
 
 ## Move Documentation away from Sphinx
+(Michael) I don't think moving away from Sphinx should be a goal. Sphinx vs. MkDocs is just a technicality in the docs backend. Theme, navigation and content are important instead.
 
 ## Splitting library and project docs
 (Oriol) I think it would be good to try to separate as much as possible the docs on the library from the docs on the project.
 The docs on the library should probably be mostly built with sphinx/mkdocs (notebooks, api, guides... should allow changing versions ideally), whereas the docs on the project don't have any requirement really, don't need to have multiple versions, should contain info about generic learning (books, resources...) that don't change depending on the pymc version, about project governance, about the community, how to support the project... 
 
 Side note: it could help easing the transition away from sphinx if we decide to go with that. 
+
+(Michael) We have a few project docs in the PyMC3 Github Wiki, which is also not great. But we should at least link them.
+
 
 ## References for ideas:
 
