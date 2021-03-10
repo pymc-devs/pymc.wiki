@@ -1,40 +1,29 @@
-# 2021-02-26 PyMC Timeline
-What a year! What started out as a very diffuse outlook has converged to an exciting future for `PyMC3`: [We decided to stick with `Theano` as our backend, while turning it into a next-generation graph computation engine](https://pymc-devs.medium.com/the-future-of-pymc3-or-theano-is-dead-long-live-theano-d8005f8a0e9b).
+# 2021-03-10 PyMC Timeline
+What a year! What started out as a very diffuse outlook has converged to an exciting future for `PyMC3`: Our backend changed from `Theano` through `Theano-PyMC` into `Aesara`, a next-generation graph computation engine.
 
-This means that the library you know as [`PyMC3`](https://github.com/pymc-devs/pymc3) will prevail, albeit with _some_ breaking changes coming up.
+This means that the library you know as [`PyMC3`](https://github.com/pymc-devs/pymc3) will prevail after all, albeit with _some_ breaking changes coming up.
 
-Let's start with some basics:
-+ With [PyMC3 v3.10.0](https://github.com/pymc-devs/pymc3/blob/master/RELEASE-NOTES.md#pymc3-3100-7-december-2020) we switched the backend from `Theano v1.0.5` to `Theano-PyMC v1.0.11`. [`Theano-PyMC`](https://github.com/pymc-devs/Theano-PyMC) is our fork that we are currently refactoring.
-+ With [PyMC3 v3.11.0](https://github.com/pymc-devs/pymc3/blob/master/RELEASE-NOTES.md#pymc3-3110-21-january-2021) we made some long due breaking changes and fixes in PyMC3 and pinned to [`Theano-PyMC v1.1.0`](https://github.com/pymc-devs/Theano-PyMC/releases/tag/rel-1.1.0) that also breaks a few things. These breaking changes in both libraries are however easy to adapt to.
-+ [`PyMC3 3.11.1`](https://github.com/pymc-devs/pymc3/blob/master/RELEASE-NOTES.md#pymc3-3111-12-february-2021) added a bunch of bugfixes.
+First of all, the 3 in PyMC3 no longer has anything to do with the package version.
+Better think of it as "PyMC for Python 3" compared to the predecessor ["PyMC2"](https://github.com/pymc-devs/pymc).
 
-You could say that `3.10` → `3.11` is a "rough ride", but the biggest change is still coming up:
+`PyMC3 v3` depends on `theano(-pymc)` whereas `pymc3 v4` depends on `aesara`.
 
-A new **`RandomVariable Op`** was recently merged into `Theano-PyMC`.
-By switching the inner workings of PyMC3 from its `pm.Distribution` class to the new `RandomVariable`, we will open the door to many exciting possibilities (see [PR #4440](https://github.com/pymc-devs/pymc3/pull/4440)).
-It will also dramatically simplify the inner workings of PyMC3, solving most if not all [shape problems](https://github.com/pymc-devs/pymc3/issues?q=is%3Aopen+is%3Aissue+label%3A%22shape+problem%22) and allowing us to delete huge chunks of internal code.
+Branches:
++ [`master`](https://github.com/pymc-devs/pymc3/tree/master) has already switched to Aesara. The next release from this branch will be [`pymc3==4.0.0`](https://github.com/pymc-devs/pymc3/milestone/19).
++ [`v3`](https://github.com/pymc-devs/pymc3/tree/v3) is for backporting critical bugfixes. The next release from this branch will be [`pymc3==3.11.2`](https://github.com/pymc-devs/pymc3/milestone/20).
++ [`v4`](https://github.com/pymc-devs/pymc3/tree/v4) is our development branch for [`pymc3==4.0.0`](https://github.com/pymc-devs/pymc3/milestone/19). It will eventually merge into `master`.
 
-`Theano-PyMC` was renamed and released with [`Aesara v2.0`](https://github.com/pymc-devs/aesara/releases/tag/rel-2.0.0).
-The [rename of Theano to `Aesara`](https://github.com/pymc-devs/pymc3/pull/4471) and the switch of the PyMC3 internals to `RandomVariable` mandate a `PyMC3 4.0` release.
-The development for that happens on the [`v4` branch](https://github.com/pymc-devs/pymc3/tree/v4).
+### Why are we excited about PyMC3 `v4`?
+We are currently switching the internals of  **`RandomVariable Op`** was recently merged into `Theano-PyMC`.
+We are currently switching the inner workings of PyMC3 from its `pm.Distribution` class to the new `RandomVariable` `Op` that was introduced by [`Theano-PyMC 1.0.13`](https://github.com/pymc-devs/aesara/releases/tag/rel-1.0.13).
+This dramatically simplifies prior/posterior predictive sampling, solves most if not all [shape problems](https://github.com/pymc-devs/pymc3/issues?q=is%3Aopen+is%3Aissue+label%3A%22shape+problem%22) and allows us to delete huge chunks of internal code.
 
-### Why not start fresh with a new package "PyMC4"?
-Yeah, about that...
-
-Even though the internals of `PyMC3 4.0` will be quite different to `PyMC3 3.x`, we can keep the user-facing API largely identical. Custom distributions will have to be refactored, but most models will work just fine! The same is true for commonly used functions for sampling and prior/posterior predictive.
-
-We only have the capacity to maintain and develop one PyMC library.
-Superseding `3.x` with `4.0` focuses users and developers to that one library.
+Even though the internals of `PyMC3 4.x` will be quite different to `PyMC3 3.x`, we can keep the user-facing API largely identical.
+Custom distributions will have to be refactored, but most models will work just fine!
+The same is true for commonly used functions for sampling and prior/posterior predictive.
 
 ## Contributing
-Switching the inner workings of PyMC3 while keeping large parts of its user-facing API unaffected is a bit like open heart surgery.
-It requires good planning, concentration and swift execution, but brings great benefits compared to the alternatives.
-
-We manage this through milestones on [PyMC3](https://github.com/pymc-devs/pymc3/milestones) and [Aesara](https://github.com/pymc-devs/aesara/milestones).
+Check out milestones on [PyMC3](https://github.com/pymc-devs/pymc3/milestones) and [Aesara](https://github.com/pymc-devs/aesara/milestones).
 * Everything in the `vNext` milestone has topmost priority.
 * Issues in milestones later than `vNext` may depend on things from a previous milestone.
 * Issues outside of milestones are considered "backlog". They don't block a release, but fixing them is still an important contribution.
-
-## tl;dr:
-We're transplanting the inner organs of PyMC3.
-It's tricky, but with `4.0` your favorite library will supercharge modern probabilistic programming.
