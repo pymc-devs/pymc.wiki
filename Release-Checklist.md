@@ -15,6 +15,7 @@ After the last step, the [GitHub Action "release-pipeline"](https://github.com/p
 + The `release-pipeline` has a `test-install-job`, which can fail if the PyPI index did not update fast enough.
 
 ## Post-release steps
++ Head over to [Zenodo](https://zenodo.org/record/4603970) and copy the version specific DOI-bade into the [release notes](https://github.com/pymc-devs/pymc3/releases)
 + Rename and close the release milestone and open a new "vNext" milestone
 + Monitor the update the [conda-forge/pymc3-feedstock](https://github.com/conda-forge/pymc3-feedstock) repository for new PRs. The bots should automatically pick up the new version and open a PR to update it. Manual intervention may be required though (see the repos PR history for examples).
 + Re-run notebooks with the new release (see https://github.com/pymc-devs/pymc-examples)
