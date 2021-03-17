@@ -2,14 +2,16 @@
 
 ## About PyMC3
 
-In this section, tell us about your organization or project in a few short paragraphs. What problem does your project solve? Who are your users and contributors? How long has your organization or project been in existence? Give some context to help us understand why funding your proposal would create a positive impact in open source and the world.
+**In this section, tell us about your organization or project in a few short paragraphs. What problem does your project solve? Who are your users and contributors? How long has your organization or project been in existence? Give some context to help us understand why funding your proposal would create a positive impact in open source and the world.**
 
-GloriousPickle (current version 1.2.3, first release in 2009) is an MIT-licensed library for easily calculating the perfect ratio of salt, sugar, vinegar, and spices for every possible pickleable vegetable, in quantities ranging from a single solitary baby cucumber to container-shiploads of radishes. Our contributors are pickle enthusiasts from all around the world, and our users are home chefs, restaurant chefs, and people working in logistics for large food-processing companies and organizations. Our largest user is an organization that helps food banks turn short-shelf-life vegetables into stable jars of pickles, helping feed hungry people in many communities and reducing food waste. In addition, our users send us optional metrics about their use of GloriousPickle, which we use to produce the PickleSet, a large dataset for creating new pickle recipes through machine learning.
+PyMC3 is a prominent open source probabilistic programming framework for Python, having been forked over 1,300 times and starred over 5,400 times on GitHub. It provides a high-level user API for specifying and fitting Bayesian models that allows applied users to focus on solving the scientific problem at hand, rather than on the mechanics of Bayesian computation. Being a general-purpose probabilistic programming package, PyMC3 is used across a range of scientific domains in both industry and academic settings.
+
+PyMC3 (Salvatier, Wiecki, & Fonnesbeck, 2016) is a prominent open source probabilistic programming framework for Python, having been forked over 1,300 times and starred over 5,400 times on GitHub. It provides a high-level user API for specifying and fitting Bayesian models that allows applied users to focus on solving the scientific problem at hand, rather than on the mechanics of Bayesian computation. Given that Python is the dominant scientific programming language and that PyMC3 is designed in the style and philosophy of Python (i.e. Pythonic) it lowers barriers to entry for using Bayesian modeling by offering familiar data structures, conventions and execution environments, while still providing state-of-the-art inference methods.
 
 ## About the project
 
 Your project’s problem
-Tell us about the problem your project will help solve. Why is it important to your organization or project to solve this problem?
+**Tell us about the problem your project will help solve. Why is it important to your organization or project to solve this problem?**
 
 Users want to be able to add information about new spices and other ingredients (especially ingredients from non-European cuisines) to the GloriousPickle tool. Unfortunately, the process for adding this information is not documented well, which means potential contributors have to open an issue in the project to get help (or they just give up altogether). The process also assumes that contributors are already familiar with our pull request process and with GitHub, although many of our users are not professional developers.
 
