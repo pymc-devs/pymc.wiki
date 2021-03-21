@@ -11,6 +11,7 @@ source: https://documentation.divio.com/
 
 (Oriol) I personally think that we are lacking on the explanation side, things like an architecture doc like it was proposed in slack (not sure if it was Brandon or Luciano) would be great resources, and I think they would mostly benefit devs, especially now with the v4 updates.
 * a sidebar, there are many themes like the rtd ones or the pydata (if we want to keep using a bootstrap based theme) that add a sidebar automatically, chaning from `conf.py` is easy, we'd just have to choose the new theme
+* (Ricardo) Add links to relevant source code from docs. See: https://rhettinger.wordpress.com/2011/01/28/open-your-source-more/
 
 
 ## Introductory Course Materials for New Users
