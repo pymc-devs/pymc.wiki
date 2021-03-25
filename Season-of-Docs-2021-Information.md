@@ -1,4 +1,4 @@
-This page aggregates information regarding PyMC3's proposal for Google's Season of Docs 2021.
+Welcome to the ideas page for the PyMC3 entry in the 2021 Season of Docs. This page aggregates information regarding PyMC3's proposal, to give candidate writers an idea of what we are looking for to improve our project's documentation this year.
 
 # Ideas
 
