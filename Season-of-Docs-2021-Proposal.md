@@ -1,66 +1,52 @@
-# TITLE OF PROPOSAL
+# Bringing Probabilistic Programming to the Masses: Fundamental Updates to PyMC3's Teaching Materials
 
 ## About PyMC3
 
-**In this section, tell us about your organization or project in a few short paragraphs. What problem does your project solve? Who are your users and contributors? How long has your organization or project been in existence? Give some context to help us understand why funding your proposal would create a positive impact in open source and the world.**
-
-PyMC3 is a prominent open source probabilistic programming framework for Python, having been forked over 1,300 times and starred over 5,400 times on GitHub. It provides a high-level user API for specifying and fitting Bayesian models that allows applied users to focus on solving the scientific problem at hand, rather than on the mechanics of Bayesian computation. Being a general-purpose probabilistic programming package, PyMC3 is used across a range of scientific domains in both industry and academic settings.
-
-PyMC3 (Salvatier, Wiecki, & Fonnesbeck, 2016) is a prominent open source probabilistic programming framework for Python, having been forked over 1,300 times and starred over 5,400 times on GitHub. It provides a high-level user API for specifying and fitting Bayesian models that allows applied users to focus on solving the scientific problem at hand, rather than on the mechanics of Bayesian computation. Given that Python is the dominant scientific programming language and that PyMC3 is designed in the style and philosophy of Python (i.e. Pythonic) it lowers barriers to entry for using Bayesian modeling by offering familiar data structures, conventions and execution environments, while still providing state-of-the-art inference methods.
+PyMC3 (Salvatier, Wiecki, & Fonnesbeck, 2016) is a prominent open source probabilistic programming framework for Python, having been forked over 1,300 times and starred over 5,400 times on GitHub. It provides a high-level user API for specifying and fitting Bayesian models that allows applied users to focus on solving the their particular scientific problem, rather than on the mechanics of Bayesian statistical computation. Being a general-purpose probabilistic programming package, PyMC3 is used across a range of scientific domains in both industry and academic settings. Given that Python is the dominant scientific programming language and that PyMC3 is designed in the style and philosophy of Python (i.e. Pythonic) it lowers barriers to entry for using Bayesian modeling by offering familiar data structures, conventions and execution environments, while still providing state-of-the-art inference methods. PyMC3 makes an impact because it allows scientists of varying backgrounds to apply Bayesian methods to their data without having to be either expert programmers or statisticians.
 
 ## About the project
 
-Your project’s problem
-**Tell us about the problem your project will help solve. Why is it important to your organization or project to solve this problem?**
+The current documentation for PyMC3 is largely the product of a slow accumulation of high-quality examples and case studies of how the software can be used. The advent of Jupyter notebooks over the past 10 years has made it extremely easy for developers and users to summarize and present data science applications. Thus, the project has expediently constructed a very large corpus of notebooks that serves as the primary documentation. While these notebooks are generally of high quality and cover most of PyMC's important functionality, the result is a somewhat *ad hoc* set of documentation that is lacking in consistency and cohesion.
 
-Users want to be able to add information about new spices and other ingredients (especially ingredients from non-European cuisines) to the GloriousPickle tool. Unfortunately, the process for adding this information is not documented well, which means potential contributors have to open an issue in the project to get help (or they just give up altogether). The process also assumes that contributors are already familiar with our pull request process and with GitHub, although many of our users are not professional developers.
-
-The more ingredient information we have, the more useful GloriousPickle is to all of our users!
+A large section of the PyMC3 current (and hopefully future) user base consists of scientists, engineers, and other applied users who are looking to extract inference from their data, using the most effective tools available to them. Our project prides itself on making relatively advanced analytical methods available to a diverse set of users, primiarily due to an intuitive, expressive, and powerful software API that makes model building and fitting as simple as possible. We believe that having effective documentation will dramatically increase the adoption of PyMC3 by new users, and allow all users to maximize the utility of the software by teaching them to use it optimally. 
 
 ## Season of Docs Project Scope
 
 Tell us about what documentation your organization will create, update, or improve. If some work is deliberately not being done, include that information as well. Include a time estimate, and whether you have already identified organization volunteers and a technical writer to work with your project.
 
-The GloriousPickle project (code-named PicklePlus) will:
+We are confident that the 2021 Season of Docs will fundamentally improve the usability and effectiveness of PyMC3's documentation. There are three main aspects to the project that will help to realize this goal:
 
-Audit the existing documentation and create a friction log of the current documentation for the three top use cases (adding a new ingredient, adding a variant ingredient, and updating or correcting information about an ingredient).
-Using the friction log as a guide for understanding the gaps in the documentation, create updated documentation for the top use cases.
-Create a quick “cheat sheet” to help contributors new to pull requests and GitHub to help them be able to use our process.
-Incorporate feedback from documentation testers (volunteers in the project) and the wider GloriousPickle community.
-Work with the release team to update the documentation on the GloriousPickle site, and to create a process for keeping the documentation in sync with the update tool going forward.
-Work that is out-of-scope for this project:
+- **Integration** of the existing standalone content into learner-focused guides that link components to one another in order to help users make sound decisions regarding the use of the software.
+- **Revision** of the tutorials and guides to reflect the important changes to the library that are currently underway, and to give them consistency, in terms of notation and language.
+- **Expansion** of the scope of the documentation in two ways: 1) toward helping users better understand the methods that PyMC3 offers, including how and when to use them effectively, and 2) supporting developers by properly documenting the underlying software architecture.
 
-This project will not create a process for cross-linking between different spellings or names for the same ingredient.
-This project will not create any GitHub tutorials; instead, the cheat sheet will link to existing material that is relevant and helpful.
-We have two strong technical writing candidates for this project, and we estimate that this work will take three months to complete. The GloriousPickle PickleDocs SIG and @GloriousPicklePat (the core maintainer of the ingredient-adding API) have committed to supporting the project.
+Thus, we are not looking for a complete re-write of the PyMC3 documentation, but rather a re-application of the existing material, with augmentation in the identified areas of weakness.
+
+We anticipate this project to require 3-4 months to complete.
 
 ## Measuring Project Success
 
-How will you know that your new documentation has helped solve your problem? What metrics will you use, and how will you track them?
+The effectiveness of Season of Docs updates to the PyMC3 documentation will be measured qualitatively and quantitatively. Qualitative information will include:
 
-GloriousPickle receives an average of ten pull requests a quarter to add or update new ingredients (tagged ‘ingredient’). The majority of these pull requests (>60%) are from previous contributors. We believe that this improved documentation will result in more pull requests and more pull requests from new contributors. Since most of our active contributors began by adding ingredients, we also think improving this documentation will result in more active contributors overall.
+- questions and discussion on the PyMC3 Discourse page related to software functionality not previously covered by the documentation.
+- referrals of Discourse questions to sections of the improved documentation.
+- feedback from users and contributors that directly references the documentation updates.
 
-We will track two metrics (number of ingredient-related pull requests and number of pull requests from new contributors) monthly after the documentation is published. We will also track the number of contributors who have made more than three contributions overall, starting quarterly after the documentation is published.
+Quantitative measures of the impact of the new documentation will include:
 
-We would consider the project successful if, after publication of the new documentation:
+- change in number of visits to the documentation website year over year, as measured by Google Analytics.
+- change in the number of downloads and forks of the project on GitHib, relative to the change in past years.
+- change in the number of active participants on the PyMC3 Discourse site, relative to that in past years.
 
-The number of ingredient-related pull requests increases by 20%
-The number of pull requests from new contributors increases by 15%
-The number of contributors who have made >3 contributions increases by 10% (beginning the quarter after the documentation is published)
-Project budget
-General guidelines
-You can include your budget in your proposal, or as a separate link. If your budget is fewer than ten items, we recommend including it in your proposal.
-All budgets should be in US dollars. We expect grants to range from US$5000 to US$15000; if your project is outside of that range, please provide additional information to justify your budget.
-We expect the bulk of your budget (60-70% minimum) to be allocated to the technical writer working on your project. We recommend budgeting on a per-project basis wherever possible.
-We expect open source projects to use open source tools whenever possible; if your project absolutely requires funds for proprietary software licenses or support, please include a justification for the amount.
-Other possible expenses include:
-Design work to create branding, logos, templates, or other design assets for your documentation site
-Minimal amounts (<US$200) for project swag (t-shirts or stickers for your participants). If you use the Season of Docs logo, it must be accompanied by your project or organization logo or name. Your swag may not use the name Google.
-Minimal stipends for volunteers who take on considerable mentorship or guidance roles in the project (we recommend no more than $500 per volunteer, please)
-Downstream donations to other open source projects should be no more than 10% of your budget total.
-Include other budget items as needed, along with justification for the amount sought. Expense justifications should highlight how the expenditure will contribute to the success of the project as a whole.
+Clearly, each of these are noisy, indirect measurements of the success of any new documentation, as it is confounded with any number of other factors that may influence each of these metrics. However, given the demonstrated importance of documentation on the success of other projects, we feel confident that some signal will be correlated with a successful (or unsuccessful, we hope not) rollout of an upgraded set of documentation. Thus, in this sense, we are even evaluating quantitative information qualitatively.
 
-## Budget
+## Project Budget
 
-## Additional Information
+
+
+| Item  | Cost  | Cumulative  | Notes  |
+|---|---|---|---|
+| Writer Compensation  | $8000  | $8000  |   |
+| 2 Mentors  |  $1000 | $9000  |   |
+| 5 PyMC3 Coffee Mugs  | $120  |  $9120 | Appreciation for active documentation contributors  |
 
