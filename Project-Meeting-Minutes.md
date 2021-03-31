@@ -1,5 +1,29 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
+# Friday March 5, 2021  10Eastern/15UTC/16Europe @ Google Meet
+
+## Agenda
+1. PyMC3/Aesara discussion
+    1. Project status updates
+    2. Documentation, Maintenance & Bugs
+2. Summer internships updates
+    1. Google Summer of Code 2021
+    2. Outreachy
+    3. Google Season of Docs
+3. Funding
+    1. CZI “Essential Open Source Software for Science”
+4. Journal Club 
+    1. Next meeting, March 19
+
+## Notes
+
+We would like to merge v4 into master so that it gets more attention, but there is concern that it would destabilize master.
+
+Perhaps it would be a good idea to create a `v3_stable` branch that people could use if they need stability (and for bugfixes), then go ahead and merge v4 into master.
+
+Do GSoC mentors have to be PyMC project devs?
+
+
 # Friday February 5, 2021 
 
 ## Agenda
