@@ -4,7 +4,7 @@ PyMC3 has a very rich notebook (NB) gallery. With the goal of standardizing and 
 
     ```python
     RANDOM_SEED = 8927
-    np.random.seed(RANDOM_SEED)
+    rng = np.random.default_rng(RANDOM_SEED)
     az.style.use("arviz-darkgrid")
     ```
 
