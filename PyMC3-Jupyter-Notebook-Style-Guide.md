@@ -8,7 +8,7 @@ PyMC3 has a very rich notebook (NB) gallery. With the goal of standardizing and 
     az.style.use("arviz-darkgrid")
     ```
 
-    A good practice is also to set a random seed as above, to improve reproducibility. Also, please check convergence (e.g. `assert all(r_hat < 1.03)`) because we sometime re-run notebooks automatically without carefully checking each one.
+    A good practice _when generating synthetic data_ is also to set a random seed as above, to improve reproducibility. Also, please check convergence (e.g. `assert all(r_hat < 1.03)`) because we sometime re-run notebooks automatically without carefully checking each one.
 
 2. We run some code-quality checks on our notebooks during Continuous Integration. The easiest way to make sure your notebook(s) pass the CI checks is using [pre-commit](https://github.com/pre-commit/pre-commit). You can install it with
 
@@ -49,10 +49,10 @@ PyMC3 has a very rich notebook (NB) gallery. With the goal of standardizing and 
 
     ```python
     %load_ext watermark
-    %watermark -n -u -v -iv -w
+    %watermark -n -u -v -iv -w (-p theano xarray)
     ```
 
-    `watermark` should be in your virtual environment if you installed our `requirements-dev.txt`. Otherwise, just run `pip install watermark`.
+    `watermark` should be in your virtual environment if you installed our `requirements-dev.txt`. Otherwise, just run `pip install watermark`. The `p` flag is optional but should be added if Theano (or Aesara if in `v4`) or xarray are not imported explicitly.
     This will also be checked by `pre-commit` (because we all forget to do things sometimes 😳).
 
 You're all set now 🎉 You can push your changes, open a pull request, and, once it's merged, rest with the feeling of a job well done 👏 
