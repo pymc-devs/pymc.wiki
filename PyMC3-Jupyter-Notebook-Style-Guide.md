@@ -10,6 +10,15 @@ PyMC3 has a very rich notebook (NB) gallery. With the goal of standardizing and 
 
     A good practice _when generating synthetic data_ is also to set a random seed as above, to improve reproducibility. Also, please check convergence (e.g. `assert all(r_hat < 1.03)`) because we sometime re-run notebooks automatically without carefully checking each one.
 
+1. Use a `try... except` clause to load the data and use `pm.get_data` in the except path. This will ensure that users who have cloned pymc-examples repo will read their local copy of the data while also downloading the data from github for those who don't have a local copy. Here is one example:
+
+    ```python
+    try:
+        df_all = pd.read_csv("../data/file.csv", ...)
+    except:
+        df_all = pd.read_csv(pm.get_data("file.csv"), ...)
+    ```
+
 2. We run some code-quality checks on our notebooks during Continuous Integration. The easiest way to make sure your notebook(s) pass the CI checks is using [pre-commit](https://github.com/pre-commit/pre-commit). You can install it with
 
     ```bash
