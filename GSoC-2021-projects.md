@@ -51,7 +51,7 @@ Bambi is a high-level Bayesian model-building interface built on top of PyMC3. I
 (a.k.a. random effects). This project aims to improve the current formula syntax as well as expanding the models one can fit with Bambi.
 
 ### Potential mentors
-* Osvaldo Martin
+* Thomas Wiecki
 * Ravin Kumar
 
 ## Replace backends with xarray
