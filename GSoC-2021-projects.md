@@ -42,6 +42,7 @@ Approximate Bayesian Computation is a method to perform Bayesian inference in th
 
 ### Potential mentors:
 * Osvaldo Martin
+* Junpeng Lao
 
 
 ## Extend available models and improve formula syntax in Bambi
