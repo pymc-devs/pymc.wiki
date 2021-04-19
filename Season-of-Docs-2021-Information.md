@@ -36,4 +36,4 @@ In addition to a rethinking and expansion of our current documentation materials
 
 # Contact Us
 
-The best way to contact the PyMC3 development team is via the [project Discourse site](https://discourse.pymc.io/).
+If you are interested in applying for the funded writer position, please send a CV and writing sample to fonnesbeck at gmail dot com. There will be opportunities for the community to contribute to this effort also, and details of this will be posted to our [Discourse site](https://discourse.pymc.io/) in the near future.
