@@ -6,7 +6,8 @@ __!! Do not `pip install` without first installing dependencies with `conda`!!__
 
 ```
 # starting out with a fresh environment
-conda create -n mypm3env python=3.8 mkl-service libpython m2w64-toolchain scipy matplotlib pandas
+conda create -c msys2 -c conda-forge -n mypm3env python=3.8 mkl-service libpython m2w64-toolchain scipy matplotlib pandas
+conda activate mypm3env
 
 # or with an existing one
 conda install mkl-service libpython m2w64-toolchain scipy
