@@ -1,6 +1,43 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
-# Friday March 5, 2021  10Eastern/15UTC/16Europe @ Google Meet
+# Friday April 2, 2021  
+
+
+## Agenda
+1. PyMC3/Aesara discussion
+    1. Aesara distributions - are we already feature-complete w.r.t. numpy.random dists?
+        1. → Ravin will take a look
+    2. Status of v4 branch
+        1. New imputation mechanism was recently merged - now realized through masking instead of creating new tensors.
+        2. Subtensor indexing now works for log-likelihoods - this allows, for example to do switching between different priors (like in a model comparison) using indexing. There are other ways to achieve the same mathematically, but the indexing is more elegant. (We should probably write a demo notebook for the gallery! Also this is something few other PPLs can do.)
+        3. Outstanding tasks
+    3. Brandon mentioned something about having to drop jax? → We don’t have to drop JAX. Some new features just won’t work with new JAX versions.
+        1. https://smartinference.slack.com/archives/CCU6WGM5L/p1617310119041300
+        2. Someone needs to dig into JAX and understand what’s going on below omnistaging
+            1. We’re uncertain about how omnistaging affects model or which ones
+            2. It might just be new dynamic indexing functionality that is affected
+            3. We do want all features to be supported
+            4. Current tests that are failing now seemed like by that point it should have been a constant
+                1. Regardless no tests have been completely disabled at this moment
+        3. Numba backend is looking promising
+    4. Shape/dims/size discussion
+        1. We all agree that “size” is internally the right way to thing about RV dimensionality/broadcasting.
+        2. We all agree that “dims” are much more useful than “shape”.
+        3. We’ll implement dedicated backwards compat. functions for the RV so we can keep supporting existing implementations
+    5. DensityDist, Mixture, Bounds, Variational inference are the biggest not-yet-dealt-with things in v4
+        1. For DensityDist we’ll reduce the supported API to something reasonably simple.
+        2. VI internals are still broken
+        3. intX problem (PR by Max) about downcasting
+        4. Mixture - Brandon will probably give inputs here
+    6. Branches: We want to rename master→main and merge v4→main.
+    7. We’ll need a “Guide to v4” → Ricardo will work on this based on API Quickstart notebook
+    8. We strongly favor building the docs with Readthedocs (it can be done) so their build is automated and we can have versioned docs. This is something we should get done before Google Season of Docs already.
+2. Summer internships updates
+    1. Google Summer of Code 2021
+    2. Outreachy
+    3. Google Season of Docs
+
+# Friday March 5, 2021 
 
 ## Agenda
 1. PyMC3/Aesara discussion
