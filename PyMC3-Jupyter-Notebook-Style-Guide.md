@@ -15,7 +15,7 @@ PyMC3 has a very rich notebook (NB) gallery. With the goal of standardizing and 
     ```python
     try:
         df_all = pd.read_csv("../data/file.csv", ...)
-    except:
+    except FileNotFoundError:
         df_all = pd.read_csv(pm.get_data("file.csv"), ...)
     ```
 
