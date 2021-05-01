@@ -54,11 +54,11 @@ PyMC3 has a very rich notebook (NB) gallery. With the goal of standardizing and 
     # fmt: on
     ```
 
-3. Once you're finished with your NB, add a very last cell with [the watermark package](https://github.com/rasbt/watermark). This will automatically print the versions of Python and the packages you used to run the NB -- reproducibility rocks!
+3. Once you're finished with your NB, add a very last cell with [the watermark package](https://github.com/rasbt/watermark). This will automatically print the versions of Python and the packages you used to run the NB -- reproducibility rocks! Here is some example code. Note that the `-p` argument may not be necessary (or it may need to have different libraries as input), but all the other arguments must be present.
 
     ```python
     %load_ext watermark
-    %watermark -n -u -v -iv -w (-p theano xarray)
+    %watermark -n -u -v -iv -w -p theano,xarray
     ```
 
     `watermark` should be in your virtual environment if you installed our `requirements-dev.txt`. Otherwise, just run `pip install watermark`. The `p` flag is optional but should be added if Theano (or Aesara if in `v4`) or xarray are not imported explicitly.
