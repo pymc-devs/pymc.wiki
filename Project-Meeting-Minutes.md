@@ -1,5 +1,54 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
+# Friday May 7, 2021  
+
+## Agenda
+1. PyMC3/Aesara discussion
+    1. GLM submodule deprecation
+    2. Status of v4 branch
+        1. Need to resolve "Merge v4 into master” milestone blockers ASAP
+    3. Timeline/roadmap
+2. Summer internships updates
+    1. Google Season of Docs
+        1. Review of candidates
+        2. Timeline for project
+        3. Switch to automated ReadTheDocs build beforehand?
+    2. Google Summer of Code 2021
+    3. Outreachy
+
+
+## Notes
+
+
+1. Aesara milestones
+    1. Merge v4 into master milestone
+    2. V4.1 milestone
+    3. We can add labels to issue tickets to indicate which ones are blocking the above
+2. v4 update
+    1. Brandons been taking a break to work on Numba
+        1. Most of the operators are converted
+        2. What’s been setup recently is taking the python implementations and running them in Numba without needing to map or write anything
+        3. Not necessarily any speed gains, just demonstrating numba system meets all our need
+        4. The C based compilation allows C and python to run together
+        5. We can get rid all of the function stuff and just use NUMBA and call that within numba
+        6. All things that have C implementations are going to have Numba implementations
+        7. MLIR is the basis for XLA, JAX
+            1. NUMBA works by compiled to llvmIR, but a specialized version that compiles ml stuff
+    2. Working with Aesara PyMC combo is a bit hard
+    3. v4 merge into Master planning
+        1. Things blocking
+            1. Integer casting issue in observations
+            2. Size Shape PR
+            3. After this we can merge and do an alpha release
+    4. Ricardos cool work
+        1. Just like we compose x+y we can compose distributions
+        2. like a GRW we just take two Gaussian and just cumulative sum them together
+3. Google Season of Docs
+    1. Deadline is May the 17th
+    2. Go through the dropbox links
+
+
+
 # Friday April 2, 2021  
 
 
