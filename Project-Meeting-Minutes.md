@@ -1,5 +1,35 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
+
+# Friday June 4, 2021
+
+## Agenda
+1. PyMC3 v3 release
+    1. Can we cut a release in June?
+        1. Dont need to couple them
+        2. Dont want to introduce new features to v3
+        3. Cut v3.11.3
+            1. Relevant milestone: https://github.com/pymc-devs/pymc3/milestones
+            2. Maybe add this https://github.com/pymc-devs/pymc3/issues/4658
+            3. Ravin will be release manager
+2. PyMC3/Aesara discussion
+    1. Priorities
+        1. Michael will rebase PR #4696 one last time (restores `shape` backwards compat & brings more capable `dims`) and then we merge it before other PRs break it again
+        2. Upcoming [change of how `size` works in Aesara](https://github.com/pymc-devs/aesara/pull/446) - doesn’t need to delay PR #4696, but will be incoming shortly after (need to update a few tests in PyMC3)
+        3. Merging `v4` into `master`, so we can finally un-block lots of other PRs
+        4. Rename of `master` → `main`
+    2. …followed by
+        1. Finalizing distribution refactors
+        2. Documentation updates
+        3. Beta Release of PyMC3 v4.0
+3. Summer internships updates
+    1. Google Season of Docs
+        1. Are are going to have versioned docs, if for no other reason than PyMC3 v3 final release
+        2. Martina gave a great overview/plan for organizing the Docs.  Could we put a link here to her spreadsheet?
+    2. Google Summer of Code 2021
+    3. Outreachy
+4. Next journal club (call for papers)
+
 # Friday May 7, 2021  
 
 ## Agenda
