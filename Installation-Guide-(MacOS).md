@@ -5,8 +5,12 @@ We recommend using [Anaconda](https://www.anaconda.com/) to install Python3 on M
 The latest release of PyMC3 can be installed from Conda-Forge:
 
 ```console
-conda install -c conda-forge mkl pymc3
+conda install -c conda-forge mkl pymc3 theano-pymc
 ```
+
+Note that you **must** specifically request `theano-pymc` or you will get an obsolete version of PyMC3 that works with the now-abandoned `theano` library.  We encourage you to test this with the `--dry-run` flag to ensure you get up-to-date versions.
+
+You may find it better to use `conda create` to create a new virtual environment for your work with PyMC3.
 
 While strongly discouraged due to installation problems you could try to install PyMC3 and its dependencies via PyPI using `pip`:
 
