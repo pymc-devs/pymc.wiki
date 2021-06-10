@@ -1,8 +1,10 @@
 # PyMC3 Installation on Windows
 The essence of a solid PyMC3 installation on Windows is to install most of the dependencies through `conda`.
-The reason installation via PyPI is difficult is that `Theano` requires compilation against MKL, which is difficult to set up, while Conda comes with its own compilers and MKL installation.
+The reason installation via PyPI is difficult is that `Theano`/`Aesara` require compilation against MKL, which is difficult to set up, while Conda comes with its own compilers and MKL installation.
 
-__!! Do not `pip install` without first installing dependencies with `conda`!!__
+__⚠ Do not `pip install` without first installing dependencies with `conda`. ⚠__
+
+__⚠ Getting BLAS installation right is quite tricky. If the steps below don't work also check out [this thread](https://github.com/pymc-devs/pymc3/issues/4749#issuecomment-858531513). ⚠__
 
 ```
 # starting out with a fresh environment
