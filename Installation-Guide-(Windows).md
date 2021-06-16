@@ -4,27 +4,41 @@ The reason installation via PyPI is difficult is that `Theano`/`Aesara` require 
 
 __⚠ Do not `pip install` without first installing dependencies with `conda`. ⚠__
 
-__⚠ Getting BLAS installation right is quite tricky. If the steps below don't work also check out [this thread](https://github.com/pymc-devs/pymc3/issues/4749#issuecomment-858531513). ⚠__
+Run `conda env create -f environment.yml` to create a fresh environment in one step.
 
+<details>
+<summary>environment.yml</summary>
+
+```yaml
+name: pm3env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - libpython
+  - mkl-service
+  - m2w64-toolchain
+  - numba
+  - pip
+  - python=3.8
+  - python-graphviz
+  - scipy
+  - pip:
+    - pymc3
 ```
-# starting out with a fresh environment
-conda create -c msys2 -c conda-forge -n mypm3env python=3.8 mkl-service libpython m2w64-toolchain scipy matplotlib pandas
-conda activate mypm3env
 
-# or with an existing one
-conda install mkl-service libpython m2w64-toolchain scipy
+</details>
+
+Alternatively you can use the following command:
+
+```bash
+conda create -n pm3env -c conda-forge "python=3.8" libpython mkl-service m2w64-toolchain numba python-graphviz scipy
 ```
 
 After that, PyMC3 can be installed with
 
-```
+```bash
 pip install pymc3
-```
-
-or 
-
-```
-conda install -c conda-forge pymc3
 ```
 
 ## Developer Installation
