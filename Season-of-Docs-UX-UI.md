@@ -21,7 +21,7 @@ Features we have available now:
   * [x] Fix books+videos page
   * [ ] Fix or move away from javascript for tutorials and examples pages (related to point below on building examples and docs independently)
 * [ ] finish setting up ablog extension and configuring the theme
-* 
+
 
 ## Feasibility still unclear
 * [ ] Versioned docs, rtd?
