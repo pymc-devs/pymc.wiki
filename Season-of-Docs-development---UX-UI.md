@@ -2,6 +2,8 @@ The goal of this page is to structure and coordinate development and UX/UI relat
 
 Docs are being migrated from nbsphynx to myst-nb.
 
+We moved away from custom theme that wasn't being maintained.
+
 Features we have available now:
 * write jupyter-compatible documentation in markdown with myst
 * Automatic table of contents
