@@ -1,4 +1,6 @@
-The goal of this page is to structure and coordinate UX/UI related tasks within the GSoD project.
+The goal of this page is to structure and coordinate development and UX/UI related tasks within the GSoD project.
+
+Docs are being migrated from nbsphynx to myst-nb.
 
 Features we have available now:
 * write jupyter-compatible documentation in markdown with myst
