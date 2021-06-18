@@ -2,7 +2,8 @@
 
 ## Agenda
 
-- Migration to Read the Docs (estimated time: 30 mins)
+- Documentation rendering and hosting (estimated time: 30 mins)
+  * Migration to Read the Docs
   * Explain changes that are being introduced. [More detail](https://github.com/pymc-devs/pymc3/wiki/Season-of-Docs-development---UX-UI)
   * Keep building the examples and the docs independently or merge them together? This affects the configuration of ablog and the use of javascript.
     * Pros and cons: do we want to version notebooks like we version docs?
