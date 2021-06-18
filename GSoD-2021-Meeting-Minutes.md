@@ -94,7 +94,7 @@ As for Step 2 (the branches of the tree), I (Martina) will look into the Discour
       * Configuring custom URL
       * Using RTD server (Aesara?)
       * Others
-  * Search
+  * Search (new version should fix this with no additional work, but let's make sure we have that)
 
 - Overall structure of the docs (estimated time: 20 mins)
   * Cementing the structure tree
