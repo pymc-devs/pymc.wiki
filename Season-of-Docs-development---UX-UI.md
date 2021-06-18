@@ -47,3 +47,5 @@ Features we have available now:
   * [ ] choose if we want to use tags and categories or only tags
   * [ ] choose which tags and/or categories to use
   * [ ] update all notebook metadata to have tag and category info
+
+* [ ] Guide on how to contribute to these docs
