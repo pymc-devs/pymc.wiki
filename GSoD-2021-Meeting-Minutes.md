@@ -1,3 +1,33 @@
+# Friday, June 18
+
+## Agenda
+
+- Migration to Read the Docs (estimated time: 30 mins)
+  * Explain changes that are being introduced. [More detail](https://github.com/pymc-devs/pymc3/wiki/Season-of-Docs-development---UX-UI)
+  * Keep building the examples and the docs independently or merge them together? This affects the configuration of ablog and the use of javascript.
+    * Pros and cons: do we want to version notebooks like we version docs?
+    * Proposal: move away from javascript in the pymc-example and use pure rST/MyST with sphinx_panels
+  * Versioned docs
+    * Estimating the amount of work involved and the availability to do it.
+    * Potential obstacles: 
+      * Configuration can take a long time to get right, 
+      * Configuring custom URL
+      * Using RTD server (Aesara?)
+      * Others
+  * Search (new version should fix this with no additional work, but let's make sure we have that)
+
+
+- Overall structure of the docs (estimated time: 20 mins)
+  * Cementing the structure tree
+  * Tags and categories
+    * Tags: topics (i.e. Linear regression, A/B testing)
+    * Categories: levels (beginner, intermediate, advanced)
+  * Getting started
+  * Style guide
+
+- Feedback
+  * Reviewing options
+
 # Friday May 21, 2021
 
 These are the topics that were discussed during the first meeting, plus some notes taken after the meeting.
@@ -79,32 +109,3 @@ As for Step 2 (the branches of the tree), I (Martina) will look into the Discour
 - Research the open source policies of the books to see whether we can quote big chunks of them in the docs if we need to.
 - Scan the information contained in the blogs created by the community
 
-# Friday, June 21
-
-## Agenda
-
-- Migration to Read the Docs (estimated time: 30 mins)
-  * Explain changes that are being introduced. [More detail](https://github.com/pymc-devs/pymc3/wiki/Season-of-Docs-development---UX-UI)
-  * Keep building the examples and the docs independently or merge them together? This affects the configuration of ablog and the use of javascript.
-    * Pros and cons: do we want to version notebooks like we version docs?
-    * Proposal: move away from javascript in the pymc-example and use pure rST/MyST with sphinx_panels
-  * Versioned docs
-    * Estimating the amount of work involved and the availability to do it.
-    * Potential obstacles: 
-      * Configuration can take a long time to get right, 
-      * Configuring custom URL
-      * Using RTD server (Aesara?)
-      * Others
-  * Search (new version should fix this with no additional work, but let's make sure we have that)
-
-
-- Overall structure of the docs (estimated time: 20 mins)
-  * Cementing the structure tree
-  * Tags and categories
-    * Tags: topics (i.e. Linear regression, A/B testing)
-    * Categories: levels (beginner, intermediate, advanced)
-  * Getting started
-  * Style guide
-
-- Feedback
-  * Reviewing options
