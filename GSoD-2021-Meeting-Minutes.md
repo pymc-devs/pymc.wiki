@@ -87,6 +87,7 @@ As for Step 2 (the branches of the tree), I (Martina) will look into the Discour
   * Explain changes that are being introduced. [More detail](https://github.com/pymc-devs/pymc3/wiki/Season-of-Docs-development---UX-UI)
   * Keep building the examples and the docs independently or merge them together? This affects the configuration of ablog and the use of javascript.
     * Pros and cons: do we want to version notebooks like we version docs?
+    * Proposal: move away from javascript in the pymc-example and use pure rST/MyST with sphinx_panels
   * Versioned docs
     * Estimating the amount of work involved and the availability to do it.
     * Potential obstacles: 
@@ -95,6 +96,7 @@ As for Step 2 (the branches of the tree), I (Martina) will look into the Discour
       * Using RTD server (Aesara?)
       * Others
   * Search (new version should fix this with no additional work, but let's make sure we have that)
+
 
 - Overall structure of the docs (estimated time: 20 mins)
   * Cementing the structure tree
