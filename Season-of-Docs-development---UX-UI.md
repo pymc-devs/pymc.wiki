@@ -33,6 +33,7 @@ Features we have available now:
 
 ## Nice-to-haves (low priority)
 * [ ] Add a copy button to code cells: https://github.com/executablebooks/sphinx-copybutton 
+* [ ] Bibtex for references
 
 
 # Non-development tasks
