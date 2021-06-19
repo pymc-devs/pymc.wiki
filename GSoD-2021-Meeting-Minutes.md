@@ -2,10 +2,10 @@
 
 ## Agenda
 
-- Documentation rendering and hosting (estimated time: 30 mins)
+- Documentation rendering and hosting 
   * Migration to Read the Docs
   * Explain changes that are being introduced. [More detail](https://github.com/pymc-devs/pymc3/wiki/Season-of-Docs-development---UX-UI)
-  * Keep building the examples and the docs independently or merge them together? This affects the configuration of ablog and the use of javascript.
+  * Keep building the examples and the docs together or separate them? This affects the configuration of ablog and the use of javascript.
     * Pros and cons: do we want to version notebooks like we version docs?
     * Proposal: move away from javascript in the pymc-example and use pure rST/MyST with sphinx_panels
   * Versioned docs
@@ -14,11 +14,11 @@
       * Configuration can take a long time to get right, 
       * Configuring custom URL
       * Using RTD server (Aesara?)
-      * Others
+      * Unknown unknowns
   * Search (new version should fix this with no additional work, but let's make sure we have that)
 
 
-- Overall structure of the docs (estimated time: 20 mins)
+- Overall structure of the docs
   * Cementing the structure tree
   * Tags and categories
     * Tags: topics (i.e. Linear regression, A/B testing)
@@ -28,6 +28,47 @@
 
 - Feedback
   * Reviewing options
+
+***
+
+
+## After-meeting Notes
+
+### Developmnent tasks
+
+Oriol will focus on finishing the changes he already started, while Ravin does a quick test in the next couple of weeks to try to see exactly how difficult it might be to set up Read the Docs in order to have versioned docs. We can get in touch with Read the Docs devs who are willing to lend a hand.
+
+Regarding this item:
+> Keep building the examples and the docs together or separate them?
+Building them together is unnecessary since they don't need to be versioned and some take a very long time to build (up to three days).
+
+The search bar is working fine now.
+
+### Non-development tasks
+
+We agreed on using _categories_ to label the different levels of documentation and _tags_ to label the topics. 
+
+We're playing around with some ideas for site redesign. 
+- Sections: Home, Installation, Learn, API, Developers, Community
+  - Home: includes more information on what is PyMC3 and why use it, sponsors, marketing (PyMC for enterprise), governance (if updated), info on the difference between PyMC3 and PyMC3 V4.
+  - Installation: info on the home page is broken and could be more detailed (i.e. troubleshooting)
+  - API: nothing changes, we keep the automatically generated API documentation.
+  - Learn: contains getting started and the entire tree structure for users.
+  - Developers: contains the entire tree structure for developers
+  - Community: Discourse, conferences, meetups, community guidelines.
+- The current about section can be deleted and its content placed in the other sections.
+- A footer will be visible in every page with links to find help (like Discourse) and socials.
+
+We're not yet focused on this, but when we get to plan out the developer branch of documentation, we need to make sure people understand how to become PyMC3 developers so that more people feel welcome to join.
+
+Idea: create a group focused on documentation. There are people that have been doing many contributions who are not part of the PyMC core team. We could start by inviting them. Martina will write a proposal for this. 
+
+Martina will write the style guide over the weekend so that Abhipsha can use those guidelines in the work she's doing. Abhipsha will call out any duplicate/obsolete notebook she sees and flag it for deprecation, and also check out opportunities for tagging and categorizing notebooks by level of difficulty.
+
+To think about: Some case studies that are intended to showcase the power of pymc and are useful in different ways at all levels - where's the best place to put them?
+
+
+---
 
 # Friday May 21, 2021
 
