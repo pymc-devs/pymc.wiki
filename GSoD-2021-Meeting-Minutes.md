@@ -40,6 +40,7 @@ Oriol will focus on finishing the changes he already started, while Ravin does a
 
 Regarding this item:
 > Keep building the examples and the docs together or separate them?
+
 Building them together is unnecessary since they don't need to be versioned and some take a very long time to build (up to three days).
 
 The search bar is working fine now.
