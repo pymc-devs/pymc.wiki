@@ -1,3 +1,20 @@
+
+These guidelines should be followed by all notebooks in the documentation. 
+
+# General guidelines 
+
+1. Don't use abbreviations or acronyms whenever you can use complete words. For example, "RVs" instead of "random variables".
+
+2. Comment blocks of code. As much as possible, explain what you are doing.
+
+3. Use the glossary whenever possible. If you use a term that is defined in the glossary, link to it the first time that term appears in a significant manner.
+
+4. Attribute quoted text or code, and link to relevant references.
+
+5. Keep notebooks short: 20/30 cells for content aimed at beginners or intermediate users, longer notebooks are fine at the advanced level.
+
+# Development guidelines
+
 PyMC3 has a very rich notebook (NB) gallery. With the goal of standardizing and giving an identity to this gallery, here are a few steps to check when you create or update a NB:
 
 1. In a cell just below the cell where you imported matplotlib (usually the first one), set the ArviZ style and display format (this has to be in another cell than the MPL import because of the way MPL sets its defaults):
