@@ -3,20 +3,15 @@ These guidelines should be followed by all notebooks in the documentation.
 
 # General guideline 
 
-1. Don't use abbreviations or acronyms whenever you can use complete words. For example, "RVs" instead of "random variables".
+- Don't use abbreviations or acronyms whenever you can use complete words. For example, "RVs" instead of "random variables".
 
-2. Use meaningful variable names in both math and code. Meaningful names are preferred over Greek letters.
+- Comment blocks of code. As much as possible, explain what you are doing.
 
-3. Comment blocks of code. As much as possible, explain what you are doing.
+- Use the glossary whenever possible. If you use a term that is defined in the Glossary, link to it the first time that term appears in a significant manner. Use [this syntax](https://jupyterbook.org/content/content-blocks.html?highlight=glossary#glossaries) to add a term reference.
 
-4. Use the glossary whenever possible. If you use a term that is defined in the glossary, link to it the first time that term appears in a significant manner. For example, you can link to the Glossary entry for Markov Chain Monte Carlo like this:
+- Attribute quoted text or code, and link to relevant references.
 
-`{term}`Markov Chain Monte Carlo``
-
-
-5. Attribute quoted text or code, and link to relevant references.
-
-6. Keep notebooks short: 20/30 cells for content aimed at beginners or intermediate users, longer notebooks are fine at the advanced level.
+- Keep notebooks short: 20/30 cells for content aimed at beginners or intermediate users, longer notebooks are fine at the advanced level.
 
 # Development guidelines
 
