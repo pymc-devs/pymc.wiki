@@ -1,17 +1,22 @@
 
 These guidelines should be followed by all notebooks in the documentation. 
 
-# General guidelines 
+# General guideline 
 
 1. Don't use abbreviations or acronyms whenever you can use complete words. For example, "RVs" instead of "random variables".
 
-2. Comment blocks of code. As much as possible, explain what you are doing.
+2. Use meaningful variable names in both math and code. Meaningful names are preferred over Greek letters.
 
-3. Use the glossary whenever possible. If you use a term that is defined in the glossary, link to it the first time that term appears in a significant manner.
+3. Comment blocks of code. As much as possible, explain what you are doing.
 
-4. Attribute quoted text or code, and link to relevant references.
+4. Use the glossary whenever possible. If you use a term that is defined in the glossary, link to it the first time that term appears in a significant manner. For example, you can link to the Glossary entry for Markov Chain Monte Carlo like this:
 
-5. Keep notebooks short: 20/30 cells for content aimed at beginners or intermediate users, longer notebooks are fine at the advanced level.
+`{term}`Markov Chain Monte Carlo``
+
+
+5. Attribute quoted text or code, and link to relevant references.
+
+6. Keep notebooks short: 20/30 cells for content aimed at beginners or intermediate users, longer notebooks are fine at the advanced level.
 
 # Development guidelines
 
