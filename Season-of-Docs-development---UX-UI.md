@@ -43,6 +43,7 @@ Features we have available now:
   * [ ] Update notebooks and docs to link to the glossary page
 
 * [x] Write style guide
+* [IN PROGRESS] create wireframe for the website
 
 * Use of tags and/or categories
 
