@@ -28,8 +28,8 @@ Features we have available now:
 
 
 ## Feasibility still unclear
-* [ ] Versioned docs, rtd?
-* [ ] Build examples+tutorials and rest of docs independently?
+* [IN PROGRESS] Versioned docs using Read The Docs
+* [IN PROGRESS] Build examples+tutorials and rest of docs independently?
 
 ## Nice-to-haves (low priority)
 * [ ] Add a copy button to code cells: https://github.com/executablebooks/sphinx-copybutton 
