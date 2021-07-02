@@ -41,10 +41,13 @@ Features we have available now:
 * Glossary.
   * [ ] Write glossary page: choose which terms go there and write their definitions
   * [ ] Update notebooks and docs to link to the glossary page
+
+* [x] Write style guide
+
 * Use of tags and/or categories
 
   * See https://smartinference.slack.com/archives/C5AM8FF5L/p1623461833101700 and https://github.com/pymc-devs/pymc-examples/tree/sphinx-build for an ugly proof of concept
-  * [ ] choose if we want to use tags and categories or only tags
+  * [x] choose if we want to use tags and categories or only tags
   * [ ] choose which tags and/or categories to use
   * [ ] update all notebook metadata to have tag and category info
 
