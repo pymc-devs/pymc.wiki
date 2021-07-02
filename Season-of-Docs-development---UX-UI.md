@@ -44,6 +44,7 @@ Features we have available now:
 
 * [x] Write style guide
 * [IN PROGRESS] create wireframe for the website
+* [ ] [Michael Osthege] Writing a shape/dims/size tutorial
 
 * Use of tags and/or categories
 
