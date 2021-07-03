@@ -1,7 +1,8 @@
 # PyMC3 Release workflow
-+ Track all relevant issues and PRs via a version-specific [milestone](https://github.com/pymc-devs/pymc3/milestones)
++ Track all relevant issues and PRs via a **version-specific [milestone](https://github.com/pymc-devs/pymc3/milestones)**
 + Make sure that there are no major known bugs that should not be released
-+ Make a PR to bump the version number in `__init__.py` and edit the `RELEASE-NOTES.md`:
++ Make a PR to **bump the version number** in `__init__.py` and edit the `RELEASE-NOTES.md`.
+  ⚠ Please don't name it after the release itself, and remember to push to your own fork like an ordinary citizen.
   + Run `$ git submodule init; git submodule update --remote` to update `pymc-examples` submodule to the latest commit
   + Create a new "vNext" section at the top
   + Edit the header with the release version and date
