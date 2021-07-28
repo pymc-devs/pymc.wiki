@@ -1,6 +1,24 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
 
+# Friday July 2, 2021
+
+1. PyMC3 v3
+    1. Can we cut a release now? Any last-minute notebooks or things that need to be merged? → https://github.com/pymc-devs/pymc3/milestone/23
+        1. → Test failures on the v3 branch because of Scipy chisquare API change breaking some tests → Chris will fix it
+        2. → https://github.com/pymc-devs/pymc3/pull/3792 Michael will take a look & either fix or close it.
+    2. CI is currently red, might be a flaky test
+        1. Chris to fix the Chi squared value
+2. PyMC3 v4
+    1. Which blockers remain until a release? → https://github.com/pymc-devs/pymc3/milestone/19
+3. Aesara → Just mentioning that conda-forge packages are not very reliable. Some activity in the conda-forge pymc3-feedstock may hopefully improve the situation.
+4. Summer internships updates
+    1. Google Season of Docs
+    2. Google Summer of Code 2021
+    3. Outreachy
+5. Next journal club
+
+
 # Friday June 4, 2021
 
 ## Agenda
