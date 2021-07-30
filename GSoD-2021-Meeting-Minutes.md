@@ -1,3 +1,17 @@
+# Friday, July 30
+
+## Agenda
+
+- I’m looking at how to organize info in the new versioned docs site,  This is a draft of how it could be organized. Not everything is there (I used up all the 200 elements the free version has to offer) but it’s something we can use to discuss around and visualize how we want information to be organized. https://app.moqups.com/eS8Ttyrfsp/edit/page/aa9df7b72
+- Creation of a docs team. Basic operational guidelines. Steps for new people to join in.
+- API documentation: How is it currently structured and can we improve that?
+- Space for any updates @Abhipsha wants to make on notebooks
+- Can we agree on guidelines for standardizing notation? See:
+https://github.com/pymc-devs/pymc3/issues/4820
+https://github.com/pymc-devs/pymc3/issues/4821
+https://github.com/pymc-devs/pymc-examples/pull/173
+- Clickup task overview and next steps
+
 # Friday, June 18
 
 ## Agenda
