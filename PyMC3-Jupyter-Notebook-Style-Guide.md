@@ -1,7 +1,7 @@
 
 These guidelines should be followed by all notebooks in the documentation. 
 
-# General guideline 
+# General guidelines 
 
 - Don't use abbreviations or acronyms whenever you can use complete words. For example, "RVs" instead of "random variables".
 
