@@ -7,9 +7,12 @@
 - API documentation: How is it currently structured and can we improve that?
 - Space for any updates @Abhipsha wants to make on notebooks
 - Can we agree on guidelines for standardizing notation? See:
-https://github.com/pymc-devs/pymc3/issues/4820
-https://github.com/pymc-devs/pymc3/issues/4821
-https://github.com/pymc-devs/pymc-examples/pull/173
+  * https://github.com/pymc-devs/pymc3/issues/4820
+  * https://github.com/pymc-devs/pymc3/issues/4821
+  * https://github.com/pymc-devs/pymc-examples/issues/198
+  * https://github.com/pymc-devs/pymc-examples/issues/199
+  * https://github.com/pymc-devs/pymc-examples/issues/200
+  * https://github.com/pymc-devs/pymc-examples/issues/203
 - Clickup task overview and next steps
 
 # Friday, June 18
