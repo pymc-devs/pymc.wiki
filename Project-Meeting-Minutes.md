@@ -1,5 +1,31 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
+# Friday August 13, 2021
+
+Agenda
+1. PyMC3 v3.11.3 release
+    1. https://github.com/pymc-devs/pymc3/milestone/23
+        👉 We added a new issue #4854 to the milestone, because it’s a one-line fix and Ravin (the 3.11.3 release manager) is on vacation.
+    2. What if we need to backport changes to Theano-pymc in the future? See: https://github.com/aesara-devs/aesara/issues/444#issuecomment-889648944
+        👉 We decided to NOT make backport fixes for Theano-pymc, because there are no automated release mechanisms. If someone needs such fixes for mission-critical production systems, they should fork, fix  & deploy on their own.
+2. PyMC3 v4
+    1. https://github.com/pymc-devs/pymc3/milestone/19
+    2. Bound distributions: https://github.com/pymc-devs/pymc3/pull/4815/files
+    3. Discussion: The codebase is morphing from OOP to functional programming, with lots of @register dispatching. Do we want to continue in that direction? What can we do to make it easier to understand/extend for new contributors? (dispatching is a rare pattern in the Python world; IDEs have a hard time making suggestions for functional programming styles, …)
+        👉 We agree that functional programming approaches make a lot of sense when working close to Aesara graphs, but multiple people were also concerned about codebase accessibility. To compromise we decided to attend to functional/OOP style in the developer guide and make the distinction based on “Is this related to Aesara things? Then functional if it makes sense. Otherwise prefer OOP.)” or the like.
+    4. v4 timeline & communication
+        1. 👉 Restoring moment-based initial values is a blocker (Ricardo, Michael)
+        2. 👉 GaussianRandomWalk is a blocker
+        3. 👉 Mark DensityDist, NormalMixture as “not ready, but we’re working on it” (Ricardo?)
+        4. 👉 VI also “not ready, but WIP” (Max)
+        5. 👉 Timeseries “not ready, API changes WIP” (Meenal; Kaustubh)
+3. <not public>
+4. Summer internships updates
+    1. Google Season of Docs
+    2. Google Summer of Code 2021
+    3. Outreachy
+        1. going well so far. Unlike gsoc, outreachy internship can be extended if external circumstances delay the work. The project will finish on September 27th
+5. Next journal club (no papers on stack at the moment)
 
 # Friday July 2, 2021
 
