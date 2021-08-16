@@ -13,6 +13,14 @@ These guidelines should be followed by all notebooks in the documentation.
 
 - Keep notebooks short: 20/30 cells for content aimed at beginners or intermediate users, longer notebooks are fine at the advanced level.
 
+## Variable names
+
+- Use meaningful variable names wherever possible. Our users come from different backgrounds and not everyone is familiar with the same naming conventions. 
+
+- Sometimes it makes sense to use Greek letters to refer to variables, for example when writing equations, as this makes them easier to read. In that case, use LaTeX to insert the Greek letter like this `$\theta$` instead of using Unicode like `θ`
+
+- Above all, stay consistent with variable names within the notebook. 
+
 # Development guidelines
 
 PyMC3 has a very rich notebook (NB) gallery. With the goal of standardizing and giving an identity to this gallery, here are a few steps to check when you create or update a NB:
