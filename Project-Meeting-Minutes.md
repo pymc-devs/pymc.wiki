@@ -18,11 +18,11 @@ Agenda
         2. 👉 GaussianRandomWalk is a blocker
         3. 👉 Mark DensityDist, NormalMixture as “not ready, but we’re working on it” (Ricardo?)
         4. 👉 VI also “not ready, but WIP” (Max)
-        5. 👉 Timeseries “not ready, API changes WIP” (Meenal; Kaustubh)
+        5. 👉 Timeseries “not ready, API changes WIP”: We plan to use [aeppl](https://github.com/pymc-devs/pymc3/pull/4887) which enables us to [evaluate log for any arbitrary time series](https://github.com/aesara-devs/aeppl/issues/23), while this is an excellent option, it's still materializing so for the upcoming release we port three important distributions (ARIMA, AR and GaussianRandomWalk) based on Aesara Random Variables
 3. <not public>
 4. Summer internships updates
     1. Google Season of Docs
-    2. Google Summer of Code 2021
+    2. Google Summer of Code 2021 - ARIMA tests and documentation left
     3. Outreachy
         1. going well so far. Unlike gsoc, outreachy internship can be extended if external circumstances delay the work. The project will finish on September 27th
 5. Next journal club (no papers on stack at the moment)
