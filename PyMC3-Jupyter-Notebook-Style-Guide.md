@@ -5,7 +5,7 @@ These guidelines should be followed by all notebooks in the documentation.
 
 * Don't use abbreviations or acronyms whenever you can use complete words. For example, "RVs" instead of "random variables".
 
-* Comment blocks of code. As much as possible, explain what you are doing.
+* Explain the reasoning behind each step.
 
 * Use the glossary whenever possible. If you use a term that is defined in the Glossary, link to it the first time that term appears in a significant manner. Use [this syntax](https://jupyterbook.org/content/content-blocks.html?highlight=glossary#glossaries) to add a term reference.
 
