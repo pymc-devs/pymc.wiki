@@ -26,71 +26,128 @@ These guidelines should be followed by all notebooks in the documentation.
 
 # Development guidelines
 
-PyMC3 has a very rich notebook (NB) gallery. With the goal of standardizing and giving an identity to this gallery, here are a few steps to check when you create or update a NB:
+PyMC3 has a very rich notebook (NB) gallery. With the goal of standardizing and giving an identity to this gallery, here are a few steps to check when you create or update a NB.
 
-1. In a cell just below the cell where you imported matplotlib (usually the first one), set the ArviZ style and display format (this has to be in another cell than the MPL import because of the way MPL sets its defaults):
+## Post directive
+The first cell of all example notebooks should have a level 1 markdown title (that is a title with a single `#`) followed by the post directive. The syntax of the post directive is as follows:
 
-    ```python
-    RANDOM_SEED = 8927
-    rng = np.random.default_rng(RANDOM_SEED)
-    az.style.use("arviz-darkgrid")
-    ```
+```
+:::{post} Aug 31, 2021
+:tags: tag1, tag2, tags can have spaces, tag4
+:category: level
+:::
+```
 
-    A good practice _when generating synthetic data_ is also to set a random seed as above, to improve reproducibility. Also, please check convergence (e.g. `assert all(r_hat < 1.03)`) because we sometime re-run notebooks automatically without carefully checking each one.
+The date should correspond to the latest update/execution date, at least roughly (it's not a problem if the date is a few days off due to the review process before merging the PR). This will allow users to see which notebooks have been updated lately and will help the PyMC team make sure no notebook is left outdated for too long.
 
-1. Use a `try... except` clause to load the data and use `pm.get_data` in the except path. This will ensure that users who have cloned pymc-examples repo will read their local copy of the data while also downloading the data from github for those who don't have a local copy. Here is one example:
+Tags can be anything, but you should try to use (TODO [existing tags]()) to avoid the tag list from getting too long. Each notebook should
+have # category indicating the level, other things? of the notebook.
 
-    ```python
-    try:
-        df_all = pd.read_csv(os.path.join("..", "data", "file.csv"), ...)
-    except FileNotFoundError:
-        df_all = pd.read_csv(pm.get_data("file.csv"), ...)
-    ```
+## Code preamble
 
-2. We run some code-quality checks on our notebooks during Continuous Integration. The easiest way to make sure your notebook(s) pass the CI checks is using [pre-commit](https://github.com/pre-commit/pre-commit). You can install it with
+In a cell just below the cell where you imported matplotlib (usually the first one), set the ArviZ style and display format (this has to be in another cell than the MPL import because of the way MPL sets its defaults):
 
-    ```bash
-    pip install -U pre-commit
-    ```
+```python
+RANDOM_SEED = 8927
+rng = np.random.default_rng(RANDOM_SEED)
+az.style.use("arviz-darkgrid")
+```
 
-    and then enable it with
+A good practice _when generating synthetic data_ is also to set a random seed as above, to improve reproducibility. Also, please check convergence (e.g. `assert all(r_hat < 1.03)`) because we sometime re-run notebooks automatically without carefully checking each one.
+
+## Reading from file
+
+Use a `try... except` clause to load the data and use `pm.get_data` in the except path. This will ensure that users who have cloned pymc-examples repo will read their local copy of the data while also downloading the data from github for those who don't have a local copy. Here is one example:
+
+```python
+try:
+    df_all = pd.read_csv(os.path.join("..", "data", "file.csv"), ...)
+except FileNotFoundError:
+    df_all = pd.read_csv(pm.get_data("file.csv"), ...)
+```
+
+## pre-commit
+We run some code-quality checks on our notebooks during Continuous Integration. The easiest way to make sure your notebook(s) pass the CI checks is using [pre-commit](https://github.com/pre-commit/pre-commit). You can install it with
+
+```bash
+pip install -U pre-commit
+```
+
+and then enable it with
     
-    ```bash
-    pre-commit install
-    ```
+```bash
+pre-commit install
+```
 
-    Then, the code-quality checks will run automatically whenever you commit any changes. To run the code-quality checks manually, you can do, e.g.:
+Then, the code-quality checks will run automatically whenever you commit any changes. To run the code-quality checks manually, you can do, e.g.:
 
-    ```bash
-    pre-commit run --files notebook1.ipynb notebook2.ipynb
-    ```
+```bash
+pre-commit run --files notebook1.ipynb notebook2.ipynb
+```
 
-    replacing `notebook1.ipynb` and `notebook2.ipynb` with any notebook you've modified.
+replacing `notebook1.ipynb` and `notebook2.ipynb` with any notebook you've modified.
 
-    NB: sometimes, [Black will be frustrating](https://stackoverflow.com/questions/58584413/black-formatter-ignore-specific-multi-line-code/58584557#58584557) (well, who isn't?). In these cases, you can disable its magic for specific lines of code: just write `#fmt: on/off` to disable/re-enable it, like this:
+NB: sometimes, [Black will be frustrating](https://stackoverflow.com/questions/58584413/black-formatter-ignore-specific-multi-line-code/58584557#58584557) (well, who isn't?). In these cases, you can disable its magic for specific lines of code: just write `#fmt: on/off` to disable/re-enable it, like this:
 
-    ```python
-    # fmt: off
-    np.array(
-        [
-            [1, 0, 0, 0],
-            [0, -1, 0, 0],
-            [0, 0, 1, 0],
-            [0, 0, 0, -1],
-        ]
-    )
-    # fmt: on
-    ```
+```python
+# fmt: off
+np.array(
+    [
+        [1, 0, 0, 0],
+        [0, -1, 0, 0],
+        [0, 0, 1, 0],
+        [0, 0, 0, -1],
+    ]
+)
+# fmt: on
+```
 
-3. Once you're finished with your NB, add a very last cell with [the watermark package](https://github.com/rasbt/watermark). This will automatically print the versions of Python and the packages you used to run the NB -- reproducibility rocks! Here is some example code. Note that the `-p` argument may not be necessary (or it may need to have different libraries as input), but all the other arguments must be present.
+## Notebook end
+### References
+References should be added to the (TODO [`references.bib`]()) file in bibtex format, and cited with [sphinxcontrib-bibtex](https://sphinxcontrib-bibtex.readthedocs.io/en/latest/) within the notebook text wherever they are relevant. References
+can be cited twice within a single notebook. Two common reference formats are:
 
-    ```python
-    %load_ext watermark
-    %watermark -n -u -v -iv -w -p theano,xarray
-    ```
+```
+{cite:p}`bibtex_id`  # shows the reference author and year between parenthesis
+{cite:t}`bibtex_id`  # textual cite, shows author and year without parenthesis
+```
 
-    `watermark` should be in your virtual environment if you installed our `requirements-dev.txt`. Otherwise, just run `pip install watermark`. The `p` flag is optional but should be added if Theano (or Aesara if in `v4`) or xarray are not imported explicitly.
-    This will also be checked by `pre-commit` (because we all forget to do things sometimes 😳).
+which can be added inline, within the text itself. At the end of the notebook, add the bibliography with the following markdown
+
+```
+## References
+
+:::{bibliography}
+:filter: docname in docnames
+:::
+```
+
+or alternatively, if you wanted to add extra references that have not been cited within the text, use:
+
+```
+## References
+
+:::{bibliography}
+:filter: docname in docnames
+
+extra_bibtex_id_1
+extra_bibtex_id_2
+:::
+```
+
+
+
+### Watermark
+Once you're finished with your NB, add a very last cell with [the watermark package](https://github.com/rasbt/watermark). This will automatically print the versions of Python and the packages you used to run the NB -- reproducibility rocks! Here is some example code. Note that the `-p` argument may not be necessary (or it may need to have different libraries as input), but all the other arguments must be present.
+
+```python
+%load_ext watermark
+%watermark -n -u -v -iv -w -p theano,xarray
+```
+This last code cell should be preceded by a markdown cell with the `## Watermark` title only so it appears in the table of contents.
+
+`watermark` should be in your virtual environment if you installed our `requirements-dev.txt`. Otherwise, just run `pip install watermark`. The `p` flag is optional but should be added if Theano (or Aesara if in `v4`) or xarray are not imported explicitly.
+This will also be checked by `pre-commit` (because we all forget to do things sometimes 😳).
 
 You're all set now 🎉 You can push your changes, open a pull request, and, once it's merged, rest with the feeling of a job well done 👏 
 Thanks a lot for your contribution to open-source, we really appreciate it!
