@@ -3,7 +3,7 @@ These guidelines should be followed by all notebooks in the documentation.
 
 # General guidelines 
 
-* Don't use abbreviations or acronyms whenever you can use complete words. For example, "RVs" instead of "random variables".
+* Don't use abbreviations or acronyms whenever you can use complete words. For example, write "random variables" instead of "RVs".
 
 * Explain the reasoning behind each step.
 
