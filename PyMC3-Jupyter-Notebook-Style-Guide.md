@@ -40,8 +40,8 @@ The first cell of all example notebooks should have a level 1 markdown title (th
 
 The date should correspond to the latest update/execution date, at least roughly (it's not a problem if the date is a few days off due to the review process before merging the PR). This will allow users to see which notebooks have been updated lately and will help the PyMC team make sure no notebook is left outdated for too long.
 
-Tags can be anything, but you should try to use (TODO [existing tags]()) to avoid the tag list from getting too long. Each notebook should
-have # category indicating the level, other things? of the notebook.
+Tags can be anything, but we ask you to try to use [existing tags](https://github.com/pymc-devs/pymc3/wiki/Categories-and-Tags-for-PyMC-Examples) to avoid the tag list from getting too long. Each notebook should
+have a single category indicating the level of the notebook.
 
 ## Code preamble
 
@@ -104,7 +104,7 @@ np.array(
 
 ## Notebook end
 ### References
-References should be added to the (TODO [`references.bib`]()) file in bibtex format, and cited with [sphinxcontrib-bibtex](https://sphinxcontrib-bibtex.readthedocs.io/en/latest/) within the notebook text wherever they are relevant. References
+References should be added to the [`references.bib`](https://github.com/pymc-devs/pymc-examples/blob/main/examples/references.bib) file in bibtex format, and cited with [sphinxcontrib-bibtex](https://sphinxcontrib-bibtex.readthedocs.io/en/latest/) within the notebook text wherever they are relevant. References
 can be cited twice within a single notebook. Two common reference formats are:
 
 ```
