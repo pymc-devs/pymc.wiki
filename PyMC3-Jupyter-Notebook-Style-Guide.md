@@ -7,7 +7,7 @@ These guidelines should be followed by all notebooks in the documentation.
 
 * Explain the reasoning behind each step.
 
-* Use the glossary whenever possible. If you use a term that is defined in the Glossary, link to it the first time that term appears in a significant manner. Use [this syntax](https://jupyterbook.org/content/content-blocks.html?highlight=glossary#glossaries) to add a term reference.
+* Use the glossary whenever possible. If you use a term that is defined in the Glossary, link to it the first time that term appears in a significant manner. Use [this syntax](https://jupyterbook.org/content/content-blocks.html?highlight=glossary#glossaries) to add a term reference. [Link to glossary source](https://github.com/pymc-devs/pymc3/blob/main/docs/source/glossary.md) where new terms should be added.
 
 * Attribute quoted text or code, and link to relevant references.
 
