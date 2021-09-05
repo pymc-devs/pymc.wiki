@@ -41,7 +41,7 @@ The first cell of all example notebooks should have a level 1 markdown title (th
 The date should correspond to the latest update/execution date, at least roughly (it's not a problem if the date is a few days off due to the review process before merging the PR). This will allow users to see which notebooks have been updated lately and will help the PyMC team make sure no notebook is left outdated for too long.
 
 Tags can be anything, but we ask you to try to use [existing tags](https://github.com/pymc-devs/pymc3/wiki/Categories-and-Tags-for-PyMC-Examples) to avoid the tag list from getting too long. Each notebook should
-have a single category indicating the level of the notebook.
+have a single category indicating the level of the notebook. Choose a category from [existing categories](https://github.com/pymc-devs/pymc3/wiki/Categories-and-Tags-for-PyMC-Examples#categories).
 
 ## Code preamble
 
