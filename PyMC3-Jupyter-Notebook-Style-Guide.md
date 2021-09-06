@@ -149,5 +149,7 @@ This last code cell should be preceded by a markdown cell with the `## Watermark
 `watermark` should be in your virtual environment if you installed our `requirements-dev.txt`. Otherwise, just run `pip install watermark`. The `p` flag is optional but should be added if Theano (or Aesara if in `v4`) or xarray are not imported explicitly.
 This will also be checked by `pre-commit` (because we all forget to do things sometimes 😳).
 
+---
+
 You're all set now 🎉 You can push your changes, open a pull request, and, once it's merged, rest with the feeling of a job well done 👏 
 Thanks a lot for your contribution to open-source, we really appreciate it!
