@@ -15,13 +15,15 @@ These guidelines should be followed by all notebooks in the documentation.
 
 ## Variable names
 
-* Above all, stay consistent with variable names within the notebook. 
+* Above all, stay consistent with variable names within the notebook. Notebooks using multiple names for the same variable will not be merged.
 
 * Use meaningful variable names wherever possible. Our users come from different backgrounds and not everyone is familiar with the same naming conventions. 
 
-* Sometimes it makes sense to use Greek letters to refer to variables, for example when writing equations, as this makes them easier to read. In that case, use LaTeX to insert the Greek letter like this `$\theta$` instead of using Unicode like `θ`
+* Sometimes it makes sense to use Greek letters to refer to variables, for example when writing equations, as this makes them easier to read. In that case, use LaTeX to insert the Greek letter like this `$\theta$` instead of using Unicode like `θ`. 
 
 * If you need to use Greek letter variable names inside the code, please spell them out instead of using unicode. For example, `theta`, not `θ`.
+
+* When using non meaningful names such as single letters, add bullet points with a 1-2 sentence description of each variable below the equation where they are first introduced.
 
 
 # Development guidelines
