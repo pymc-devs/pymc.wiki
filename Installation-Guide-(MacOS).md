@@ -1,6 +1,6 @@
 # PyMC3 installation on MacOS
 
-We recommend using [Anaconda](https://www.anaconda.com/) to install Python3 on MacOS, which allows for packages like PyMC3 to be installed using its `conda` utility. If you are running on the new M1 chip, this will run PyMC3 (and Python) using Rosetta2, rather than natively on Apple silicon. We have yet to be able to easily install PyMC3 on Python running natively with the M1 chip, due to some problems building dependencies.
+We recommend using [Anaconda](https://www.anaconda.com/) to install Python3 on MacOS, which allows for packages like PyMC3 to be installed using its `conda` utility. If you are running on the new M1 chip, consider installing [Miniforge](https://github.com/conda-forge/miniforge) instead of Anaconda, as this will install M1-native versions of packages. Anaconda should still work, but will run PyMC3 (and Python) using Rosetta2, rather than natively on Apple silicon. 
 
 The latest release of PyMC3 can be installed from Conda-Forge:
 
