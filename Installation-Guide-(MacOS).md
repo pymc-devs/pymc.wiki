@@ -10,7 +10,7 @@ pip install pymc3 theano-pymc
 
 If you like, replace the name `pymc3_env` with whatever environment name you prefer. Note that this is a hybrid installation, using both `conda` and `pip`. As of this writing, there are no ARM64 builds of PyMC3 on Conda-Forge.
 
-If you prefer using Anaconda, it should still work but will run PyMC3 (and Python) using Rosetta2, rather than natively on Apple silicon. You can install the latest release of PyMC3 on Anaconda from Conda-Forge as follows:
+For older (Non-M1) Macs, you can install the latest release of PyMC3 on Anaconda from Conda-Forge as follows:
 
 ```console
 conda create -n pymc3_env python=3.9
@@ -18,7 +18,7 @@ conda activate pymc3_env
 conda install -c conda-forge mkl pymc3 theano-pymc
 ```
 
-Note that you **must** specifically request `theano-pymc` or you will get an obsolete version of PyMC3 that works with the now-abandoned `theano` library.  We encourage you to test this with the `--dry-run` flag to ensure you get up-to-date versions.
+Note that you **must** specifically request `theano-pymc` or you will get an obsolete version of PyMC3 that works with the now-abandoned `theano` library.  We encourage you to test this with the `--dry-run` flag to ensure you get up-to-date versions. Note that using Anaconda instead of Miniforge should work with M1 Macs as well but will run PyMC3 (and Python) using Rosetta2, rather than natively on Apple silicon.
 
 The current development branch of PyMC3 can be installed from GitHub, also using `pip`:
 ```console
