@@ -8,7 +8,7 @@ conda activate pymc3_env
 pip install pymc3 theano-pymc
 ```
 
-If you like, replace the name `pymc3_env` with whatever environment name you prefer. Note that this is a hybrid installation, using both `conda` and `pip`. As of this writing, there are no ARM64 builds of PyMC3 on Conda-Forge.
+If you like, replace the name `pymc3_env` with whatever environment name you prefer. Note that this is a hybrid installation, using both `conda` and `pip`; as of this writing, there are no ARM64 builds of PyMC3 on Conda-Forge, so `pip` must be used with M1 Macs.
 
 For older (Non-M1) Macs, you can install the latest release of PyMC3 on Anaconda from Conda-Forge as follows:
 
