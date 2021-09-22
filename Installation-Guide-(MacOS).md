@@ -1,6 +1,6 @@
 # PyMC3 installation on MacOS
 
-We recommend using [Anaconda](https://www.anaconda.com/) to install Python3 on MacOS, which allows for packages like PyMC3 to be installed using its `conda` utility. If you are running on the new M1 chip, consider installing [Miniforge](https://github.com/conda-forge/miniforge) instead of Anaconda, as this will install M1-native versions of packages. 
+We recommend using [Anaconda](https://www.anaconda.com/) to install Python3 on MacOS, which allows for packages to be installed using its `conda` utility. If you are running on the new M1 chip, consider installing [Miniforge](https://github.com/conda-forge/miniforge) instead of Anaconda, as this will install M1-native versions of packages. 
 
 ```console
 conda create -n pymc3_env python=3.9 numpy scipy pandas matplotlib netcdf4
@@ -8,7 +8,7 @@ conda activate pymc3_env
 pip install pymc3 theano-pymc
 ```
 
-If you like, replace the name `pymc3_env` with whatever environment name you prefer.
+If you like, replace the name `pymc3_env` with whatever environment name you prefer. Note that this is a hybrid installation, using both `conda` and `pip`. As of this writing, there are no ARM64 builds of PyMC3 on Conda-Forge.
 
 Anaconda should still work but will run PyMC3 (and Python) using Rosetta2, rather than natively on Apple silicon. You can install the latest release of PyMC3 on Anaconda from Conda-Forge as follows:
 
