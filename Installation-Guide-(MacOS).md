@@ -1,27 +1,24 @@
 # PyMC3 installation on MacOS
 
-We recommend using [Anaconda](https://www.anaconda.com/) to install Python3 on MacOS, which allows for packages like PyMC3 to be installed using its `conda` utility. If you are running on the new M1 chip, consider installing [Miniforge](https://github.com/conda-forge/miniforge) instead of Anaconda, as this will install M1-native versions of packages. Anaconda should still work, but will run PyMC3 (and Python) using Rosetta2, rather than natively on Apple silicon. 
-
-The latest release of PyMC3 can be installed from Conda-Forge:
+We recommend using [Anaconda](https://www.anaconda.com/) to install Python3 on MacOS, which allows for packages like PyMC3 to be installed using its `conda` utility. If you are running on the new M1 chip, consider installing [Miniforge](https://github.com/conda-forge/miniforge) instead of Anaconda, as this will install M1-native versions of packages. 
 
 ```console
+conda create -n pymc3_env python=3.9 numpy scipy pandas matplotlib netcdf4
+conda activate pymc3_env
+pip install pymc3 theano-pymc
+```
+
+If you like, replace the name `pymc3_env` with whatever environment name you prefer.
+
+Anaconda should still work but will run PyMC3 (and Python) using Rosetta2, rather than natively on Apple silicon. You can install the latest release of PyMC3 on Anaconda from Conda-Forge as follows:
+
+```console
+conda create -n pymc3_env python=3.9
+conda activate pymc3_env
 conda install -c conda-forge mkl pymc3 theano-pymc
 ```
 
 Note that you **must** specifically request `theano-pymc` or you will get an obsolete version of PyMC3 that works with the now-abandoned `theano` library.  We encourage you to test this with the `--dry-run` flag to ensure you get up-to-date versions.
-
-You may find it better to use `conda create` to create a new virtual environment for your work with PyMC3.
-
-While strongly discouraged due to installation problems you could try to install PyMC3 and its dependencies via PyPI using `pip`:
-
-```console
-pip install theano-pymc
-pip install pymc3
-```
-
-The reason installation via PyPI is difficult, especially on Windows and OSX, is that `Theano` requires compilation against MKL, which is difficult to set up, while Conda comes with its own compilers and MKL installation.
-
-> Note that running `pip install pymc` will install PyMC 2.3, not PyMC3, from PyPI.
 
 The current development branch of PyMC3 can be installed from GitHub, also using `pip`:
 ```console
