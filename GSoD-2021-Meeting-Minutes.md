@@ -1,3 +1,70 @@
+# September 9 
+## Agenda
+- Review progress of last two weeks
+    - Blockers?
+- Discuss documentation team goals, see also https://app.clickup.com/t/nnduaf and subtasks
+- Discuss the notebook style guide:
+    - Recent changes
+        - tags and categories: list of tags and categories we're using https://github.com/pymc-devs/pymc3/wiki/Categories-and-Tags-for-PyMC-Examples
+        - bibliography: https://github.com/pymc-devs/pymc-examples/issues/203
+    - Future changes
+        - Notation guidance: https://github.com/pymc-devs/pymc3/issues/4820 and https://github.com/pymc-devs/pymc3/issues/4821. Martina already did some updates to the style guide related to that which may be enough to close the first issue, the second needs some work. Some questions that could help the discussion I think (Oriol)
+            - Do we consider “weights” or “intercept” too long to be variable names?
+            - Would it have helped you if different notebooks used the same names for key objects/variables? 
+            - Do we maybe want to provide some suggestions for common things to be used only if the writer doesn’t have a better variable name? i.e. whenever we gather # observations synthetically or without any order (known to the reader), I always use `obs_id` for this dimension.
+        - Authorship attribution: https://github.com/pymc-devs/pymc-examples/issues/198. Some of you have authored notebooks while others have made changes to notebooks of varying depth so I think it is a good group to find some solution that considers everyone. Also related to the next point about the frontmatter.
+        - “Frontmatter”. https://github.com/pymc-devs/pymc-examples/issues/200. We have already added the title+post directive rule, but I (Oriol) feel there is more information that would be good for all notebooks to have: 
+            - dependencies that are not in pymc3 requirements (seaaborn, bambi…), 
+                - One simple solution for extra dependencies - `conda/pip install` at the start of notebooks
+            - binder/colab badges (maybe we could automate that 🤔 )
+            - assumed knowledge/”required” reading, authors (see above), 
+            - or maybe only something as simple as adding a myst anchor at the beginning of each notebook. 
+            - We could also add a common preamble as a dropdown with instructions on how to run the notebooks i begginer level notebooks. This is technically easy as we could simply make users add a single line with the include directive and have a markdown file with the dropdown content.
+        - Writing guidance: https://github.com/pymc-devs/pymc-examples/issues/199. I (Oriol) never know how should I write, which person or voice for example, how to structure code, markdown and comments (i.e. I find very unpleasing to have a code cell with 2 lines of comment and 1 line of code, why aren’t the comments text in a preceding markdown cell?). I also think it would be good to have some links to writing resources and antipatterns/discouraged language. Adding captions to images that get automatically added as alt text in the website.
+
+## Notes
+- New contributors updates:
+    - Olga and Raúl working on some Glossary terms, Lorenzo focused contribution on notebooks.
+    - Another external contributor started working on terms after issue regarding Glossary terms was publicly posted on github. 
+    - TODO: Merge https://github.com/pymc-devs/pymc-examples/issues/222 and https://github.com/pymc-devs/pymc3/issues/4899 
+    - Idea: add “hover” feature so that, for terms that are linked to the Glossary, a mouse hover will show the definition.
+    - What is a good enough definition? Hard to get right the first time, some back and forth is expected as part of the process. Should be brief but sufficient. We can link to external resources for further reading. Wikipedia is not always useful. We have books in our documentation that may be of use.
+- Discuss documentation team goals, see also https://app.clickup.com/t/nnduaf and subtasks
+    - Docs team governance overview
+    - How do we measure success of the docs team?
+        - Page views? Not necessarily related to quality of content (could spike, for example, due to a new release coming out)
+        - Reduction of the amount of questions in Discourse that are answered by a link to a relevant page already in the documentation → would mean that users are finding what they need.
+    - Documentation PR guidelines
+        - API Style guide is already provided by Numpy docs
+        - Notebook Style guide should be moved out of wiki and into main
+        - We need to do a bit of promoting of the style guide so that all reviewers are aware of it and it's actually serving its purpose.
+- Discuss the notebook style guide:
+    - Recent changes
+        - tags and categories: list of tags and categories we're using https://github.com/pymc-devs/pymc3/wiki/Categories-and-Tags-for-PyMC-Examples
+        - bibliography: https://github.com/pymc-devs/pymc-examples/issues/203
+    - Future changes
+        - Notation guidance: https://github.com/pymc-devs/pymc3/issues/4820 and https://github.com/pymc-devs/pymc3/issues/4821. 
+            - Further conversation needs to happen on notation conventions.
+        - Authorship attribution: https://github.com/pymc-devs/pymc-examples/issues/198. 
+            - Better at the end than at the beginning, to allow for all contributors to be mentioned without distracting the reader. Could be list or table format. 
+            - TODO: track and add authorship attribution of repos that don't have it by looking at PR history.
+        - “Frontmatter”. https://github.com/pymc-devs/pymc-examples/issues/200. We have already added the title+post directive rule, but I (Oriol) feel there is more information that would be good for all notebooks to have: 
+            - dependencies that are not in pymc3 requirements (seaaborn, bambi…), 
+                - One simple solution for extra dependencies - `conda/pip install` at the start of notebooks
+                - There is only a small number of dependencies that are outside requirements
+            - binder/colab badges (maybe we could automate that 🤔 )
+                - probably more work to automate than to do manually
+            - assumed knowledge/”required” reading, authors (see above), 
+                - helpful for beginner notebooks
+            - or maybe only something as simple as adding a myst anchor at the beginning of each notebook. 
+            - We could also add a common preamble as a dropdown with instructions on how to run the notebooks i begginer level notebooks. This is technically easy as we could simply make users add a single line with the include directive and have a markdown file with the dropdown content.
+            - is it possible to add doi? zenodo is apparently already integrated?
+        - Writing guidance: https://github.com/pymc-devs/pymc-examples/issues/199. 
+            - Research accessibility/inclusivity best practices
+            - Addressing reader in first person is a widespread convention
+            - There seems to be consensus on not crowding code cells with comments, and favor use of markdown cells for text
+
+
 # Friday, July 30
 
 ## Agenda
