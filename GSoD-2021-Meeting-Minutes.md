@@ -1,4 +1,4 @@
-# September 9 
+# September 9, 2021
 ## Agenda
 - Review progress of last two weeks
     - Blockers?
