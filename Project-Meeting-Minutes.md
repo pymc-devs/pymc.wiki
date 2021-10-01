@@ -1,5 +1,59 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
+# Friday September 3, 2021 
+
+## Agenda
+
+
+1. PyMC3 v3 any relevant news?
+    1. Release 3.11.4. Havent gotten any complaints so assuming no news is good news
+    2. Considered a success 🎉
+2. Installation troubles
+    1. Generally trying to push dependencies to Aesara recipes
+    2. Still ongoing (probably good to fix that before v4.0.0)
+    3. 👉 The fixes could be backported for v3/theano-pymc-feedstock, but we’ll discuss that in the next meeting.
+3. PyMC3 v4
+    1. Blockers for beta
+        1. Start/initial values
+            1. 👉 We agree to revert the default behavior to the moment that was the default in v3, without allowing for choosing between different moments! @Michael O will take this on.
+            2. 👉 Option to draw from the prior & API point of entry is still under discussion. 
+        2. Docs updates for v4
+            1. 👉 Need to set up autodocs for Sphinx. @Sayam K agreed to take this on
+        3. Release announcement https://hackmd.io/I5F8t9swRqKPfGQPYsR_cg
+    2. Blockers for v4 major
+        1. Variational inference. No hope for Normalizing flows to work in nearest future, pickling is broken
+            1. try cloudpickle to fix pickling issues
+            2. ADVI should work and be done soon
+            3. AEVB is also problematic, probably no one is using it and we might want to deprecate
+        2. DensityDist
+            1. Needs API changes to make purpose of inputs in gives more transparent to the implementation. Ricardo already has a proposal in https://github.com/pymc-devs/pymc3/issues/4831 for the updated API.
+            2. Needs info if it’s even compatible right now, or how difficult it is to get it working.
+        3. Before we forget: Deprecating backends and other things marked as
+            1. 👉 Want to add deprecation package & migrate the existing warnings. Meenal want to pick that up.
+    3. Coordinated release announcement/event/materials? partially discussed above. Will re-raise later.
+4. CZI grant
+    1. The EOSS grant awardees are public now: https://chanzuckerberg.com/eoss/proposals/?cycle=4
+    2. What are our computing infrastructure needs for v4? Now that we have money its time to think about the specifics.
+        1. Idea: Resources for CI testing installation on various OSes?
+        2. Idea: Benchmarking
+5. Governance doc discussion: https://raw.githubusercontent.com/pymc-devs/pymc3/governance/GOVERNANCE.md. Key open questions:
+    1. Tiers
+        1. general feedback on adding/formalizing the 4 level structure: recurrent/core/council/bdfl
+        2. (maybe leave for PR or future) how should we match tiers (and maybe teams too) to github permissions. i.e. triaging permissions to recurrent contribs, admin rights based on teams and/or steering council?… Also if teams should be org-wide or project-specific?
+    2. Teams
+        1. long term wise, once the doc team is more established, do we agree with this potential team structure? 
+    3. Steering council:
+        1. Voting: currently the old steering council votes on the new steering council, we could change that to core contributors vote on new members/renewals
+        2. Vote of no confidence: I think this is like the code of conduct, we need to have some process for core contributors to remove people from the steering council even if we hope and expect to never have to use it
+        3. council membership constraints. I think we should have a minimum number of members, say 5, with at least one member per team and at most 2 institutional contributors of the same company. Or some other numbers but some kind of constraints on those ends.
+    4. Joining the team
+        1. becoming recurrent/core contributors works on a nomination based approach. Do we want the nominations to be public (i.e. like in ArviZ) or only public within the team/slack? 
+    5. Things to not talk about
+        1. documentation team goals (i.e. pymc-examples based or also about resources) → we will discuss that next week in the doc meeting, come if you want to talk about that
+6. Summer internships updates
+    1. Google Season of Docs
+    2. Outreachy
+
 # Friday August 13, 2021
 
 Agenda
