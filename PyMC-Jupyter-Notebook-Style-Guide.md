@@ -7,7 +7,7 @@ These guidelines should be followed by all notebooks in the documentation.
 
 * Explain the reasoning behind each step.
 
-* Use the glossary whenever possible. If you use a term that is defined in the Glossary, link to it the first time that term appears in a significant manner. Use [this syntax](https://jupyterbook.org/content/content-blocks.html?highlight=glossary#glossaries) to add a term reference. [Link to glossary source](https://github.com/pymc-devs/pymc3/blob/main/docs/source/glossary.md) where new terms should be added.
+* Use the glossary whenever possible. If you use a term that is defined in the Glossary, link to it the first time that term appears in a significant manner. Use [this syntax](https://jupyterbook.org/content/content-blocks.html?highlight=glossary#glossaries) to add a term reference. [Link to glossary source](https://github.com/pymc-devs/pymc/blob/main/docs/source/glossary.md) where new terms should be added.
 
 * Attribute quoted text or code, and link to relevant references.
 
@@ -28,7 +28,7 @@ These guidelines should be followed by all notebooks in the documentation.
 
 # Development guidelines
 
-PyMC3 has a very rich notebook (NB) gallery. With the goal of standardizing and giving an identity to this gallery, here are a few steps to check when you create or update a NB.
+PyMC has a very rich notebook (NB) gallery. With the goal of standardizing and giving an identity to this gallery, here are a few steps to check when you create or update a NB.
 
 ## Post directive
 The first cell of all example notebooks should have a level 1 markdown title (that is a title with a single `#`) followed by the post directive. The syntax of the post directive is as follows:
@@ -42,8 +42,8 @@ The first cell of all example notebooks should have a level 1 markdown title (th
 
 The date should correspond to the latest update/execution date, at least roughly (it's not a problem if the date is a few days off due to the review process before merging the PR). This will allow users to see which notebooks have been updated lately and will help the PyMC team make sure no notebook is left outdated for too long.
 
-Tags can be anything, but we ask you to try to use [existing tags](https://github.com/pymc-devs/pymc3/wiki/Categories-and-Tags-for-PyMC-Examples) to avoid the tag list from getting too long. Each notebook should
-have a single category indicating the level of the notebook. Choose a category from [existing categories](https://github.com/pymc-devs/pymc3/wiki/Categories-and-Tags-for-PyMC-Examples#categories).
+Tags can be anything, but we ask you to try to use [existing tags](https://github.com/pymc-devs/pymc/wiki/Categories-and-Tags-for-PyMC-Examples) to avoid the tag list from getting too long. Each notebook should
+have a single category indicating the level of the notebook. Choose a category from [existing categories](https://github.com/pymc-devs/pymc/wiki/Categories-and-Tags-for-PyMC-Examples#categories).
 
 ## Code preamble
 
