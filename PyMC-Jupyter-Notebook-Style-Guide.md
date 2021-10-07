@@ -47,7 +47,7 @@ have a single category indicating the level of the notebook. Choose a category f
 
 ## Code preamble
 
-In a cell just below the cell where you imported matplotlib (usually the first one), set the ArviZ style and display format (this has to be in another cell than the MPL import because of the way MPL sets its defaults):
+In a cell just below the cell where you imported matplotlib (usually the first one), set the ArviZ style to darkgrid (this has to be in another cell than the MPL import because of the way MPL sets its defaults):
 
 ```python
 RANDOM_SEED = 8927
