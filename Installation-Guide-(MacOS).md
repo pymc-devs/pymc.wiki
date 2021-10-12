@@ -1,11 +1,10 @@
 # PyMC3 installation on MacOS
 
-We recommend using [Anaconda](https://www.anaconda.com/) to install Python3 on MacOS, which allows for packages to be installed using its `conda` utility. If you are running on the new M1 chip, consider installing [Miniforge](https://github.com/conda-forge/miniforge) instead of Anaconda, as this will install M1-native versions of packages. 
+We recommend using [Anaconda](https://www.anaconda.com/) (or [Miniforge](https://github.com/conda-forge/miniforge)) to install Python3 on MacOS, which allows for packages to be installed using its `conda` utility. If you are running on the new M1 chip 
 
 ```console
-conda create -n pymc3_env python=3.9 numpy scipy pandas matplotlib netcdf4
+conda create -c conda-forge -n pymc3_env python=3.9 pymc3
 conda activate pymc3_env
-pip install pymc3 theano-pymc
 ```
 
 If you like, replace the name `pymc3_env` with whatever environment name you prefer. Note that this is a hybrid installation, using both `conda` and `pip`; as of this writing, there are no ARM64 builds of PyMC3 on Conda-Forge, so `pip` must be used with M1 Macs.
@@ -13,7 +12,7 @@ If you like, replace the name `pymc3_env` with whatever environment name you pre
 For older (Non-M1) Macs, you can install the latest release of PyMC3 on Anaconda from Conda-Forge as follows:
 
 ```console
-conda create -c conda-forge -n pymc3_env python=3.9 mkl pymc3 theano-pymc mkl-service
+conda create -c conda-forge -n pymc3_env python=3.9 pymc3 theano-pymc mkl mkl-service
 conda activate pymc3_env
 ```
 
@@ -61,8 +60,3 @@ pip install -r requirements.txt
 # Arviz Installation
 
 Plots and diagnostics are entirely done by [ArviZ](https://arviz-devs.github.io/arviz/) - if you follow the installation instructions above, then it will be installed alongside `PyMC3`.
-
-# Optional
-
-In addtion to the above dependencies, the GLM submodule relies on
-[Patsy](http://patsy.readthedocs.io/en/latest/).
