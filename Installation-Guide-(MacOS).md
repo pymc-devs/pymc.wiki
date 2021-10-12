@@ -13,7 +13,7 @@ If you like, replace the name `pymc3_env` with whatever environment name you pre
 For older (Non-M1) Macs, you can install the latest release of PyMC3 on Anaconda from Conda-Forge as follows:
 
 ```console
-conda create -c conda-forge -n pymc3_env python=3.9 mkl pymc3 theano-pymc
+conda create -c conda-forge -n pymc3_env python=3.9 mkl pymc3 theano-pymc mkl-service
 conda activate pymc3_env
 ```
 
