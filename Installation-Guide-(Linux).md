@@ -2,7 +2,7 @@
 
 The latest release of PyMC3 can be installed from Conda Forge (conda-forge):
 
-    conda install -c conda-forge pymc3
+    conda install -c conda-forge pymc3 mkl-service
 
 While strongly discouraged due to installation problems you could try to install PyMC3 and its dependencies via PyPI using `pip`:
 
@@ -25,7 +25,7 @@ Lastly, another option is to clone the repository and install PyMC3 using
 
 # Theano-PyMC Installation
 
-PyMC3 is tested on Python 3.7 and 3.8 and depends on NumPy, SciPy, and pandas
+PyMC3 is tested on Python 3.7, 3.8, and 3.9 and depends on NumPy, SciPy, and Pandas
 (see [requirements.txt](https://github.com/pymc-devs/pymc3/blob/master/requirements.txt) for version
 information).
 
