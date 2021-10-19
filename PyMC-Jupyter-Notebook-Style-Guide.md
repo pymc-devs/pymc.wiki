@@ -68,7 +68,7 @@ except FileNotFoundError:
     df_all = pd.read_csv(pm.get_data("file.csv"), ...)
 ```
 
-## pre-commit
+## pre-commit and code formatting
 We run some code-quality checks on our notebooks during Continuous Integration. The easiest way to make sure your notebook(s) pass the CI checks is using [pre-commit](https://github.com/pre-commit/pre-commit). You can install it with
 
 ```bash
