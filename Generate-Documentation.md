@@ -4,7 +4,7 @@ Documentation at v3 branch will use the all-time around semantic sphinx theme.
 
 Documentation at main (v4) branch will use `pydata_sphinx_theme`.
 
-To build the docs, do these at pymc3 root -
+To build the docs, do these at pymc root -
 
 ```
 $ git checkout <branch-name>  # Checkout the main or v3 branch
