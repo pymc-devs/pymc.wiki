@@ -15,7 +15,7 @@ The reason installation via PyPI is difficult, especially on Windows and OSX, is
 
 The current development branch of PyMC3 can be installed from GitHub, also using `pip`:
 
-    pip install git+https://github.com/pymc-devs/pymc3
+    pip install git+https://github.com/pymc-devs/pymc
 
 Make sure to install the [Theano-PyMC](https://github.com/pymc-devs/Theano-PyMC) version that is pegged in `PyMC3`'s `requirements.txt`.
 For more information, see the [Theano-PyMC](https://github.com/pymc-devs/Theano-PyMC) Installation section, below.
@@ -26,7 +26,7 @@ Lastly, another option is to clone the repository and install PyMC3 using
 # Theano-PyMC Installation
 
 PyMC3 is tested on Python 3.7, 3.8, and 3.9 and depends on NumPy, SciPy, and Pandas
-(see [requirements.txt](https://github.com/pymc-devs/pymc3/blob/master/requirements.txt) for version
+(see [requirements.txt](https://github.com/pymc-devs/pymc/blob/master/requirements.txt) for version
 information).
 
 Moreover, as of Late 2020, PyMC3 now requires [Theano-PyMC](https://github.com/pymc-devs/Theano-PyMC) instead of [Theano](https://github.com/Theano/Theano).
@@ -37,8 +37,8 @@ file.
 This requires cloning the repository to your computer:
 
 
-    git clone https://github.com/pymc-devs/pymc3
-    cd pymc3
+    git clone https://github.com/pymc-devs/pymc
+    cd pymc
     pip install -r requirements.txt
 
 
