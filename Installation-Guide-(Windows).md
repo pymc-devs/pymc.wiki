@@ -1,57 +1,21 @@
 # PyMC v3 Installation on Windows
-The essence of a solid PyMC3 installation on Windows is to install most of the dependencies through `conda`.
-The reason installation via PyPI is difficult is that `Theano`/`Aesara` require compilation against MKL, which is difficult to set up, while Conda comes with its own compilers and MKL installation.
 
-__⚠ Do not `pip install` without first installing dependencies with `conda`. ⚠__
+Installing PyMC v3 under Windows is a two-step process, with `conda` being used to set up an environment and then `pip` to install PyMC itself. Using `conda` allows Theano-PyMC to easily access MKL. 
 
-Run `conda env create -f environment.yml` to create a fresh environment in one step.
-
-<details>
-<summary>environment.yml</summary>
-
-```yaml
-name: pm3env
-channels:
-  - conda-forge
-  - defaults
-dependencies:
-  - libpython
-  - mkl-service
-  - m2w64-toolchain
-  - numba
-  - pip
-  - python=3.8
-  - python-graphviz
-  - scipy
-  - pip:
-    - pymc3
-```
-
-</details>
-
-Alternatively you can use the following command:
+It is usually a good idea to install into a fresh conda environment, which we will call `pymc_env`:
 
 ```bash
-conda create -n pm3env -c conda-forge "python=3.8" libpython mkl-service m2w64-toolchain numba python-graphviz scipy
+conda create -n pymc_env -c conda-forge python libpython mkl-service m2w64-toolchain numba python-graphviz scipy
 ```
 
-After that, PyMC3 can be installed with
+Next, PyMC can be installed into the environment we have created:
 
 ```bash
+conda activate pymc_env
 pip install pymc3
 ```
 
-## Developer Installation
-If you want to tinker with PyMC3 itself, first clone the repository and then make an "editable" installation:
-
-```
-git clone https://github.com/pymc-devs/pymc3/
-cd pymc3
-pip install --editable .
-```
-
-## Upgrading from `Theano` to `Theano-PyMC`
-If you have the original Theano installed, please remove it and install Theano-PyMC via Conda Forge:
+If you are updating a previous version of PyMC, you may need to remove Theano and install Theano-PyMC before updating:
 
 ```
 conda remove theano
@@ -60,4 +24,8 @@ conda install -c conda-forge theano-pymc
 
 # PyMC v4 Installation Instructions
 
-TBA
+```bash
+git clone https://github.com/pymc-devs/pymc/
+cd pymc
+pip install -e .
+```
