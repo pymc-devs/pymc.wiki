@@ -1,4 +1,4 @@
-# PyMC3 installation on MacOS
+# PyMC v3 installation on MacOS
 
 We recommend using [Anaconda](https://www.anaconda.com/) (or [Miniforge](https://github.com/conda-forge/miniforge)) to install Python3 on MacOS, which allows for packages to be installed using its `conda` utility. If you are running on the new M1 chip 
 
@@ -33,7 +33,7 @@ cd pymc3
 python setup.py install (or python setup.py develop)
 ```
 
-# Theano-PyMC Installation
+## Theano-PyMC Installation
 
 PyMC3 is tested on Python 3.6, 3.7, and 3.8 and depends on NumPy, SciPy, and pandas
 (see [requirements.txt](https://github.com/pymc-devs/pymc3/blob/master/requirements.txt) for version
@@ -57,6 +57,13 @@ conda install -c conda-forge theano-pymc -y
 pip install -r requirements.txt
 ```
 
-# Arviz Installation
+# PyMC v4 Installation on MacOS
 
-Plots and diagnostics are entirely done by [ArviZ](https://arviz-devs.github.io/arviz/) - if you follow the installation instructions above, then it will be installed alongside `PyMC3`.
+Until a release version of PyMC v4 is available, it must be installed directly from the repository itself:
+
+```bash
+git clone https://github.com/pymc-devs/pymc/
+conda env create -f ./pymc/conda/environment-test-py39.yml
+conda activate pymc-test-py39
+pip install .
+```
