@@ -24,6 +24,8 @@ conda install -c conda-forge theano-pymc
 
 # PyMC v4 Installation Instructions
 
+Until a release version of PyMC v4 is available, it must be installed directly from the repository itself:
+
 ```bash
 git clone https://github.com/pymc-devs/pymc/
 cd pymc
