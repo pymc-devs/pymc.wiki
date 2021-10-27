@@ -22,7 +22,7 @@ conda remove theano
 conda install -c conda-forge theano-pymc
 ```
 
-# PyMC v4 Installation Instructions
+# PyMC v4 Installation on Windows
 
 Until a release version of PyMC v4 is available, it must be installed directly from the repository itself:
 
