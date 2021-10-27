@@ -1,4 +1,4 @@
-# PyMC3 Installation on Windows
+# PyMC v3 Installation on Windows
 The essence of a solid PyMC3 installation on Windows is to install most of the dependencies through `conda`.
 The reason installation via PyPI is difficult is that `Theano`/`Aesara` require compilation against MKL, which is difficult to set up, while Conda comes with its own compilers and MKL installation.
 
@@ -58,8 +58,6 @@ conda remove theano
 conda install -c conda-forge theano-pymc
 ```
 
-## Optional Dependencies
-* The GLM submodule relies on [Patsy](http://patsy.readthedocs.io/en/latest/).
-* `pm.model_to_graphviz` depends on Graphviz and `pydot`:
-  * `conda install -c conda-forge python-graphviz`
-  * `pip install pydot-ng`
+# PyMC v4 Installation Instructions
+
+TBA
