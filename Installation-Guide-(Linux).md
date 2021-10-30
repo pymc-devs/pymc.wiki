@@ -59,3 +59,15 @@ Plotting is done using [ArviZ](https://arviz-devs.github.io/arviz/) - if you fol
 
 In addtion to the above dependencies, the GLM submodule relies on
 [Patsy](http://patsy.readthedocs.io/en/latest/).
+
+# PyMC v4 Installation
+
+Until a release version of PyMC v4 is available, it must be installed directly from the repository itself:
+
+```bash
+git clone https://github.com/pymc-devs/pymc/
+cd pymc
+conda env create -f ./conda-envs/environment-test-py39.yml
+conda activate pymc-test-py39
+pip install .
+```
