@@ -7,39 +7,39 @@ conda create -c conda-forge -n pymc3_env python=3.9 pymc3
 conda activate pymc3_env
 ```
 
-If you like, replace the name `pymc3_env` with whatever environment name you prefer. Note that this is a hybrid installation, using both `conda` and `pip`; as of this writing, there are no ARM64 builds of PyMC3 on Conda-Forge, so `pip` must be used with M1 Macs.
+If you like, replace the name `pymc3_env` with whatever environment name you prefer. 
 
-For older (Non-M1) Macs, you can install the latest release of PyMC3 on Anaconda from Conda-Forge as follows:
+For older (Intel) Macs, you can should also install the Intel Math Kernel Library (MKL) for improved speed:
 
 ```console
 conda create -c conda-forge -n pymc3_env python=3.9 pymc3 theano-pymc mkl mkl-service
 conda activate pymc3_env
 ```
 
-Note that you **must** specifically request `theano-pymc` or you will get an obsolete version of PyMC3 that works with the now-abandoned `theano` library.  We encourage you to test this with the `--dry-run` flag to ensure you get up-to-date versions. Note that using Anaconda instead of Miniforge should work with M1 Macs as well but will run PyMC3 (and Python) using Rosetta2, rather than natively on Apple silicon.
+Note that you **must** specifically request `theano-pymc` or you will get an obsolete version of PyMC3 that works with the now-abandoned `theano` library.  We encourage you to test this with the `--dry-run` flag to ensure you get up-to-date versions. 
 
-The current development branch of PyMC3 can be installed from GitHub, also using `pip`:
+The current development branch of PyMC can be installed from GitHub, also using `pip`:
 ```console
-pip install git+https://github.com/pymc-devs/pymc3
+pip install git+https://github.com/pymc-devs/pymc
 ```
 
 Make sure to install the [Theano-PyMC](https://github.com/pymc-devs/Theano-PyMC) version that is pegged in `PyMC3`'s `requirements.txt`.
 For more information, see the [Theano-PyMC](https://github.com/pymc-devs/Theano-PyMC) installation section, below.
 
-Lastly, another option is to clone the repository and install PyMC3:
+Lastly, another option is to clone the repository and install PyMC:
 ```console
-git clone https://github.com/pymc-devs/pymc3
+git clone https://github.com/pymc-devs/pymc
 cd pymc3
 python setup.py install (or python setup.py develop)
 ```
 
 ## Theano-PyMC Installation
 
-PyMC3 is tested on Python 3.6, 3.7, and 3.8 and depends on NumPy, SciPy, and pandas
+PyMC is tested on Python 3.6, 3.7, and 3.8 and depends on NumPy, SciPy, and Pandas
 (see [requirements.txt](https://github.com/pymc-devs/pymc3/blob/master/requirements.txt) for version
 information).
 
-Moreover, as of late 2020, PyMC3 now requires [Theano-PyMC](https://github.com/pymc-devs/Theano-PyMC) instead of [Theano](https://github.com/Theano/Theano).
+Moreover, PyMC requires [Theano-PyMC](https://github.com/pymc-devs/Theano-PyMC) instead of [Theano](https://github.com/Theano/Theano).
 
 * If you have Theano installed, please remove it and install Theano-PyMC via Conda Forge:
 ```console
@@ -64,7 +64,7 @@ Until a release version of PyMC v4 is available, it must be installed directly f
 ```bash
 git clone https://github.com/pymc-devs/pymc/
 cd pymc
-conda env create -f ./conda-envs/environment-test-py39.yml
+conda env create -f ./conda-envs/environment-dev-py39.yml
 conda activate pymc-test-py39
 pip install .
 ```
