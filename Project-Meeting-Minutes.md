@@ -1,5 +1,52 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
+# Friday October 1, 2021 
+
+
+## Agenda
+1. PyMC Renaming
+    1. Outstanding issues
+        1. readthedocs still seems to use pymc3
+2. Docs
+    1. Forwarding to the same server
+        1. Proposal: docs.pymc.io → https://pymc.readthedocs.io/ (plus making stable the default version, not latest), examples.pymc.io → https://pymc-examples.readthedocs.io (default to latest)
+    2. Status update on docs projects
+    3. Add page on history of PyMC → migrate from https://github.com/pymc-devs/pymc/wiki/Timeline and also include the visualization Ravin made!! (and add a forward there once the page is part of the RTD)
+    4. Add a short description of PyMC4.0 (one or two paragraphs with a link to more information) on the documentation front page. Could be based on the work that Thomas and Chris are doing on blog posts and reports.
+3. PyMC v4
+    1. Blockers for 4.0.0-beta1
+        1. Initval framework: https://github.com/pymc-devs/pymc/pull/4983 (finish line)
+        2. VI: https://github.com/pymc-devs/pymc/pull/4582 (finish line)
+        3. Aeppl: https://github.com/pymc-devs/pymc/pull/4887
+        4. Migration guide / Release Notes https://hackmd.io/7_BJXPrDT1ShtDMxghGfHA
+        5. Updated and exhaustive api
+    2. Blockers for 4.0.0-beta2
+        1. Restauration of moments for most distributions & switching the default to them
+        2. Rework initval/start/jitter mechanisms inside init_nuts
+        3. Restoring support for the GP submodule
+        4. Timeseries distributions
+        5. Mixture distributions
+    3. Blockers for v4.0.0 major
+        1. Docs revamped to Martina’s mockup sample pages
+        2. Update all beginner & quickstart pymc-examples to 4.0.0-beta2
+        3. DeprecationWarnings and backports in v3.11.x release
+## Notes
+We'll refer to the new release as PyMC4.0 in the documentation
+
+Documentation goals:
+Merge all open PRs to pymc-examples this week, then creating a v3 release to trigger readthedocs to build the page for v3. Then once the beta release is out start running notebooks with it
+Also get the documentation-side changes we want to see in the examples in before updating them to PyMC4.0 code
+
+Examples need to be ported to PyMC4.0 before the alpha release (maybe 1 or 2 months from now)
+
+Update the upgrade guide, quickstart guide and put deprecation warnings.
+
+Some notebooks will be updated before the PyMC4.0 release
+we need to choose which ones to update first. This can coincide with the list of examples the documentation team is planning on moving to the main repo (important/popular examples that we want to update more frequently)
+then work will continue for about 2 months (estimated) 
+we can do a sprint/hackathon to speed it up
+
+
 # Friday September 3, 2021 
 
 ## Agenda
