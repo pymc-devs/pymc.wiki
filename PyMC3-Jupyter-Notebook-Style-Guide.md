@@ -1,1 +1,1 @@
-PyMC is being renamed. This page has been moved to https://github.com/pymc-devs/pymc/wiki/PyMC-Jupyter-Notebook-Style-Guide
+Moved to the docs website: https://docs.pymc.io/en/latest/contributing/jupyter_style.html
