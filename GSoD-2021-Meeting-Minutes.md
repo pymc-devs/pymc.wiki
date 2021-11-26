@@ -1,9 +1,11 @@
 # Thursday, November 25th
 
+- Announcement: Now that GSoD is over, Martina will take December off. She will create TODOs for the Documentation team and coordinate with Oriol to close any remaining tasks. 
+
 - New website updates and TODOs
-    - Martina does an overview of the new website style and structure
-    - We organize ourselves to work on the TODOs left
-        - Lorenzo is available to work on Examples or other small tasks
+    - Martina did an overview of the new website style and structure
+    - ToDos will be created during the last days of November, priority will be specified so the Docs team can continue the work.
+        - Lorenzo is available to work on Examples or other small tasks. He can pick tasks from the ToDos pool.
 - PyMC examples repo
     - Who is reviewing?
         - Improve speed of reviews and merging of PRs
@@ -16,9 +18,9 @@
 - Oriol will work with Eric Ma to get autoexecution of docs (approximately once a week for versioned docs, and once a month for pymc-examples)
 - TODOs: https://app.clickup.com/t/1mew60u
     - Reduce front page width
-- Use includes in the learning section
+- Use `includes` in the learning section
 - Use more toctrees in the learning section, to display the learning levels 
-- Next lab meeting: request pymc version 4 devs to review the api documentation and check everything is correct and nothing is missing.
+- Next lab meeting: request pymc version 4 devs to review the api documentation and check everything is correct and nothing is missing (we asked Larry to bring this request to the lab meeting).
 - Add section to Contributing similar to this one https://arviz--1903.org.readthedocs.build/en/1903/contributing/content_structure.html
 
 
