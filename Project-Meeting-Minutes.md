@@ -1,5 +1,15 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
+# Friday November 5th, 2021 
+
+
+## Agenda
+- PyMC V3 is the historical name
+- Fix old PyMC v2 docs to be more clear that its a very old version https://pymcmc.readthedocs.io/en/latest/README.html
+- Installation issues remain a challenge
+- Governance
+
+
 # Friday October 1, 2021 
 
 
