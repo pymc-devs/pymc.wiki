@@ -1,3 +1,91 @@
+# Thursday, November 25th
+
+- New website updates and TODOs
+    - Martina does an overview of the new website style and structure
+    - We organize ourselves to work on the TODOs left
+        - Lorenzo is available to work on Examples or other small tasks
+- PyMC examples repo
+    - Who is reviewing?
+        - Improve speed of reviews and merging of PRs
+        - Particularly, we need more people reviewing PyMC examples
+        - We could have “specialized” reviewers, focusing on different aspects of PRs
+- PyMC examples still not clear on the level: might have advanced sections mixed with sections that are very basic
+    - Use categories to classify material according to:
+        - Level (basic/intermediate/advanced)
+        - Diataxis type of material (tutorial, reference..)
+- Oriol will work with Eric Ma to get autoexecution of docs (approximately once a week for versioned docs, and once a month for pymc-examples)
+- TODOs: https://app.clickup.com/t/1mew60u
+    - Reduce front page width
+- Use includes in the learning section
+- Use more toctrees in the learning section, to display the learning levels 
+- Next lab meeting: request pymc version 4 devs to review the api documentation and check everything is correct and nothing is missing.
+- Add section to Contributing similar to this one https://arviz--1903.org.readthedocs.build/en/1903/contributing/content_structure.html
+
+
+# Thursday, October 14
+
+## Agenda
+- Prepare for PyData sprint
+- New website updates
+- Questions for devs regarding beta
+    - What changes should we do to the API documentation?
+    - Coordinating timeline until release is out 
+## Notes
+
+Documentation team needs to coordinate with Developers team to get materials ready for PyMC 4 release. 
+Milestones are:
+
+- Before beta release comes out
+    - Migration guide
+    - installation guides
+    - API docs
+- Before alpha comes out:
+    - updating as many notebooks to PyMC 4 
+
+Current time estimation: 1 month till beta 1 release (development milestones: https://github.com/pymc-devs/pymc/milestones)
+
+Beta release announcement: https://hackmd.io/I5F8t9swRqKPfGQPYsR_cg?both
+
+
+Migration guide
+
+Ravin has been doing work on the "migration guide" (more of a renaming guide actually  https://hackmd.io/oB_ahfcIRKegO6hR0OW8eg)
+
+
+API documentation 
+
+https://hackmd.io/7_BJXPrDT1ShtDMxghGfHA
+
+- This “release notes” hackMD will be the main source of truth for the docs team regarding api changes. (documenting in github would cause conflicts due to constant updates)
+- Everything in these release notes should be documented in the migration guide. 
+- Everything that is called out as a change in the release notes and migration guide needs to appear in the API documentation. For example if there's a new function, or a function that works differently from before, it needs to show up in the API docs.
+- assumption: we make 3.11.5 release and these release notes call out what changed between that and 4.0 beta.
+- all breaking changes need to be called out. Breaking changes can be reduced by backporting functionality and adding compatibility so things can be moved from unexpected breaking changes to expected breaks.
+
+Martina tasks:
+
+- break down work until completion of the docs
+- create issues
+- choose issues for the pydata sprint
+- Solve requirements issues
+
+requirements-tests are related to CI, this was breaking a bit? documentation doesn't touch those
+requirements-devs see if there's anything that needs to be fixed here.
+
+
+Documentation team 
+
+Olga: working on quickstart guide with realistic example (lake water volume prediction).
+Meenal: working on solving issues with decorator documentation using Sphinx. Could use some help.
+
+Also preparing Data umbrella sprint for people who are new to open source contributing. It's mostly dev focused but we could add some documentation contribution tips. One session a week, probably 3 or 4 sessions, an hour each. First session tentatively planned on 13th november, it will be a pre-session, introduction to python basics. Clear and accessible documentation would be important to help participants understand the basics. Oriol will probably host one session about sphinx and documentation. He's putting together a read the docs site for the occasion. 
+
+Martina: hosting October 30 pydata sprint focused on documentation. Coreteam dev help appreciated!
+
+Docstrings: devs need guidelines on how to format them for compatibility with docs, i.e. single quotes or double quotes? 
+Answer: use double quotes to wrap the docstrings. Format can be added following reStructuredText and Sphinx markup syntax.
+
+
 # September 9, 2021
 ## Agenda
 - Review progress of last two weeks
