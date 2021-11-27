@@ -27,3 +27,4 @@
 * model criticism
 * case study
 * prediction/forecast
+* parameter estimation
