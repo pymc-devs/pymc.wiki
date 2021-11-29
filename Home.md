@@ -1,6 +1,6 @@
 Welcome to the PyMC wiki pages. 
 
-Everything that is of interest to users or contributors should be published in the documentation website, if it is related
+Everything that is of interest to users or contributors should be published in the [documentation website](https://docs.pymc.io/en/v3/) ([source code](https://github.com/pymc-devs/pymc/tree/main/docs/source)), if it is related
 to PyMC it must have a place there, and if it doesn't have a place yet it means we have to create it.
 
 Therefore wiki pages should be restricted to content that for some _other_ reason can't be added to the documentation.
