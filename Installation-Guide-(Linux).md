@@ -43,6 +43,7 @@ This requires cloning the repository to your computer:
 
     git clone https://github.com/pymc-devs/pymc
     cd pymc
+    checkout v3
     pip install -r requirements.txt
 
 
