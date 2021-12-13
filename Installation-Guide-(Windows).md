@@ -2,7 +2,7 @@
 
 The following instructions rely on having [Anaconda](https://www.anaconda.com/products/individual) or [Miniforge](https://github.com/conda-forge/miniforge) (preferred) installed, which provide Python environments from which you can install and run PyMC in a controlled way.
 
-Prior to installing PyMC, ensure that you have a recent version of MinGW installed on your system (11.2.0 or greater). An easy way to do this (though not the only way) is via the [Chocolatey](https://chocolatey.org/install) package manager:
+Prior to installing PyMC, also ensure that you have a recent version of MinGW installed on your system (11.2.0 or greater) to provide the necessary compilers. An easy way to do this (though not the only way) is via the [Chocolatey](https://chocolatey.org/install) package manager:
 
     choco install mingw
 
