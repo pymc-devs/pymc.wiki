@@ -11,7 +11,7 @@ Then, installing PyMC v3 under Windows is a two-step process, with `conda` being
 It is usually a good idea to install into a fresh conda environment, which we will call `pymc_env`:
 
 ```bash
-conda create -n pymc_env -c conda-forge python libpython mkl-service m2w64-toolchain numba python-graphviz scipy arviz
+conda create -n pymc_env -c conda-forge python libpython mkl-service numba python-graphviz scipy arviz
 ```
 
 Next, PyMC can be installed into the environment we have created:
