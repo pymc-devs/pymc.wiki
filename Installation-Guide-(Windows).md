@@ -1,11 +1,17 @@
 # PyMC v3 Installation on Windows
 
-Installing PyMC v3 under Windows is a two-step process, with `conda` being used to set up an environment and then `pip` to install PyMC itself. Using `conda` allows Theano-PyMC to easily access MKL. 
+The following instructions rely on having [Anaconda](https://www.anaconda.com/products/individual) or [Miniforge](https://github.com/conda-forge/miniforge) (preferred) installed, which provide Python environments from which you can install and run PyMC in a controlled way.
+
+Prior to installing PyMC, ensure that you have a recent version of MinGW installed on your system (11.2.0 or greater). An easy way to do this (though not the only way) is via the [Chocolatey](https://chocolatey.org/install) package manager:
+
+    choco install mingw
+
+Then, installing PyMC v3 under Windows is a two-step process, with `conda` being used to set up an environment and then `pip` to install PyMC itself. Using `conda` allows Theano-PyMC to easily access MKL. 
 
 It is usually a good idea to install into a fresh conda environment, which we will call `pymc_env`:
 
 ```bash
-conda create -n pymc_env -c conda-forge python libpython mkl-service m2w64-toolchain numba python-graphviz scipy
+conda create -n pymc_env -c conda-forge python libpython mkl-service m2w64-toolchain numba python-graphviz scipy arviz
 ```
 
 Next, PyMC can be installed into the environment we have created:
