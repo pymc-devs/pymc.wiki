@@ -1,0 +1,1 @@
+Page moved to https://github.com/pymc-devs/pymc/wiki/Python-Code-Style 
