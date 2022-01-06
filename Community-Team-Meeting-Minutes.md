@@ -44,8 +44,8 @@
 
 ## ToDos
 - Solidify mission statement
-- Initiate asynchronous discussion about 2 communities
-- Start a doc about making discourse better (Ravin)
+- Initiate asynchronous discussion about 1 vs. 2 communities
+- Start a document about improving discourse management (Ravin)
 
 Relevant docs:
 - [Governance document]( https://github.com/pymc-devs/pymc/pull/5238) has sections relevant to the team
