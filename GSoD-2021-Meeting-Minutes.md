@@ -1,3 +1,16 @@
+# Thursday, January 6th
+
+* Update and polish website before 4.0 release
+  - There are TODOs written down and visible in the website that need to be addressed
+  - The API docs need to be fixed and reviewed to ensure they are complete. See [issue](https://github.com/pymc-devs/pymc/issues/5282)
+    + NOTE: the priority now is updating the layout and structure of the api pages, if the docstrings need work too this will come later.
+    + Meenal will take care of some modules
+  - We need to list the most relevant tasks as issues and add them to the milestones to attract volunteers and indicate they are blockers
+* pymc-examples
+  - We need a call for reviewers. Will try that on the project meeting on January 7th
+  - Sayam will tackle a notebook to update it to v4 and write a "update a notebook" to v4 guide
+
+
 # Thursday, November 25th
 
 - Announcement: Now that GSoD is over, Martina will take December off. She will create TODOs for the Documentation team and coordinate with Oriol to close any remaining tasks. 
