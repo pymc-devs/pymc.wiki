@@ -48,7 +48,7 @@
 - Start a document about improving discourse management (Ravin)
 
 Relevant docs:
-- [Governance document]( https://github.com/pymc-devs/pymc/pull/5238) has sections relevant to the team
+- [Governance document](https://github.com/pymc-devs/pymc/blob/main/GOVERNANCE.md) has sections relevant to the team [which have an open PR!]( https://github.com/pymc-devs/pymc/pull/5238) please review it if you have time.
 - [Community team planning doc written by Thomas](https://hackmd.io/@twiecki/BJbht4TdY)
 
 
