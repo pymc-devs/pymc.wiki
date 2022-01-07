@@ -1,5 +1,31 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
+# Friday December 3rd, 2021
+
+## Agenda
+1. PyMC v4 Release
+    1. Blockers
+    2. Beta Release next week!
+        1. Log p recording is broken but only really needed for az.compare
+    3. Migration guide
+        1. Coordinate release with Meenal for release notes
+2. PyMC Community Team
+3. Season of Docs Wrap-up
+    1. Accomplished everything, except for V4
+    2. Martina sticking around which we’re all excited about
+    3. In the new website template there is a section of distributions to check them (link: https://pymc--5232.org.readthedocs.build/en/5232/api/distributions.html)
+    4. Proposal to rewrite quick start to use physical units
+        1. Current quickstart goes into benchmarking, what bayesian computation and evaluation is
+4. pymc-experimental repository
+    1. Theres functionality in the main repository that is more experimental but isnt well tested because we don’t want it holding up the main release
+    2. Idea is to have some parallel addon repo if you installed it would put things side by side
+5. PyMCon 2022
+    1. Mid jan/ early Feb planning kickoff
+    2. Virtual is fallback, but better than no conference
+6. Sync meetings going forward
+    We have been having dedicated documentation meetings which I think was partially responsible for some lab meetings ending before the allocated hour. We plan on continuing with the dedicated doc meetings, should we try to organize something of the sort for dev and discourse (and pymcon?) teams? One option could be to have dedicated team meetings of 45min-1h every 1-2 months plus a monthly 30 min common meeting to coordinate and talk about no-team things like governance or grants.
+7. Discourse upgrade to paid plan
+
 # Friday November 5th, 2021 
 
 
