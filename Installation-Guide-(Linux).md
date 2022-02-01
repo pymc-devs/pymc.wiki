@@ -72,7 +72,7 @@ Until a release version of PyMC v4 is available, it must be installed directly f
 ```bash
 git clone https://github.com/pymc-devs/pymc/
 cd pymc
-conda env create -f ./conda-envs/environment-test-py39.yml
+conda env create -f ./conda-envs/environment-dev-py39.yml
 conda activate pymc-test-py39
 pip install .
 ```
