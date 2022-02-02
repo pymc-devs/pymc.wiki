@@ -35,7 +35,7 @@ Until a release version of PyMC v4 is available, it must be installed directly f
 ```bash
 git clone https://github.com/pymc-devs/pymc/
 cd pymc
-conda env create -f .\conda\windows-environment-dev-py38.yml
+conda env create -f .\conda-envs\windows-environment-dev-py38.yml
 conda activate pymc-dev-py38
 pip install .
 ```
