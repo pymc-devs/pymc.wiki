@@ -1,5 +1,81 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
+# Friday January 7th, 2022 
+
+## Agenda
+1. PyMC v4 Release
+    1. Think we are in pretty good shape, well
+        1. Not too much as happened since first beta
+        2. Release is amazing! Great job everyone
+        3. Tweet has been announced with transition guide
+        4. We could be good with explaining new features and make that full announcement with 4.0 release
+        5. The technical release notes which have everything, we can definitely tweet more about it
+        6. Something observed on twitter is whenever we tweet about version 4 or Aesara, everyone is really curious about JAX. Not being interested in writing about JAX
+        7. JAX is one of the option but not the only optiona, missing elevator pitch on Aesara
+        8. For the whole graph manipulation part, have not need a good quick start tutorial
+        9. What do people care about? Answer for users is they’re more excited about JAX
+        10. We’ve been too shy on how cool Aesara is, and by advertising more
+            1. Its more unique, we went down went dynamic graph route, with control etc
+            2. Static graphs has their place, here’s one that does it, and its even backend agnostic
+            3. Doesn’t exist elsewhere, and a really mature tested codebase
+            4. A trend that is that the tide is going back before tensorflow and pytorch
+            5. Pytorch is overengineered
+            6. Now people like JAX, because we associate with JAX we write that wave together
+            7. Get DL crowd and more users flowing in through that
+        11. Maybe need a more typical example for Aesara
+            1. But it can still do a lot of that stuff, one of the popular NN architectures, or transformer 
+        12. Aesara is independent, so strictly speaking we still is close enough to support it
+        13. Examples of Numba vs JAX PyMC, show where Numba is better than pymc
+            1. Use c backend, great argument in favor of Aesara, there is not one fastest
+        14. Good to spread marketing across multiple backend ideas
+    2. How far along is Numba backend?
+        1. The point of numba backend is to try and get to as good as C backend,
+        2. C backend is very intertwined with C backend
+        3. Idea with Numba is to get same base performance, but you’re writing python
+        4. NUMBA is very concerned with no getting backend regression
+    3. JAX Used to be very flexible, but they started making it more and more fixed shape only
+        1. We do a lot of put all variables together, flatten them out, things that don’t work with JAX
+        2. Now good news is Brandon is doing a big push with fixed shape tensor, once you have them with fixed variable sizes then you can compile various models to JAX
+        3. Seems very promising to have JAX more flexible for things to compile to JAX
+        4. More flexibility on Aesara side, to build things JAX can handle, with fixed tensor 
+    4. Mindful of discussion of features that are interested for 5 percent
+        1. there’s also 95% of userbase where users don’t care about backend
+        2. More concerned about understanding more models and domain problem where PyMC has a big userbase and JAX not so much
+    5. ‘Theano died” is a common sentiment
+        1. Switch messaging to Theano evovlled
+    6. Emphasis flexibility
+2. What is missing for beta 2?
+    1. PR for symbolic distributions, the way we want to implement time series
+    2. VI at the verge of being mergeable because of some AEPPL dependency took it out of Beta 1, three test failures
+    3. Existing GP stuff is all passing, so were all solid
+        1. Examples are still not updated
+3. Push VI into next release
+    1. We’ll release BETA 2, and push time series and VI into Beta 3
+    2. We have to release using GUI in github, which create the correct pattern
+    3. The pipeline kicks off, updating formatting of release notse section
+    4. Bumping version number beforehand manually
+    5. Conda feedback PR opened by bot, not much manual intervention is needed
+    6. Manual release by pypi is made by pipeline
+    7. Pin Numpy version to fix main branch in numpy compatibility
+        1. Why dont we have CI failures in 1.22 in main
+    8. Things that may delay more than 2 days then we don’t include in beta
+
+
+1. Porting of example NBs to v4
+    1. Migration guide thats a bit more detailed than the migration guide
+    2. Most notebooks can likely work if we change the imports
+    3. We can try mass running them
+        1. This time do one PR notebooks
+    4. Three things to change
+        1. Change aesara
+        2. Change inf data to true (removes)
+        3. Something else (Missed in notes)
+2. pymc-experimental repository
+    1. Repo now exists; are there things we should move there now?
+3. Sync meetings going forward
+    We have been having dedicated documentation meetings which I think was partially responsible for some lab meetings ending before the allocated hour. We plan on continuing with the dedicated doc meetings, should we try to organize something of the sort for dev and discourse (and pymcon?) teams? One option could be to have dedicated team meetings of 45min-1h every 1-2 months plus a monthly 30 min common meeting to coordinate and talk about no-team things like governance or grants.
+
+
 # Friday December 3rd, 2021
 
 ## Agenda
