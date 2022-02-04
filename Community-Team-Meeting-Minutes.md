@@ -1,3 +1,48 @@
+# 2022 February 4
+
+## Agenda
+- Welcome Martin Ingram :tada:
+- Finish the team goals (plus update/fix the description and name in the governance)
+- Discourse
+    - tags/topics
+    - labeling questions as "solved"
+    - how to ask a question
+- Office hours?
+    - pre-sprint?
+    - post-sprint?
+    - ongoing?
+    - technical side (platform?)
+- Feedback on the website? https://pymc-devs.github.io/pymc.io/
+- PyMCon 2022?
+
+## Notes
+- Governance document needs to be updated with the name of community team (currently refers to the "discourse" team) and the team mission
+- On discourse will begin to try and "nudge" towards marking solved topics as solved.  If it is clearly solved, then feel free to go in and mark it.  If it's unclear, we can ask.
+- Christian has started a "how to ask a question" document.  Ultimately it can go in documentation under community.
+- We may be able to insert the how to ask a question link and other related information into the template discourse users see when creating a new topic (need to investigate).
+- With v4 coming, we may need a way to distinguish v3 vs. v4 discourse topics.  Sub-categories?  Just tags?
+- PyMCon 2022 planning to begin "next month"?  So March?  Check in with Ravin.
+- **Office hours**
+  - Data umbrella often uses office hours to facilitate sprints
+  - Pre-sprint (1 hour): answer questions if users have already tried some of the initial contribution steps (e.g., the sprint cheat sheet)
+  - Post-sprint (1-hour): deal with open PRs, reviews, helping to finishing up/follow up, etc.
+  - Pre-sprint office hours should be 1 week before sprint (next week)
+  - Post-sprint office hours should be 1 week after sprint (otherwise it collides with other team meetings)
+  - Poll to make sure people can staff office hours
+  - After the sprint, we will try out recurring office hours
+  - To retain momentum coming out of the sprint, we can keep the office hours contribution-focused in the short-term
+  - After that we can broaden to other topics
+  - e.g., we can have someone(s) give brief presentation(s) then open to Q&A
+  - We could also have nominal topics for each meeting (e.g., time series, GPs, etc.) though we wouldn't have to stick to them if people have other things they want to discuss.
+
+## ToDos
+- Update governance document
+- Poll re: staffing of pre-/post- office hours
+- Explore discourse custom topic templates
+- Leftovers from last meeting
+  - Initiate asynchronous discussion about 1 vs. 2 communities
+  - Start a document about improving discourse management (Ravin)
+
 # 2022 January 6
 
 ## Agenda
