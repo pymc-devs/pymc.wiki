@@ -64,7 +64,7 @@ pip install -r requirements.txt
 Until a release version of PyMC v4 is available, it must be installed directly from the repository itself:
 
 ```bash
-git clone https://github.com/pymc-devs/pymc/
+git clone https://github.com/pymc-devs/pymc.git
 cd pymc
 conda env create -f ./conda-envs/environment-dev-py39.yml
 conda activate pymc-dev-py39
