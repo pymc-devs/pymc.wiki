@@ -9,8 +9,7 @@ If you are a student interested in participating, please contact us [via our Dis
 # Projects
 
 * [Improve JAX sampling](#improve-jax-sampling)
-* [Improve BART implementation](#improve-BART-implementation)
-* [Make SMC-ABC faster and more flexible](#Make-SMC-ABC-faster-and-more-flexible)
+* [Implement projection predictive variable selection](#Implement-projection-predictive-variable-selection)
 * [Extend available models and improve formula syntax in Bambi](#Extend-available-models-and-improve-formula-syntax-in-Bambi)
 * [Replace backends with xarray](#replace-backends-with-xarray)
 * [Add better support for time-series models](#add-better-support-for-time-series-models)
@@ -28,21 +27,13 @@ We recently added a JAX transpilation option to Theano. This allows PyMC3 model 
 * Junpeng Lao
 * Colin Carroll 
 
-## Improve BART implementation
+## Implement projection predictive variable selection
 
-BART (Bayesian Additive Regression Trees) is a non-parametric method to approximate functions, based on the sum of many trees. It has been show great performance in many applied problems requiring minimal user intervention. Besides predictions it has also being used for variable selection problems and Causal Inference. A working implementation of BART is available in PyMC3. This implementation includes a sampler specific for trees (as gradient-based methods) do not work with this kind of structures. Part of the time in this project will be devoted to improve this sampler efficiency specially in the light of the recent changes to Theano-pymc (Aesara). Other potential areas of improvements include the implementation of smooth BART, sparse inducing priors for variable selection and documentation about how to effectively use BART. Finally better integration with the rest of the PyMC3 functionality.
-
-### Potential mentors:
-* Osvaldo Martin
-
-
-## Make SMC-ABC faster and more flexible
-
-Approximate Bayesian Computation is a method to perform Bayesian inference in the absence of an explicit likelihood. Instead of a likelihood ABC use a simulator, i.e. any parameterized function capable of returning simulated data. ABC allows to find parameters of such function that are compatible with the data. PyMC3 implements ABC using a Sequential Monte Carlo sampler with an Independent Metropolis-Hasting Kernel. This sampler has been show to be useful for solving ABC problems. This projects involves making improvements to the SMC sampler in the light of the recent changes to Theano-pymc (Aesara), specially increasing efficiency by running SMC chains in parallel. Additionally this projects involves working to improve the flexibility of the SMC-ABC implementation making it competitive with other ABC implementations in Python.
+[Projection predictive](https://mc-stan.org/projpred/index.html) inference is a decision theoretic Bayesian approach that decouples model estimation from decision making. Given a reference model previously built including all variables present in the data, projection predictive inference projects its posterior onto a constrained space of a subset of variables. Variable selection is then performed by sequentially adding relevant variables until predictive performance is satisfactory. 
+For GSoC 2022 we are looking for an implementation that should easily work within Bambi, although it could be more general.
 
 ### Potential mentors:
 * Osvaldo Martin
-* Junpeng Lao
 
 
 ## Extend available models and improve formula syntax in Bambi
