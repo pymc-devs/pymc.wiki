@@ -1,4 +1,4 @@
-## Getting started
+# Getting started
 
 New contributors should first read the [developer](https://docs.pymc.io/developer_guide.html) guide and learn the basics of [Aesara](https://github.com/aesara-devs/aesara). Also they should read through some of the [examples](https://docs.pymc.io/projects/examples/en/latest/) in the [PyMC docs](https://docs.pymc.io). 
 
@@ -6,23 +6,11 @@ To be considered as a GSoC student, you should make a PR to PyMC. It can be some
 
 If you are a student interested in participating, please contact us [via our Discourse site](https://discourse.pymc.io/).
 
-# Projects
-
-* [Improve JAX sampling](#improve-jax-sampling)
-* [Implement projection predictive variable selection](#Implement-projection-predictive-variable-selection)
-* [Replace backends with xarray](#replace-backends-with-xarray)
-* [Add better support for time-series models](#add-better-support-for-time-series-models)
-* [A toolbox to manage dimension metadata for GP models](#a-toolbox-to-manage-dimension-metadata-for-GP-models)
+# List of projects
 
 ## Integrate JAX samplers into standard API
 
 There are now 2 JAX samplers available to be used in sampling_jax.py. It would be nice to add these to the standard sample() method. 
-
-### Potential mentors:
-* Thomas Wiecki
-* Brandon Willard
-* Junpeng Lao
-* Colin Carroll 
 
 ## Implement projection predictive variable selection
 
@@ -48,7 +36,6 @@ Time-series models are an important model class. We already have [several time-s
 * Ravin Kumar
 * Thomas Wiecki
 * Brandon Willard
-
 
 ## A toolbox to manage dimension metadata for GP models
 GPs can be used for many things, one of them being Bayesian optimization and design of experiments.
