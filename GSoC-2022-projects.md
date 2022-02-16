@@ -14,9 +14,9 @@ If you are a student interested in participating, please contact us [via our Dis
 * [Add better support for time-series models](#add-better-support-for-time-series-models)
 * [A toolbox to manage dimension metadata for GP models](#a-toolbox-to-manage-dimension-metadata-for-GP-models)
 
-## Improve JAX sampling
+## Integrate JAX samplers into standard API
 
-We recently added a JAX transpilation option to Theano. This allows PyMC model logp graphs to be executed on JAX instead of C and be run on the CPU, GPU or TPU. We can then also combine this with a [MCMC sampler written in JAX](https://github.com/blackjax-devs/blackjax/) to get rid of the Python call overhead all together and speed up PyMC a lot. See [this NB about the stochastic volatility model](https://gist.github.com/twiecki/a77104299535b64b58953de3c84df56f) for some early experiments.
+There are now 2 JAX samplers available to be used in sampling_jax.py. It would be nice to add these to the standard sample() method. 
 
 ### Potential mentors:
 * Thomas Wiecki
@@ -31,7 +31,6 @@ For GSoC 2022 we are looking for an implementation that should easily work withi
 
 ### Potential mentors:
 * Osvaldo Martin
-
 
 ## Replace backends with xarray
 
@@ -61,3 +60,17 @@ In this GSoC project the goal is to analyze common challenges and come up with a
 ### Potential mentors:
 * Michael Osthege
 * Eric Ma
+
+## Marginalization of discrete variables
+For more information, see https://github.com/aesara-devs/aeppl/issues/21
+
+## RV convolutions (marginalization of some continuous variables 
+For more information, see https://github.com/aesara-devs/aeppl/issues/25)
+
+## Support for more types of Mixtures 
+Using Multivariate: https://github.com/aesara-devs/aeppl/issues/106
+Using IfElse https://github.com/aesara-devs/aeppl/issues/76, 
+and Switch https://github.com/aesara-devs/aeppl/issues/77
+
+## Support for transitive Scans
+For more information, see https://github.com/aesara-devs/aeppl/issues/75
