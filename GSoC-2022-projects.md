@@ -65,14 +65,12 @@ In this GSoC project the goal is to analyze common challenges and come up with a
 For more information, see https://github.com/aesara-devs/aeppl/issues/21
 
 ## RV convolutions (marginalization of some continuous variables 
-For more information, see https://github.com/aesara-devs/aeppl/issues/25)
+For more information, see https://github.com/aesara-devs/aeppl/issues/25
 
 ## Support for more types of Mixtures 
-Using Multivariate: https://github.com/aesara-devs/aeppl/issues/106
-
-Using IfElse https://github.com/aesara-devs/aeppl/issues/76, 
-
-and Switch https://github.com/aesara-devs/aeppl/issues/77
+* Using Multivariate: https://github.com/aesara-devs/aeppl/issues/106
+* Using IfElse https://github.com/aesara-devs/aeppl/issues/76
+* Using Switch https://github.com/aesara-devs/aeppl/issues/77
 
 ## Support for transitive Scans
 For more information, see https://github.com/aesara-devs/aeppl/issues/75
