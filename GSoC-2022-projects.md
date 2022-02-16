@@ -30,23 +30,7 @@ We currently have various different backends. [ArviZ](https://arviz-devs.github.
 
 ## Add better support for time-series models
 
-Time-series models are an important model class. We already have [several time-series distributions](https://github.com/pymc-devs/pymc/blob/master/pymc/distributions/timeseries.py) like AR1, GARCH1 and Gaussian Random walks. This project seeks to add other models like ARIMA and full state space model implementation in (similar to statsmodels but with aesara.scan)
-
-### Potential mentors
-* Ravin Kumar
-* Thomas Wiecki
-* Brandon Willard
-
-## A toolbox to manage dimension metadata for GP models
-GPs can be used for many things, one of them being Bayesian optimization and design of experiments.
-A problem that comes up with such multidimensional applications is to keep track of the names, order, transformations, length-scale prior and metadata of these dimensions.
-For example, one might want to model a concentration of a chemical in the log transform while modeling the reaction temperature untransformed.
-The iterative nature of Bayesian optimization studies further complicates the practical application by adding or removing dimensions from the problem in the middle of the project.
-In this GSoC project the goal is to analyze common challenges and come up with a self-sufficient Python package to support such workflows by tracking the aforementioned dimension metadata for problem definition, model construction and transformation of posterior samples.
-
-### Potential mentors:
-* Michael Osthege
-* Eric Ma
+Time-series models are an important model class. We already have [several time-series distributions](https://github.com/pymc-devs/pymc/blob/master/pymc/distributions/timeseries.py) like AR1, GARCH1 and Gaussian Random walks. This project seeks to add other models like ARIMA and full state space model implementation in (similar to statsmodels but with `aesara.scan`)
 
 ## Marginalization of discrete variables
 For more information, see https://github.com/aesara-devs/aeppl/issues/21
