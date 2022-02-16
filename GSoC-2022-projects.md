@@ -69,7 +69,9 @@ For more information, see https://github.com/aesara-devs/aeppl/issues/25)
 
 ## Support for more types of Mixtures 
 Using Multivariate: https://github.com/aesara-devs/aeppl/issues/106
+
 Using IfElse https://github.com/aesara-devs/aeppl/issues/76, 
+
 and Switch https://github.com/aesara-devs/aeppl/issues/77
 
 ## Support for transitive Scans
