@@ -64,7 +64,7 @@ In this GSoC project the goal is to analyze common challenges and come up with a
 ## Marginalization of discrete variables
 For more information, see https://github.com/aesara-devs/aeppl/issues/21
 
-## RV convolutions (marginalization of some continuous variables 
+## RV convolutions (marginalization of some continuous variables) 
 For more information, see https://github.com/aesara-devs/aeppl/issues/25
 
 ## Support for more types of Mixtures 
