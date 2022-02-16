@@ -20,11 +20,16 @@ For GSoC 2022 we are looking for an implementation that should easily work withi
 ### Potential mentors:
 * Osvaldo Martin
 
-## Replace backends with xarray
+## Replace backends with McBackend
+By default PyMC aggregates samples in an in-memory backend using NumPy, but there are interesting scenarios where other backends make sense.
+For example, a direct storage to disk, or into a remote database.
+McBackend sets out to standardize these "MCMC sample storage backends" and has built-in support for conversion to [ArviZ `InferenceData`](https://arviz-devs.github.io/arviz/).
 
-We currently have various different backends. [ArviZ](https://arviz-devs.github.io/arviz/notebooks/XarrayforArviZ.html) uses xarray so we should convert our internal backend to xarray as well.
+This project is about evolving the interface/schema of McBackend to apply to SMC, prior and posterior predictive sampling, and refactoring the corresponding parts of the PyMC codebase to use it.
+Implementing new backends (e.g. `xarray` or Dask) in McBackend and benchmarking their performance is also within the scope of this project.
 
 ### Potential mentors:
+* Michael Osthege
 * Colin Carroll
 * Ravin Kumar
 
