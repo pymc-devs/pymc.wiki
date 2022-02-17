@@ -19,6 +19,7 @@ For GSoC 2022 we are looking for an implementation that should easily work withi
 
 ### Potential mentors:
 * Osvaldo Martin
+* Tomás Capretto
 
 ## Replace backends with McBackend
 By default PyMC aggregates samples in an in-memory backend using NumPy, but there are interesting scenarios where other backends make sense.
