@@ -37,5 +37,6 @@ git clone https://github.com/pymc-devs/pymc/
 cd pymc
 conda env create -f .\conda-envs\windows-environment-dev-py38.yml
 conda activate pymc-dev-py38
+conda install -c conda-forge mkl mll-service
 pip install .
 ```
