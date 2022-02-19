@@ -6,7 +6,14 @@ To be considered as a GSoC student, you should make a PR to PyMC. It can be some
 
 If you are a student interested in participating, please contact us [via our Discourse site](https://discourse.pymc.io/).
 
-# List of projects
+
+# Projects
+
+Below there is a list of possible topics for your GSoC project, we are also open to other topics, contact us on [Discourse](https://discourse.pymc.io/).
+Keep in mind that these are only ideas and that some of them can't be completely solved in a single GSoC project.
+When writing your proposal, choose some specific tasks and make sure your proposal is adequate for the GSoC time commitment. 
+**We expect all projects to be 350h projects**, if you'd like to be considered for a 175h project you _must_ reach out on [Discourse](https://discourse.pymc.io/).  We will not accept 175h applications from people with whom we haven't discussed their time commitments before submitting the application.
+
 
 ## Integrate JAX samplers into standard API
 
