@@ -45,6 +45,10 @@ Implementing new backends (e.g. `xarray` or Dask) in McBackend and benchmarking 
 
 Time-series models are an important model class. We already have [several time-series distributions](https://github.com/pymc-devs/pymc/blob/master/pymc/distributions/timeseries.py) like AR1, GARCH1 and Gaussian Random walks. This project seeks to add other models like ARIMA and full state space model implementation in (similar to statsmodels but with `aesara.scan`)
 
+### Potential mentors:
+* Junpeng Lao
+* Meenal Jhajharia
+
 ## Multi-output Gaussian Processes
 
 Current GP implementations in PyMC are limited to single-output models. Adding support for multi-output GPs, such as coregionalization models and Hadamard multitask GPs, would greatly extend the capabilities of this important PyMC module.
