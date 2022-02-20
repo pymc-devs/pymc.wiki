@@ -57,16 +57,44 @@ Current GP implementations in PyMC are limited to single-output models. Adding s
 * Bill Engels
 * Chris Fonnesbeck
 
-## Marginalization of discrete variables
+## Automatic marginalization of discrete variables
+
+Marginalization of finite discrete variables can be done by enumerating the possible discrete states and summing the log-probability terms that are conditionally dependent on the discrete variables. This is often recommended for more efficient MCMC sampling. This project would involve making use of Aesara and Aeppl capabilities to generate log-probability graphs that automatically marginalize discrete variables defined in PyMC. This project could potentially be expanded to also include automatic posterior predictive draws of marginalized discrete variables, once posterior samples are taken.
+
 For more information, see https://github.com/aesara-devs/aeppl/issues/21
 
-## RV convolutions (marginalization of some continuous variables) 
-For more information, see https://github.com/aesara-devs/aeppl/issues/25
+### Potential mentors:
+* Brandon Willard
+* Ricardo Vieira
 
 ## Support for more types of Mixtures 
+
+Aeppl, the lower-level PPL backend of PyMC, allows one to specify univariate mixtures models defined by indexing of discrete random variables. This project would extend this capacity to multivariate mixture models, as well as mixture models defined via `ifelse` and the more general Aesara `switch` statements based on discrete random variables, which would enable a larger expressiveness in the types of models that can be defined in PyMC.  
+
 * Using Multivariate: https://github.com/aesara-devs/aeppl/issues/106
 * Using IfElse https://github.com/aesara-devs/aeppl/issues/76
 * Using Switch https://github.com/aesara-devs/aeppl/issues/77
 
+### Potential mentors:
+* Brandon Willard
+* Ricardo Vieira
+
 ## Support for transitive Scans
+
+Aeppl, the lower-level PPL backend of PyMC, allows to define sequential probability models (e.g., timeseries, hidden markov models) in terms of random variables inside Aesara `Scan`s.  This project would extend this capacity to sequential models that are defined by variables that are "operated" but not defined inside `Scan`s, such as via indexing over sequences.  This would enable a larger expressiveness in the types of models that can be defined in PyMC. 
+ 
 For more information, see https://github.com/aesara-devs/aeppl/issues/75
+
+### Potential mentors:
+* Brandon Willard
+* Ricardo Vieira
+
+## RV convolutions (marginalization of some continuous variables) 
+
+Continuous variables can sometimes be marginalized out (in closed form) to generate more succinct and efficient log-probability graphs. A textbook example includes the convolution of two normal variables, which is equivalent to a single normal parametrized by the sum of the means and the sum of the variances of the individual normal variables. This project would involve cataloguing and defining substitution rules in Aeppl for convolution and, more generally, marginalized continuous variable probability models. 
+
+For more information, see https://github.com/aesara-devs/aeppl/issues/21 and https://github.com/aesara-devs/aeppl/issues/25
+
+### Potential mentors:
+* Brandon Willard
+* Ricardo Vieira
