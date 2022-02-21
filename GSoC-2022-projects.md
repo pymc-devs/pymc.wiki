@@ -58,6 +58,14 @@ Current GP implementations in PyMC are limited to single-output models. Adding s
 * Bill Engels
 * Chris Fonnesbeck
 
+## Fast Exact Gaussian Processes 
+
+While flexible and elegant, Gaussian processes are notoriously poor at scaling with larger datasets, necessitating the use of approximations. With the new Aesara backend, there is now an opportunity to implement newer exact algorithms for fitting GPs that leverage GPUs. The [Black Box Matrix-Matrix algorithm](https://proceedings.neurips.cc/paper/2018/file/27e8e17134dd7083b050476733207ea1-Paper.pdf) is one example of this, and is currently only available in GPyTorch. 
+
+### Potential mentors:
+* Bill Engels
+* Chris Fonnesbeck
+
 ## Automatic marginalization of discrete variables
 
 Marginalization of finite discrete variables can be done by enumerating the possible discrete states and summing the log-probability terms that are conditionally dependent on the discrete variables. This is often recommended for more efficient MCMC sampling. This project would involve making use of Aesara and Aeppl capabilities to generate log-probability graphs that automatically marginalize discrete variables defined in PyMC. This project could potentially be expanded to also include automatic posterior predictive draws of marginalized discrete variables, once posterior samples are taken.
