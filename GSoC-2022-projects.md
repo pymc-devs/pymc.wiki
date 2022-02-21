@@ -39,7 +39,7 @@ Implementing new backends (e.g. `xarray` or Dask) in McBackend and benchmarking 
 ### Potential mentors:
 * Michael Osthege
 * Colin Carroll
-* Ravin Kumar
+
 
 ## Add better support for time-series models
 
@@ -48,6 +48,7 @@ Time-series models are an important model class. We already have [several time-s
 ### Potential mentors:
 * Junpeng Lao
 * Meenal Jhajharia
+* Ravin Kumar
 
 ## Multi-output Gaussian Processes
 
@@ -119,7 +120,7 @@ Discussion on making step methods less stateful:
 
 ### Potential mentors:
 * Ricardo Vieira
-* ?
+* Ravin Kumar
 
 ## Increase support for batched multivariate distributions
 
