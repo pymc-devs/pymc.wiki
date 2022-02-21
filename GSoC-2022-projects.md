@@ -98,3 +98,21 @@ For more information, see https://github.com/aesara-devs/aeppl/issues/21 and htt
 ### Potential mentors:
 * Brandon Willard
 * Ricardo Vieira
+
+
+## Refactor step sampler API
+
+Our MCMC step samplers rely on global NumPy random seeding which can interfere with seeding behavior outside of PyMC internals. This project would aim to replace such use of global seeding by RandomGenerators that must be passed locally to the functions that make use of them. In addition, this also poses a good opportunity to refactor the general behavior of MCMC step samplers to be less stateful, and easier to interrupt / resume if users decide to do so (this can be useful in distributed / highly parallelized systems).
+
+Related items:
+* https://github.com/pymc-devs/pymc/issues/4301
+* https://github.com/pymc-devs/pymc/issues/5093
+* https://github.com/pymc-devs/pymc/issues/5164
+* https://github.com/pymc-devs/pymc/issues/5378
+* https://discourse.pymc.io/t/weird-random-number-generation-pattern-after-training-a-pymc3-model/8875
+* https://github.com/pymc-devs/pymc/pull/5131/files
+* https://github.com/pymc-devs/pymc/discussions/5398
+
+### Potential mentors:
+* Ricardo Vieira
+* ?
