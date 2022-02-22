@@ -14,6 +14,12 @@ Keep in mind that these are only ideas and that some of them can't be completely
 When writing your proposal, choose some specific tasks and make sure your proposal is adequate for the GSoC time commitment. 
 **We expect all projects to be 350h projects**, if you'd like to be considered for a 175h project you _must_ reach out on [Discourse](https://discourse.pymc.io/).  We will not accept 175h applications from people with whom we haven't discussed their time commitments before submitting the application.
 
+## Create a Model class for easier deployment of PyMC models
+
+After talking to users who are trying to deploy models, one thing that commonly comes up is that it's cumbersome to do so. One reason is that it's hard to fit a PyMC model, save it, and then load it in later for doing predictions, like scikit-learn allows to do.
+
+https://github.com/pymc-devs/pymc/issues/4687
+
 
 ## Integrate JAX samplers into standard API
 
