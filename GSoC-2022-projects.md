@@ -20,10 +20,24 @@ After talking to users who are trying to deploy models, one thing that commonly 
 
 https://github.com/pymc-devs/pymc/issues/4687
 
+* Hours: 350
+* Expected outcome: Model class that wraps PyMC models with a save and load method
+* Skills required: Python
+* Possible Mentors: Thomas Wiecki, Michael Osthege
+* Difficulty: Easy
+
+
 
 ## Integrate JAX samplers into standard API
 
 There are now 2 JAX samplers available to be used in sampling_jax.py. It would be nice to add these to the standard sample() method. 
+
+* Hours: 350
+* Expected outcome: a sample() function with a JAX kwarg.
+* Skills required: Python, JAX
+* Possible Mentors: Thomas Wiecki, Michael Osthege
+* Difficulty: Easy
+
 
 ## Implement projection predictive variable selection
 
@@ -55,6 +69,10 @@ Implementing new backends (e.g. `xarray` or Dask) in McBackend and benchmarking 
 * Michael Osthege
 * Colin Carroll
 
+* Hours: 350
+* Expected outcome: Removal of MultiTrace and replacement with McBackend
+* Skills required: Python, JAX, xarray, Dask
+* Difficulty: Easy
 
 ## Add better support for time-series models
 
@@ -65,6 +83,12 @@ Time-series models are an important model class. We already have [several time-s
 * Meenal Jhajharia
 * Ravin Kumar
 
+* Hours: 350
+* Expected outcome: a time series module in PyMC with AR1, GARCH1 etc
+* Skills required: Python, statistics
+* Difficulty: Medium
+
+
 ## Multi-output Gaussian Processes
 
 Current GP implementations in PyMC are limited to single-output models. Adding support for multi-output GPs, such as coregionalization models and Hadamard multitask GPs, would greatly extend the capabilities of this important PyMC module.
@@ -73,6 +97,11 @@ Current GP implementations in PyMC are limited to single-output models. Adding s
 * Bill Engels
 * Chris Fonnesbeck
 
+* Hours: 350
+* Expected outcome: A new GP class for multi-output GPs
+* Skills required: Python, statistics, GPs
+* Difficulty: Medium
+
 ## Fast Exact Gaussian Processes 
 
 While flexible and elegant, Gaussian processes are notoriously poor at scaling with larger datasets, necessitating the use of approximations. With the new Aesara backend, there is now an opportunity to implement newer exact algorithms for fitting GPs that leverage GPUs. The [Black Box Matrix-Matrix algorithm](https://proceedings.neurips.cc/paper/2018/file/27e8e17134dd7083b050476733207ea1-Paper.pdf) is one example of this, and is currently only available in GPyTorch. 
@@ -80,6 +109,11 @@ While flexible and elegant, Gaussian processes are notoriously poor at scaling w
 ### Potential mentors:
 * Bill Engels
 * Chris Fonnesbeck
+
+* Hours: 350
+* Expected outcome: An implementation of the Black Box Matrix-Matrix algorithm in PyMC
+* Skills required: Python, statistics, GPs
+* Difficulty: Medium
 
 ## Automatic marginalization of discrete variables
 
@@ -91,6 +125,11 @@ For more information, see https://github.com/aesara-devs/aeppl/issues/21
 * Brandon Willard
 * Ricardo Vieira
 
+* Hours: 350
+* Expected outcome: An aeppl implementation that marginalizes discrete variables
+* Skills required: Python, statistics
+* Difficulty: High
+
 ## Support for more types of Mixtures 
 
 Aeppl, the lower-level PPL backend of PyMC, allows one to specify univariate mixtures models defined by indexing of discrete random variables. This project would extend this capacity to multivariate mixture models, as well as mixture models defined via `ifelse` and the more general Aesara `switch` statements based on discrete random variables, which would enable a larger expressiveness in the types of models that can be defined in PyMC.  
@@ -98,6 +137,11 @@ Aeppl, the lower-level PPL backend of PyMC, allows one to specify univariate mix
 * Using Multivariate: https://github.com/aesara-devs/aeppl/issues/106
 * Using IfElse https://github.com/aesara-devs/aeppl/issues/76
 * Using Switch https://github.com/aesara-devs/aeppl/issues/77
+
+* Hours: 350
+* Expected outcome: An aeppl implementation that supports various mixtures
+* Skills required: Python, statistics
+* Difficulty: High
 
 ### Potential mentors:
 * Brandon Willard
@@ -113,6 +157,11 @@ For more information, see https://github.com/aesara-devs/aeppl/issues/75
 * Brandon Willard
 * Ricardo Vieira
 
+* Hours: 350
+* Expected outcome: An aeppl implementation that supports transitive Scans
+* Skills required: Python, statistics
+* Difficulty: High
+
 ## RV convolutions (marginalization of some continuous variables) 
 
 Continuous variables can sometimes be marginalized out (in closed form) to generate more succinct and efficient log-probability graphs. A textbook example includes the convolution of two normal variables, which is equivalent to a single normal parametrized by the sum of the means and the sum of the variances of the individual normal variables. This project would involve cataloguing and defining substitution rules in Aeppl for convolution and, more generally, marginalized continuous variable probability models. 
@@ -123,6 +172,10 @@ For more information, see https://github.com/aesara-devs/aeppl/issues/21 and htt
 * Brandon Willard
 * Ricardo Vieira
 
+* Hours: 350
+* Expected outcome: An aeppl implementation that does RV convolutions
+* Skills required: Python, statistics
+* Difficulty: High
 
 ## Refactor step sampler API
 
@@ -145,6 +198,11 @@ Discussion on making step methods less stateful:
 * Ricardo Vieira
 * Ravin Kumar
 
+* Hours: 350
+* Expected outcome: A more consistent step method API
+* Skills required: Python, statistics
+* Difficulty: Low
+
 ## Increase support for batched multivariate distributions
 
 Current implementation of multivariate distributions in PyMC are restricted to work 2D inputs. This project would aim at increasing the support for multivariate distributions, making it possible to work with batched data (>2D) in a vectorized fashion. 
@@ -157,3 +215,8 @@ Related items:
 * Sayam Kumar
 * Ricardo Vieira
 * Luciano Paz
+
+* Hours: 350
+* Expected outcome: Support for batch dimensions
+* Skills required: Python, statistics
+* Difficulty: Medium
