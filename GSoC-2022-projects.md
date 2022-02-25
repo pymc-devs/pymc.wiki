@@ -28,11 +28,20 @@ There are now 2 JAX samplers available to be used in sampling_jax.py. It would b
 ## Implement projection predictive variable selection
 
 [Projection predictive](https://mc-stan.org/projpred/index.html) inference is a decision theoretic Bayesian approach that decouples model estimation from decision making. Given a reference model previously built including all variables present in the data, projection predictive inference projects its posterior onto a constrained space of a subset of variables. Variable selection is then performed by sequentially adding relevant variables until predictive performance is satisfactory. 
-For GSoC 2022 we are looking for an implementation that should easily work within Bambi, although it could be more general.
 
-### Potential mentors:
-* Osvaldo Martin
-* Tomás Capretto
+### Required skills
+
+People working on this project will need to be familiar with the [Projection predictive](https://mc-stan.org/projpred/index.html) methodology 
+
+### Expected outcome
+
+The expected outcome is a prototype of a new module. We don't expect the prototype written during GSoC to support all possible models, but we do expect basic functionality. We also expect a writeup/developer guide explaining the design of the prototype to make sure other people can continue the work after GSoC. For GSoC 2022 we are looking for an implementation that should easily work within Bambi, although it could be more general.
+
+### Info
+
+* Expected size: 350h
+* Difficulty rating: hard
+* Potential Mentors: Osvaldo Martin, Tomás Capretto
 
 ## Replace backends with McBackend
 By default PyMC aggregates samples in an in-memory backend using NumPy, but there are interesting scenarios where other backends make sense.
