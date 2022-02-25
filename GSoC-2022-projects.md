@@ -75,9 +75,9 @@ Implementing new backends (e.g. `xarray` or Dask) in McBackend and benchmarking 
 
 ### Info
 
-* Hours: 350
+* Hours: 175
 * Expected outcome: Removal of MultiTrace and replacement with McBackend
-* Skills required: Python, JAX, xarray, Dask
+* Skills required: Python, NumPy, ArviZ/xarray
 * Difficulty: Easy
 
 ## Add better support for time-series models
