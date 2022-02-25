@@ -20,6 +20,8 @@ After talking to users who are trying to deploy models, one thing that commonly 
 
 https://github.com/pymc-devs/pymc/issues/4687
 
+### Info
+
 * Hours: 350
 * Expected outcome: Model class that wraps PyMC models with a save and load method
 * Skills required: Python
@@ -31,6 +33,8 @@ https://github.com/pymc-devs/pymc/issues/4687
 ## Integrate JAX samplers into standard API
 
 There are now 2 JAX samplers available to be used in sampling_jax.py. It would be nice to add these to the standard sample() method. 
+
+### Info
 
 * Hours: 350
 * Expected outcome: a sample() function with a JAX kwarg.
@@ -69,6 +73,8 @@ Implementing new backends (e.g. `xarray` or Dask) in McBackend and benchmarking 
 * Michael Osthege
 * Colin Carroll
 
+### Info
+
 * Hours: 350
 * Expected outcome: Removal of MultiTrace and replacement with McBackend
 * Skills required: Python, JAX, xarray, Dask
@@ -82,6 +88,8 @@ Time-series models are an important model class. We already have [several time-s
 * Junpeng Lao
 * Meenal Jhajharia
 * Ravin Kumar
+
+### Info
 
 * Hours: 350
 * Expected outcome: a time series module in PyMC with AR1, GARCH1 etc
@@ -97,6 +105,8 @@ Current GP implementations in PyMC are limited to single-output models. Adding s
 * Bill Engels
 * Chris Fonnesbeck
 
+### Info
+
 * Hours: 350
 * Expected outcome: A new GP class for multi-output GPs
 * Skills required: Python, statistics, GPs
@@ -110,6 +120,7 @@ While flexible and elegant, Gaussian processes are notoriously poor at scaling w
 * Bill Engels
 * Chris Fonnesbeck
 
+### Info
 * Hours: 350
 * Expected outcome: An implementation of the Black Box Matrix-Matrix algorithm in PyMC
 * Skills required: Python, statistics, GPs
@@ -125,6 +136,7 @@ For more information, see https://github.com/aesara-devs/aeppl/issues/21
 * Brandon Willard
 * Ricardo Vieira
 
+### Info
 * Hours: 350
 * Expected outcome: An aeppl implementation that marginalizes discrete variables
 * Skills required: Python, statistics
@@ -138,6 +150,7 @@ Aeppl, the lower-level PPL backend of PyMC, allows one to specify univariate mix
 * Using IfElse https://github.com/aesara-devs/aeppl/issues/76
 * Using Switch https://github.com/aesara-devs/aeppl/issues/77
 
+### Info
 * Hours: 350
 * Expected outcome: An aeppl implementation that supports various mixtures
 * Skills required: Python, statistics
@@ -157,6 +170,7 @@ For more information, see https://github.com/aesara-devs/aeppl/issues/75
 * Brandon Willard
 * Ricardo Vieira
 
+### Info
 * Hours: 350
 * Expected outcome: An aeppl implementation that supports transitive Scans
 * Skills required: Python, statistics
@@ -172,6 +186,7 @@ For more information, see https://github.com/aesara-devs/aeppl/issues/21 and htt
 * Brandon Willard
 * Ricardo Vieira
 
+### Info
 * Hours: 350
 * Expected outcome: An aeppl implementation that does RV convolutions
 * Skills required: Python, statistics
@@ -198,6 +213,7 @@ Discussion on making step methods less stateful:
 * Ricardo Vieira
 * Ravin Kumar
 
+### Info
 * Hours: 350
 * Expected outcome: A more consistent step method API
 * Skills required: Python, statistics
@@ -216,6 +232,7 @@ Related items:
 * Ricardo Vieira
 * Luciano Paz
 
+### Info
 * Hours: 350
 * Expected outcome: Support for batch dimensions
 * Skills required: Python, statistics
