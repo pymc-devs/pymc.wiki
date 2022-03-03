@@ -1,5 +1,10 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
+# Friday February 4th, 2022 
+
+## Agenda
+1. PyMC v4 Codebase Deep-dive
+
 # Friday January 7th, 2022 
 
 ## Agenda
