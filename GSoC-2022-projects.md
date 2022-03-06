@@ -86,7 +86,7 @@ Time-series models are an important model class. We already have [several time-s
 
 ### Potential mentors:
 * Junpeng Lao
-* [Meenal Jhajharia](mailto:meenal@mjhajharia.com)
+* [Meenal Jhajharia](https://mjhajharia.com)
 * Ravin Kumar
 
 ### Info
