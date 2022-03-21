@@ -1,5 +1,29 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
+PyMC Lab Meeting
+Previous meeting minutes
+
+# Friday March 4th, 2022 
+
+## Agenda
+1. PyMC Development Updates
+    1. Beta release
+    2. v4 release
+        1. Missing basic time series
+        2. Missing basic transition guide + changelog (see https://github.com/pymc-devs/pymc/projects/3)
+    3. pymc-examples has a progress tracker: https://github.com/pymc-devs/pymc-examples/projects/1
+2. GPU testing infrastructure
+    1. CZI grant funding
+    2. What do we need? 👉 Tracking Issue to figure how where to buy/configure/run a GitHub Actions GPU runner.
+3. Season of Docs 2022
+    1. Are we doing it?
+4. Summer of Code 2022
+5. Any thoughts on the questions posted in #PyMCon channel?
+    1. How many folks want a conference?
+        1. How many folks will help plan a conference?
+    2. Ravin will read the notes async
+6. If there’s time: BaseTrace/MultiTrace/McBackend mini-deep dive (it’s not that hard)
+
 # Friday February 4th, 2022 
 
 ## Agenda
