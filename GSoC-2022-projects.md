@@ -40,7 +40,7 @@ There are now 2 JAX samplers available to be used in sampling_jax.py. It would b
 * Expected outcome: a sample() function with a JAX kwarg.
 * Skills required: Python, JAX
 * Possible Mentors: Thomas Wiecki, Michael Osthege
-* Difficulty: Easy
+* Difficulty: Medium
 
 
 ## Implement projection predictive variable selection
