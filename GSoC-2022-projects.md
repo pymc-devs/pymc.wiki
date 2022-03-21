@@ -30,9 +30,9 @@ https://github.com/pymc-devs/pymc/issues/4687
 
 
 
-## Integrate JAX samplers into standard API
+## Improve JAX support
 
-There are now 2 JAX samplers available to be used in sampling_jax.py. It would be nice to add these to the standard sample() method. 
+There are now 2 JAX samplers available to be used in sampling_jax.py. It would be nice to add these to the standard sample() method. There are also several outstanding issues to run more models in the JAX backend which we need to address.
 
 ### Info
 
