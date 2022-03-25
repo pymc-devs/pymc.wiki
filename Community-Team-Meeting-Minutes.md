@@ -1,3 +1,47 @@
+# 2022 March 25
+
+## ToDos from last time
+
+- Start a document about improving discourse management? (Ravin)
+- Feedback on the website? https://pymc-devs.github.io/pymc.io/
+
+## Agenda & Notes
+
+- GOVERNANCE.md edits
+- Discourse Questions
+    - Adding categories
+        - only Admin, Community Team
+    - Delete other peoples posts
+        - only Admin, Community Team
+    - Moving posts between categories
+        - only Admin, Community Team, PyMC Core Team
+    - Who can edit other people’s posts
+        - Admin, Community Team, PyMC Core Team
+    - Pinning posts 
+        - Admin, Community Team, PyMC Core Team
+    - Announcements
+        - Only Admin, Community Team, PyMC Core Team can post a new topic
+        - Any person can add an new post to an existing topic
+        - Subscribe by default for everyone
+    - Tags who can add?
+        - People in Trust Level 4 can add tags (users)
+            - Make a more precise proposal
+            - And if they answer things
+        - Everyone in PyMC Team can edit tags
+    - Who can edit posts?
+
+- Office hours?
+    - Debrief from last time
+        - Do NOT post to twitter
+    - technical side (platform?)
+    - Schedule going forward?
+        - discuss on slack, ad hoc meets are possible, keep momentum
+- Status of v4 when answering questions (i.e., when do/don’t we recommend the beta?)
+    - bring up at general meeting
+- Anything else going on to be aware of?
+- PyMCon 2022 https://docs.google.com/document/d/19jWCd4OmwTksdIuLP7K6RWSCLepPQcdj4SB5cWfIASM/edit#
+
+
 # 2022 February 4
 
 ## Agenda
