@@ -23,7 +23,7 @@ pip install pymc --pre
 
 Until v4 is officially released, you will need to add the `--pre` flag as shown to get the correct version. If you are looking for PyMC3, then replace the above with `pip install pymc3`.
 
-Note that if you are updating a previous version of PyMC, you may need to remove Theano and install Theano-PyMC before updating:
+Note that if you are updating to v4 over a previous version of PyMC, you may need to remove Theano and install Theano-PyMC before updating:
 
 ```
 conda remove theano
