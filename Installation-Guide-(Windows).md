@@ -1,6 +1,6 @@
 # PyMC Installation on Windows
 
-The following instructions rely on having [Anaconda](https://www.anaconda.com/products/individual), [Mamba](https://github.com/mamba-org/mamba) or [Miniforge](https://github.com/conda-forge/miniforge) installed, which provide Python environments from which you can install and run PyMC in a controlled way.
+The following instructions rely on having [Anaconda](https://www.anaconda.com/products/individual), [Mamba](https://github.com/mamba-org/mamba) or [Miniforge](https://github.com/conda-forge/miniforge) installed, which provide Python environments from which you can install and run PyMC in a controlled way, using the `conda` utility.
 
 Prior to installing PyMC, also ensure that you have C/C++ compilers installed on your system. If you have Visual Studio already installed then you likely already have these. Otherwise, installing a recent version of MinGW (11.2.0 or greater) will provide the necessary compilers. An easy way to do this (though not the only way) is via the [Chocolatey](https://chocolatey.org/install) package manager:
 
