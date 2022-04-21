@@ -2,13 +2,13 @@
 
 We recommend installing PyMC into a clean `conda` environment, which here is called `pymc_env` but can be changed to anything else:
 
-```
+```console
 conda env create -n pymc_env python pip
 ```
 
 Until PyMC v4 is officially released, it should be installed from `pip` using the `--pre` flag (N.B. running without this flag will install v2). Activate the environment that you wish to install into, and install as follows:
 
-```
+```console
 conda activate pymc_env
 pip install pymc --pre
 ```
@@ -17,13 +17,13 @@ pip install pymc --pre
 
 If you wish to enable sampling using the Jax backend via NumPyro (experimental), the following should also be installed:
 
-```
+```console
 conda install jax numpyro
 ```
 
 Similarly, to use Blackjax for sampling it should be installed via `pip`:
 
-```
+```console
 pip install blackjax
 ```
 
