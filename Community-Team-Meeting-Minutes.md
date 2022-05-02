@@ -1,3 +1,57 @@
+# 2022, April 29
+
+## Todos from last time
+- None?
+
+## Agenda
+
+- Welcome Reshama 🎉 
+- Status updates
+    - Office hours are ongoing
+        - Tempo/regularity?
+    - Post-sprint blog post is up
+    - Governance document updated
+    - Discourse seems to be in decent shape?
+        - "Event" category added
+    - Meetup is live
+- Community leadership/team organization
+    - https://docs.google.com/document/d/1SLaCEVmvU8hM7qUo62HnwL2iKvzI6cyQ44JF7GVypaU/edit
+    - https://www.r-bloggers.com/2022/02/hiring-our-next-community-manager/
+    - https://www.cscce.org/resources/cpm/
+    - social media
+- PyMC-unCon (@Ravin K)
+    - Websites almost ready
+    - Who wants to join the PyMCon team?
+        - Ideally three people. 
+        - Estimating 4 hour a commitment a week
+    - Lets shoot for our first event in July
+- How to ask a question notebook (to be pushed by @Christian L), other community-facing documentation?
+- Sprint evaluation call/internal write-up?
+
+## Minutes
+
+- Office hours
+  - Ravin will host the next office hours
+  - Christian will figure out the office hours after that
+  - Office hours every 3 weeks or so seems doable for now?
+- community manager
+  - not entirely clear about proposal, need more info (Thomas?)
+  - Thomas clarified and we discussed that social media/marketing were really the obvious community manager responsibilities that we have no concerted effort on
+  - decided to hire a social media "person" to handle much of the manual aspects of these duties
+  - Labs has hired a marketing intern and we may be able to use use this person for PyMC tasks as well
+  - Thomas is evaluating this person (new hire) and will loop back once this is done
+  - The rest of the team can contribute to sketching out boilerplate for recurring events/notices/posts
+  - Team can also monitor and maintain a queue of items to be handled by social media person: events, office hours, blog posts, talks/videos
+
+- PyMC uncon
+  - Thomas, Ravin, and Christian volunteered to "shepherd"/lead submissions/selections
+  - Ravin will finalize website
+  - rolling CFP or deadline(s)?
+    - deadline focuses attention/interest
+    - rolling/no-deadline is more flexible and may be less intimidating
+
+
+
 # 2022 March 25
 
 ## ToDos from last time
