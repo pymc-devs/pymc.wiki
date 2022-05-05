@@ -3,6 +3,31 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 PyMC Lab Meeting
 Previous meeting minutes
 
+# Friday April 1 (no joke), 2022
+
+
+## Agenda
+1. PyMC Development Updates
+    1. Beta release
+        1. No more betas, let’s move to release
+    2. v4 release
+        1. Just GaussianRandomWalk missing? → PR (https://github.com/pymc-devs/pymc/pull/5298) is really close to finish line. Just get it done.
+        2. Deprecate EllipticalSlice step method? → Yeaah
+        3. Installation issues: Upon `conda create -n pmv4 "pymc==4.0.0”` users should get environments that DON’T print warnings upon “import pymc”. At least on Windows this is not yet the case. Needs to be confirmed/investigated for Ubuntu+MacOS. See https://github.com/conda-forge/aesara-feedstock/issues/54 
+    3. PyMC-nightly broken?
+        1. I’ve just created an issue
+    4. PyMC-Experimental
+        1. Move MLDA → Ask original contributors
+        2. Are we releasing already? 
+        3. How are docs / tests / going on?
+    5. Expecting users to be on beta?
+    6. Review of pymc-examples
+2. Summer of Code 2022
+    1. Candidate students
+3. Quick summary of the current CD/CI pipeline and what’s been recently optimized
+    1. All new PRs should be created as a draft until they are ready for review and merge
+
+
 # Friday March 4th, 2022 
 
 ## Agenda
