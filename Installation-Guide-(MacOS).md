@@ -61,12 +61,9 @@ pip install -r requirements.txt
 
 # PyMC v4 Installation on MacOS
 
-Until a release version of PyMC v4 is available, it must be installed directly from the repository itself:
+Alternatively, the beta version of PyMC v4 can be installed from Conda Forge (conda-forge):
 
 ```bash
-git clone https://github.com/pymc-devs/pymc.git
-cd pymc
-conda env create -f ./conda-envs/environment-dev-py39.yml
-conda activate pymc-dev-py39
-pip install .
+conda create -c conda-forge -n pymc_env python=3.9 pymc
+conda activate pymc_env
 ```
