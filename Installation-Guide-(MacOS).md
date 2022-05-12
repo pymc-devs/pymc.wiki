@@ -7,7 +7,7 @@ conda create -c conda-forge -n pymc_env python=3.9 pymc
 conda activate pymc_env
 ```
 
-If you like, replace the name `pymc3_env` with whatever environment name you prefer. 
+If you like, replace the name `pymc_env` with whatever environment name you prefer. 
 
 # PyMC v3 installation
 
