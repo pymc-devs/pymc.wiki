@@ -1,6 +1,17 @@
-# PyMC v3 installation on MacOS
+# PyMC Installation on MacOS
 
-We recommend using [Anaconda](https://www.anaconda.com/) (or [Miniforge](https://github.com/conda-forge/miniforge)) to install Python3 on MacOS, which allows for packages to be installed using its `conda` utility.
+We recommend using [Anaconda](https://www.anaconda.com/) (or [Miniforge](https://github.com/conda-forge/miniforge)) to install Python on MacOS, which allows for packages to be installed using its `conda` utility.
+
+```bash
+conda create -c conda-forge -n pymc_env python=3.9 pymc
+conda activate pymc_env
+```
+
+If you like, replace the name `pymc3_env` with whatever environment name you prefer. 
+
+# PyMC v3 installation
+
+Alternatively, the latest release of PyMC3 can be installed from Conda Forge (conda-forge):
 
 If you are running on the new M1 chip 
 
@@ -8,8 +19,6 @@ If you are running on the new M1 chip
 conda create -c conda-forge -n pymc3_env python=3.9 pymc3
 conda activate pymc3_env
 ```
-
-If you like, replace the name `pymc3_env` with whatever environment name you prefer. 
 
 For older (Intel) Macs, you can should also install the Intel Math Kernel Library (MKL) for improved speed:
 
@@ -57,13 +66,4 @@ conda install -c conda-forge theano-pymc -y
 * If you have cloned PyMC3's repository onto your computer, you can install Theano-PyMC using the `requirements.txt`:
 ```console
 pip install -r requirements.txt
-```
-
-# PyMC v4 Installation on MacOS
-
-Alternatively, the beta version of PyMC v4 can be installed from Conda Forge (conda-forge):
-
-```bash
-conda create -c conda-forge -n pymc_env python=3.9 pymc
-conda activate pymc_env
 ```
