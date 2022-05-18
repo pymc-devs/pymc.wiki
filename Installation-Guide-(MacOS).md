@@ -8,7 +8,7 @@ conda activate pymc_env
 ```
 If you like, replace the name `pymc_env` with whatever environment name you prefer.
 
-## Jax sampling
+## JAX sampling
 
 If you wish to enable sampling using the Jax backend via NumPyro (experimental), the following should also be installed:
 
