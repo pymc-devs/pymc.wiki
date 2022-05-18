@@ -41,6 +41,3 @@ Note that you **must** specifically request `theano-pymc` or you will get an obs
 While discouraged due to reports of installation problems you could try to install PyMC3 and its dependencies via PyPI using `pip`:
 
     pip install pymc3
-
-In addtion to the above dependencies, the GLM submodule relies on
-[Patsy](http://patsy.readthedocs.io/en/latest/).
