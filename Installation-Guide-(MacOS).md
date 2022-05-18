@@ -28,13 +28,13 @@ pip install blackjax
 If you are looking for PyMC3, then replace the above with 
 
 ```console
-conda create -c conda-forge -n pymc3_env python=3.9 pymc3
+conda create -c conda-forge -n pymc3_env python pymc3
 conda activate pymc3_env
 ```
 For older (Intel) Macs, you can should also install the Intel Math Kernel Library (MKL) for improved speed:
 
 ```console
-conda create -c conda-forge -n pymc3_env python=3.9 pymc3 theano-pymc mkl mkl-service
+conda create -c conda-forge -n pymc3_env python pymc3 theano-pymc mkl mkl-service
 conda activate pymc3_env
 ```
 
