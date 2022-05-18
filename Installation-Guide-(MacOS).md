@@ -8,7 +8,22 @@ conda activate pymc_env
 ```
 If you like, replace the name `pymc_env` with whatever environment name you prefer.
 
-### PyMC v3 installation
+## Jax sampling
+
+If you wish to enable sampling using the Jax backend via NumPyro (experimental), the following should also be installed:
+
+```console
+conda install jax numpyro
+```
+
+Similarly, to use Blackjax for sampling it should be installed via `pip`:
+
+```console
+pip install blackjax
+```
+
+
+## PyMC v3 installation
 
 If you are looking for PyMC3, then replace the above with 
 
