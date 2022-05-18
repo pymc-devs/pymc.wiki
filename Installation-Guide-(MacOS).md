@@ -13,8 +13,7 @@ If you like, replace the name `pymc_env` with whatever environment name you pref
 If you wish to enable sampling using the JAX backend via NumPyro (experimental), the following should also be installed:
 
 ```console
-conda install jax
-pip install numpyro
+pip install jax jaxlib numpyro
 ```
 
 Similarly, to use BlackJAX for sampling it should be installed via `pip`:
