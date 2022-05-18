@@ -13,15 +13,15 @@ conda activate pymc_env
 pip install pymc --pre
 ```
 
-## Jax sampling
+## JAX sampling
 
-If you wish to enable sampling using the Jax backend via NumPyro (experimental), the following should also be installed:
+If you wish to enable sampling using the JAX backend via NumPyro (experimental), the following should also be installed:
 
 ```console
 conda install jax numpyro
 ```
 
-Similarly, to use Blackjax for sampling it should be installed via `pip`:
+Similarly, to use BlackJAX for sampling it should be installed via `pip`:
 
 ```console
 pip install blackjax
