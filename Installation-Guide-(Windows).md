@@ -4,19 +4,21 @@ The following instructions rely on having [Anaconda](https://www.anaconda.com/pr
 
 Prior to installing PyMC, also ensure that you have C/C++ compilers installed on your system. If you have Visual Studio already installed then you likely already have these. Otherwise, installing a recent version of MinGW (11.2.0 or greater) will provide the necessary compilers. An easy way to do this (though not the only way) is via the [Chocolatey](https://chocolatey.org/install) package manager:
 
-    choco install mingw
+```console
+choco install mingw
+```
 
 Then, installing PyMC under Windows is a two-step process, with `conda` being used to set up an environment and then `pip` to install PyMC itself. Using `conda` allows Aesara and PyMC to easily access MKL. 
 
 It is usually a good idea to install into a fresh conda environment, which we will call `pymc_env`:
 
-```bash
+```console
 conda create -n pymc_env -c conda-forge python libpython mkl-service numba python-graphviz scipy arviz
 ```
 
 Next, PyMC can be installed into the environment we have created:
 
-```bash
+```console
 conda activate pymc_env
 pip install pymc --pre
 ```
