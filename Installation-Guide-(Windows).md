@@ -25,4 +25,4 @@ Until v4 is officially released, you will need to add the `--pre` flag as shown 
 
 ## JAX sampling
 
-JAX is not directly supported on Windows systems. You can try to [build the jaxlib dependency from source](https://jax.readthedocs.io/en/latest/developer.html#additional-notes-for-building-jaxlib-from-source-on-windows) and then install JAX manually.
+JAX is not directly supported on Windows systems at the moment.
