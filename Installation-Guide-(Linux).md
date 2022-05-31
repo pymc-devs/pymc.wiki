@@ -3,7 +3,7 @@
 We recommend installing PyMC into a clean `conda` environment, which here is called `pymc_env` but can be changed to anything else:
 
 ```console
-conda env create -n pymc_env python pip
+conda create -n pymc_env python pip
 ```
 
 Until PyMC v4 is officially released, it should be installed from `pip` using the `--pre` flag (N.B. running without this flag will install v2). Activate the environment that you wish to install into, and install as follows:
