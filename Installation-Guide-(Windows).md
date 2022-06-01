@@ -38,7 +38,7 @@ You might experience this warning message when running PyMC3:
     WARNING (theano.tensor.blas): Using NumPy C-API based implementation for BLAS functions.
 
 If so, create a file called `.theanorc`, and put it in your home directory (usually `C:\Users\<username>`). Add these lines to `.theanorc`:
- ```console
+ ```
 [blas]
 ldflags = -lblas
 ```
