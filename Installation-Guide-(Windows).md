@@ -25,6 +25,17 @@ pip install pymc --pre
 
 Until v4 is officially released, you will need to add the `--pre` flag as shown to get the correct version.
 
+You might experience this warning message when running PyMC:
+
+    WARNING (aesara.tensor.blas): Using NumPy C-API based implementation for BLAS functions.
+
+If so, create a file called `.aesararc`, and put it in your home directory (usually `C:\Users\<username>`). Add these lines to `.aesararc`:
+ ```
+[blas]
+ldflags = -lblas
+```
+That will signal Aesara to link against BLAS, and that should eliminate the warning message.
+
 ### Option 2 - PyMC3
 
 If you are looking for the older PyMC3, then run this to install into the environment we have created:
