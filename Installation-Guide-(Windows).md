@@ -4,15 +4,13 @@ The following instructions rely on having [Anaconda](https://www.anaconda.com/pr
 
 ## Simple Install
 
-The Simple Install process of PyMC under Windows is recommended for most users. It is a two-step process, with `conda` being used to set up an environment that contains required dependencies, including the GCC compiler toolchain, and then `pip` to install PyMC itself. Using `conda` allows Aesara and PyMC to easily access MKL and also confines the install of the GCC compiler toolchain into the `conda` environment rather than placing it onto the global Windows `PATH`.
+The Simple Install process for PyMC under Windows is recommended for most users, with `conda` being used to set up an environment that contains required dependencies, including the GCC compiler toolchain. Using `conda` allows Aesara and PyMC to easily access MKL and also confines the install of the GCC compiler toolchain into the `conda` environment rather than placing it onto the global Windows `PATH`.
 
 It is usually a good idea to install into a fresh `conda` environment, which we will call `pymc_env`:
 
 ```console
 conda create -n pymc_env -c conda-forge pymc libpython mkl-service numba m2w64-toolchain
 ```
-
-Once the `conda` environment has been created, there are two options for getting a version of PyMC installed depending on your needs.
 
 Next, you can activate the environment in which you just installed PyMC.
 
@@ -38,7 +36,7 @@ The Fancy Install of PyMC is for those who would prefer to manage the GCC compil
 ```console
 choco install mingw
 ```
-Once GCC installation has completed, you can then pickup the creation of a `conda` environment and the PyMC or PyMC3 install options as described above, replacing the `conda` environment creation command with this one, which omits the `m2w64-toolchain`:
+Once GCC installation has completed, you can then pickup the creation of a `conda` environment as described above, replacing the `conda` environment creation command with this one, which omits the `m2w64-toolchain`:
 
 ```console
 conda create -n pymc_env -c conda-forge pymc libpython mkl-service numba
