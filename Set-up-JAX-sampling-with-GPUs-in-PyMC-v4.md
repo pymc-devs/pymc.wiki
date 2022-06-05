@@ -1,3 +1,5 @@
+## Set up environment for JAX sampling with GPU supports in PyMC v4
+
 Hi everyone,
 
 This guide show the steps to set-up and run  Jax sampling with GPU supports in PyMC v4. The step-by-step as follow:
