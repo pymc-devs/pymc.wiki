@@ -25,10 +25,11 @@ pip install blackjax
 
 ## PyMC3 Installation
 
-The latest release of PyMC3 can be installed from Conda Forge (conda-forge):
+If you are looking for PyMC3, it can be installed from Conda Forge (conda-forge):
 
 ```console
-conda install -c conda-forge pymc3 theano-pymc mkl mkl-service
+conda create -c conda-forge -n pymc3_env python pymc3 theano-pymc mkl mkl-service
+conda activate pymc3_env
 ```
 
 Note that you **must** specifically request `theano-pymc` or you will get an obsolete version of PyMC3 that works with the now-abandoned `theano` library.  We encourage you to test this with the `--dry-run` flag to ensure you get up-to-date versions. 
