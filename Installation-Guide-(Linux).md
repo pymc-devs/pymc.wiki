@@ -1,10 +1,12 @@
 # PyMC Installation for Linux
 
-We recommend installing PyMC into a clean `conda` environment, which here is called `pymc_env` but can be changed to anything else:
+We recommend using [Anaconda](https://www.anaconda.com/) (or [Miniforge](https://github.com/conda-forge/miniforge)) to install Python on MacOS, which allows for packages to be installed using its `conda` utility.
 
-```console
-conda create -n pymc_env pymc pip mkl mkl-service
+```bash
+conda create -c conda-forge -n pymc_env python pymc
+conda activate pymc_env
 ```
+If you like, replace the name `pymc_env` with whatever environment name you prefer.
 
 ## JAX sampling
 
