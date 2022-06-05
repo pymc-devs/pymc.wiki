@@ -2,7 +2,7 @@
 
 We recommend using [Anaconda](https://www.anaconda.com/) (or [Miniforge](https://github.com/conda-forge/miniforge)) to install Python on MacOS, which allows for packages to be installed using its `conda` utility.
 
-```bash
+```console
 conda create -c conda-forge -n pymc_env python pymc
 conda activate pymc_env
 ```
