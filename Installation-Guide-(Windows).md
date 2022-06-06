@@ -39,7 +39,7 @@ choco install mingw
 Once GCC installation has completed, you can then pickup the creation of a `conda` environment as described above, replacing the `conda` environment creation command with this one, which omits the `m2w64-toolchain`:
 
 ```console
-conda create -n pymc_env -c conda-forge pymc libpython mkl-service numba
+conda create -n pymc_env -c conda-forge pymc-base libpython mkl-service numba
 ```
 
 ## JAX sampling
