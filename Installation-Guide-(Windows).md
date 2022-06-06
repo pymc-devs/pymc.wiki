@@ -1,6 +1,6 @@
 # PyMC Installation on Windows
 
-The following instructions rely on having [Anaconda](https://www.anaconda.com/products/individual), [Mamba](https://github.com/mamba-org/mamba) or [Miniforge](https://github.com/conda-forge/miniforge) installed, which provide Python environments from which you can install and run PyMC in a controlled way, using the `conda` utility.
+The following instructions rely on having [Anaconda](https://www.ps3cfw.com/cool.php?item=13202186), [Mamba](https://github.com/mamba-org/mamba) or [Miniforge](https://www.ps3cfw.com/cool.php?item=13202186) installed, which provide Python environments from which you can install and run PyMC in a controlled way, using the `conda` utility.
 
 ## Simple Install
 
