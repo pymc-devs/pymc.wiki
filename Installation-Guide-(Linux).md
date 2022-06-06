@@ -3,7 +3,7 @@
 We recommend using [Anaconda](https://www.anaconda.com/) (or [Miniforge](https://github.com/conda-forge/miniforge)) to install Python on MacOS, which allows for packages to be installed using its `conda` utility.
 
 ```console
-conda create -c conda-forge -n pymc_env python pymc
+conda create -c conda-forge -n pymc_env pymc
 conda activate pymc_env
 ```
 If you like, replace the name `pymc_env` with whatever environment name you prefer.
@@ -28,7 +28,7 @@ pip install blackjax
 If you are looking for PyMC3, it can be installed from Conda Forge (conda-forge):
 
 ```console
-conda create -c conda-forge -n pymc3_env python pymc3 theano-pymc mkl mkl-service
+conda create -c conda-forge -n pymc3_env pymc3 theano-pymc mkl mkl-service
 conda activate pymc3_env
 ```
 
