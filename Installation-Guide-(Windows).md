@@ -9,7 +9,7 @@ The Simple Install process for PyMC under Windows is recommended for most users,
 It is usually a good idea to install into a fresh `conda` environment, which we will call `pymc_env`:
 
 ```console
-conda create -n pymc_env -c conda-forge pymc libpython mkl-service numba m2w64-toolchain
+conda create -n pymc_env -c conda-forge pymc
 ```
 
 Next, you can activate the environment in which you just installed PyMC.
