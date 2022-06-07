@@ -1,7 +1,19 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
-PyMC Lab Meeting
-Previous meeting minutes
+--------------
+
+# Friday May 6, 2022
+1. PyMC Development Updates
+    1. v4 release
+    2. Should we remove size from the user-facing API? https://github.com/pymc-devs/pymc/pull/5746 (size is only in the [Distribution.dist() signature](https://github.com/pymc-devs/pymc/blob/dd23c9008302fc184298076669d0a3a332aa59f0/pymc/distributions/distribution.py#L295-L303), not the Distribution.init signature.)
+    3. pymc-examples status
+2. Summer of Code 2022
+3. PyMCon 2022
+    1. Web series
+4. PyMC Developers Summit
+5. Social media coordination
+6. Are we opening our meetings to outsiders?
+
 
 # Friday April 1 (no joke), 2022
 
