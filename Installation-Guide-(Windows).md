@@ -18,17 +18,6 @@ Next, you can activate the environment in which you just installed PyMC.
 conda activate pymc_env
 ```
 
-You might experience this warning message when running PyMC:
-
-    WARNING (aesara.tensor.blas): Using NumPy C-API based implementation for BLAS functions.
-
-If so, create a file called `.aesararc`, and put it in your home directory (usually `C:\Users\<username>`). Add these lines to `.aesararc`:
- ```
-[blas]
-ldflags = -lblas
-```
-That will signal Aesara to link against BLAS, and that should eliminate the warning message.
-
 ## Fancy Install
 
 The Fancy Install of PyMC is for those who would prefer to manage the GCC compiler installation on their own rather than rely on `conda` to do it. You can install an up-to-date copy of GCC yourself and make sure it is available on the global Windows `PATH`. An easy way to do this (though not the only way) is via the [Chocolatey](https://chocolatey.org/install) package manager:
