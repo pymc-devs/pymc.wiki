@@ -1,8 +1,8 @@
 # Alert: Security incident
 
-If you are a Windows user who downloaded Anaconda or Miniforge in the days between 2022-06-20 to 2022-06-22 by clicking on the links on our Wiki installation page: https://github.com/pymc-devs/pymc/wiki/Installation-Guide-(Windows), your system might be compromised.
+If you are a Windows user who downloaded Anaconda or Miniforge in the days between 2022-06-06 to 2022-06-08 by clicking on the links on our Wiki installation page: https://github.com/pymc-devs/pymc/wiki/Installation-Guide-(Windows), your system might be compromised.
 
-For more information, please read https://github.com/pymc-devs/pymc/wiki/Security-incident-2022-06-22:-Anaconda-installer-on-Windows-installation-page
+For more information, please read https://github.com/pymc-devs/pymc/wiki/Security-incident-2022-06-08:-Anaconda-installer-on-Windows-installation-page:-Anaconda-installer-on-Windows-installation-page
 
 # PyMC Installation on Windows
 
