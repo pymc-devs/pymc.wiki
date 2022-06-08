@@ -14,3 +14,5 @@ We don't know what hid behind these links.
 * We disabled public write access to our wiki
 * We checked the other links in our installation instructions and confirmed that they look correct
 * We reported the user https://github.com/Zapelphilipp to GitHub (the other user's account seems to already been deleted)
+
+We'd like to apologize to all users who might have been affected by this.
