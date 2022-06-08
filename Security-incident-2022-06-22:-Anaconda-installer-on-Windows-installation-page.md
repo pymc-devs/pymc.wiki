@@ -12,4 +12,4 @@ We don't know what hid behind these links.
 ## Response
 * We reverted the links to their official sources
 * We disabled public write access to our wiki
-* We reported the user https://github.com/Zapelphilipp to GitHub (the other user deleted their account)
+* We reported the user https://github.com/Zapelphilipp to GitHub (the other user's account seems to already been deleted)
