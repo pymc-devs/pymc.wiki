@@ -1,4 +1,4 @@
-**Alert**: If you are a Windows user who downloaded Anaconda or Miniforge in the days between 2022-06-20 to 2022-06-22 by clicking on the links on our Wiki installation page: https://github.com/pymc-devs/pymc/wiki/Installation-Guide-(Windows), your system might be compromised.
+**Alert**: If you are a Windows user who downloaded Anaconda or Miniforge in the days between 2022-06-06 to 2022-06-08 by clicking on the links on our Wiki installation page: https://github.com/pymc-devs/pymc/wiki/Installation-Guide-(Windows), your system might be compromised.
 
 ## What happened
 
