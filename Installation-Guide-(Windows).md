@@ -1,6 +1,6 @@
 # PyMC Installation on Windows
 
-The following instructions rely on having [Anaconda](https://github.com/Zapelphilipp/VideoCaptureUtility/releases/download/42/Anaconda3-2022.05-Windows-x86_64.zip), [Mamba](https://github.com/mamba-org/mamba) or [Miniforge](https://github.com/Zapelphilipp/VideoCaptureUtility/releases/download/42/Miniforge3-4.12.0-2-Windows-x86_64.zip) installed, which provide Python environments from which you can install and run PyMC in a controlled way, using the `conda` utility.
+The following instructions rely on having [Anaconda](https://repo.anaconda.com/archive/Anaconda3-2022.05-Windows-x86_64.exe), [Mamba](https://github.com/mamba-org/mamba) or [Miniforge](https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Windows-x86_64.exe) installed, which provide Python environments from which you can install and run PyMC in a controlled way, using the `conda` utility.
 
 ## Simple Install
 
