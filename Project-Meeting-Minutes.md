@@ -2,6 +2,11 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
 --------------
 
+# June 2022
+
+No meeting
+
+
 # Friday May 6, 2022
 1. PyMC Development Updates
     1. v4 release
