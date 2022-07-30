@@ -2,9 +2,34 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
 --------------
 
-# June 2022
+# July 2022
 
 No meeting
+
+# June 17, 2022 
+
+
+## Agenda
+1. PyMC Development
+    1. What are reasons for bumping the major version moving forward? Proposals below 👇
+        1. Core API breaks (e.g. Distribution kwargs)
+        2. Changes in seeding
+        3. Changes in tuning
+        4. …?
+    2. When NOT to bump the major version?
+        1. Breaks that were announced by a DeprecationWarning for >=6 months
+        2. Breaks in submodules (.ode, .timeseries, .gp) that we consider part of the non-core API
+        3. …?
+
+2. Can we get rid of manual Release Notes?
+
+3. pymc-examples status
+4. Size vs shape… :D
+    1. 👉 keeping the status quo
+5. Summer of Code 2022
+6. PyMCon 2022
+7. PyMC Developers Summit (has the ice melted already?)
+8. Social media coordination
 
 
 # Friday May 6, 2022
