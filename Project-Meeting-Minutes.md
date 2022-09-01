@@ -2,12 +2,21 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
 --------------
 
+# Friday August 5, 2022 
+
+## Agenda
+1. PyMC Development Updates
+2. Summer of Code 2022
+    1. Status updates
+3. PyMCon 2022
+4. PyMC Trademarking
+
+
 # July 2022
 
 No meeting
 
 # June 17, 2022 
-
 
 ## Agenda
 1. PyMC Development
