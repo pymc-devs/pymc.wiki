@@ -2,6 +2,25 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
 --------------
 
+# September 2nd 5, 2022 
+
+
+## Agenda
+1. PyMC Development Updates
+    1. Blockers?
+2. Paper
+3. PyMCon Web Series
+    1. Everyone can view current progress here https://github.com/pymc-devs/pymcon_2022/
+        1. Please take a look and see if you can help out
+    2. Big shoutout to Purna, Christian and Fernando
+    3. Each have made lots progress on the Website, Contributor Experience, and Marketing in the last month 
+4. NumFocus Summit
+5. Norway Summit
+    1. Start thinking about a Spring summit in Norway
+    2. Good spot to talk about samplers and backends
+6. Google Summer of Code 
+
+
 # Friday August 5, 2022 
 
 ## Agenda
