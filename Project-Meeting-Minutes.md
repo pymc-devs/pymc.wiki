@@ -2,8 +2,48 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
 --------------
 
-# September 2nd 5, 2022 
+# November 4th, 2022 (14:00 UTC)
 
+
+## Attendees
+
+Christopher Fonnesbeck, Bill Engels, Christian Luhmann, Fernando Irarrazaval, Junpeng Lao, Larry, Michael Osthege, Ravin Kumar, Ricardo Vieira, Thomas Wiecki, Virgile Andreani, Rowan Schaefer
+
+## Notes Taken By
+
+Rowan
+
+## Agenda
+1. Aesara Fork
+    - Communication
+    - Project organization
+2. Development Updates
+3. Getting all devs on board with PyMC-experimental (please read https://smartinference.slack.com/archives/C6AKTNSBS/p1664180846362399)
+
+
+## Minutes
+1. Aesara Fork: Discussion
+- Ergonomic workflow + faster PRs to benefit PyMC codebase and users
+        - Taking on development responsibility for this: interest, hours, expertise?
+        - Adrian, Ricardo familiar with Aesara codebase
+        - Ricardo: Suggested 1 year outlook and re-evaluation of outcomes
+    a. Communication:
+        - 1. Internal announcement
+        - 2. Named vote (Monday?)
+        - 3. External announcement
+    b. Project organization
+        - Organization of the fork within the project
+        - Michael: Opened discussion on decisions re: apps and dependencies->submodules?
+1. Development Updates
+        - Formal processes can be revised to get core developers more involved in decision making
+2. PyMC Experimental
+    - Use as crazy ideas repository, or new features that will end up in pymc?
+    - Can keep solid implementations around without slowing down development
+    - Consider developing standards for documentation
+3. PyMCon
+    - Per Ravin: Review proposals for PyMCon and share social media posts!
+
+# September 2nd 5, 2022 
 
 ## Agenda
 1. PyMC Development Updates
