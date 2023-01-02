@@ -2,6 +2,80 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
 --------------
 
+# December 2, 2022 
+
+
+### Attendees
+
+Oriol AP, Thomas W, Michael O, Rob Z, 
+Christian L, Rowan S, Reshama S, Ravin K, 
+Larry S, Ricardo V, Alex A
+
+### Notes Taken By
+
+Rowan
+
+## Agenda
+1. PyMCon
+    1. We got 13 submissions!
+    2. We need mentors
+    3. Next Steps
+        1. Review proposals
+        2. Determine how many mentors we have
+        3. Pair the two
+        4. Start working with each candidate
+        5. Run our first event Late Jan/Early Feb
+    4. In next couple of weeks we’ll review, submit feedback, and pick the accepted talks
+        1. 
+2. PyTensor
+    1. What should we do with AePPL?
+    2. We can make it a git submodule but this isnt great
+        1. Advantage is we don’t need to maintain a second codebase
+        2. Disadvantage is working with git submodules is its confusing for first time maintainers
+    3. Agreed single commit for user and maintainer reasons
+    4. Ravin to talk Junpeng
+3. Development Updates
+    1. Vote on Ricardos poll for the next session
+    2. Switch to pytensor on dependency, Michael can do hfind and replace
+4. NumFOCUS CDR interim report
+
+
+## Minutes
+1. PyMCon
+    1. 13 submissions!
+        1. 7 people volunteered to review
+        2. Try to make decisions by Wednesday, Dec 7
+        3. Form is still open - Christian will reach out to late submitters and explain timing
+        4. Eventually move to rolling submissions
+    2. Need mentors
+        i.    Hopefully 4-5 mentors to work for next quarter
+        ii.   Mentors to encourage creativity from speakers
+        iii.  For this cycle - Mentorship role in development 
+    3. Next steps
+        1. Please review!
+        2. Please reach out if you want to mentor!
+    4. In next couple of weeks we’ll review, submit feedback, and pick the accepted talks
+    5. Sponsorship
+        1. Conference will be helpful for sponsors
+        2. Advertise Sponorship - Fernando 
+        3. Reshama & Thomas - Sponsorship Prospectus
+
+
+2. Aesara Fork / PyTensor
+    1. What should we do with AePPL?
+        1. As a submodule
+            1. Pros: independent git histories, no maintenance overhead of making releases, technically most elegant solution
+            2. Cons: confusing to clone and pull repos that contain git submods, high barrier for 1st time contributors
+    2. Agreed on single commit for user and maintainer reasons
+        
+3. Development updates
+    1. Vote on Ricardo’s poll for the next session
+    2. Switch to pytensor on dependency
+4. NumFOCUS CDR interim report
+    1. Contributor diversity and retention
+    2. Report is out
+
+
 # November 4th, 2022 (14:00 UTC)
 
 
