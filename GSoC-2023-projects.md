@@ -136,21 +136,3 @@ Discussion on making step methods less stateful:
 * Skills required: Python, statistics
 * Difficulty: Low
 
-## Increase support for batched multivariate distributions
-
-Current implementation of multivariate distributions in PyMC are restricted to work 2D inputs. This project would aim at increasing the support for multivariate distributions, making it possible to work with batched data (>2D) in a vectorized fashion. 
-
-Related items:
-* https://github.com/pymc-devs/pymc/issues/5383
-* https://github.com/aesara-devs/aesara/issues/791
-
-### Potential mentors:
-* Sayam Kumar
-* Ricardo Vieira
-* Luciano Paz
-
-### Info
-* Hours: 350
-* Expected outcome: Support for batch dimensions
-* Skills required: Python, statistics
-* Difficulty: Medium
