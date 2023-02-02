@@ -63,7 +63,7 @@ This project will require interacting with [PyTensor](https://pytensor.readthedo
 
 ### Info
 * Hours: 350
-* Expected outcome: PyMC logprob submodule will understand arbitrary censoring encoding models.
+* Expected outcome: MarginalModel will allow marginalization of truncated discrete variables and will offer utility to recover marginalized variables.
 * Skills required: Python, Probability
 * Difficulty: High
 
