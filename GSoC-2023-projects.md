@@ -49,6 +49,27 @@ While flexible and elegant, Gaussian processes are notoriously poor at scaling w
 * Skills required: Python, statistics, GPs
 * Difficulty: Medium
 
+## Extend Automatic Discrete Marginalization functionality in PyMC-Experimental
+
+PyMC-Experimental includes a specialized PyMC [MarginalModel](https://github.com/pymc-devs/pymc-experimental/blob/main/pymc_experimental/marginal_model.py) subclass that can marginalize finite discrete univariate variables from the logp for more efficient MCMC sampling. 
+
+A non-trivial example using this functionality in a multiple changepoint model can be found in [this gist](https://gist.github.com/ricardoV94/f986686ce86511b293c5dd6be374e51d)
+
+This functionality is for now restricted to Bernoulli, Categorical and DiscreteUniform distributions. This project would extend it to truncated versions of other discrete distributions like TruncatedBinomial or TruncatedPoisson.
+
+Secondly, this project would develop functionality to automatically recover marginalized variables after MCMC sampling. A manual implementation of this process is shown in the gist above. Note that in that gist we approximate the recovery by taking argmax(p) instead of sampling categorical(p). This was just for the sake of simplicity, although many times the posterior is so peaked that argmax(p) is valid enough.
+
+This project will require interacting with [PyTensor](https://pytensor.readthedocs.io/en/latest/), which is the backend used by PyMC. See https://www.pymc.io/projects/docs/en/v5.0.2/learn/core_notebooks/pymc_pytensor.html for more details. An understanding of probability theory is helpful but not a requirement (you can learn as you go)
+
+### Info
+* Hours: 350
+* Expected outcome: PyMC logprob submodule will understand arbitrary censoring encoding models.
+* Skills required: Python, Probability
+* Difficulty: High
+
+### Potential mentors:
+* Ricardo Vieira
+
 
 ## Support automatic derivation of arbitrary censoring logp
 
