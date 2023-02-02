@@ -15,19 +15,6 @@ When writing your proposal, choose some specific tasks and make sure your propos
 **We expect all projects to be 350h projects**, if you'd like to be considered for a 175h project you _must_ reach out on [Discourse](https://discourse.pymc.io/).  We will not accept 175h applications from people with whom we haven't discussed their time commitments before submitting the application.
 
 
-## Improve JAX support
-
-There are now 2 JAX samplers available to be used in sampling_jax.py. It would be nice to add these to the standard sample() method. There are also several outstanding issues to run more models in the JAX backend which we need to address.
-
-### Info
-
-* Hours: 350
-* Expected outcome: a sample() function with a JAX kwarg.
-* Skills required: Python, JAX
-* Possible Mentors: Thomas Wiecki, Michael Osthege
-* Difficulty: Medium
-
-
 ## Replace backends with McBackend
 By default PyMC aggregates samples in an in-memory backend using NumPy, but there are interesting scenarios where other backends make sense.
 For example, a direct storage to disk, or into a remote database.
@@ -61,53 +48,6 @@ While flexible and elegant, Gaussian processes are notoriously poor at scaling w
 * Expected outcome: An implementation of the Black Box Matrix-Matrix algorithm in PyMC
 * Skills required: Python, statistics, GPs
 * Difficulty: Medium
-
-## Support for more types of Mixtures 
-
-Aeppl, the lower-level PPL backend of PyMC, allows one to specify univariate mixtures models defined by indexing of discrete random variables. This project would extend this capacity to multivariate mixture models, as well as mixture models defined via `ifelse` and the more general PyTensor `switch` statements based on discrete random variables, which would enable a larger expressiveness in the types of models that can be defined in PyMC.  
-
-* Using Multivariate: https://github.com/aesara-devs/aeppl/issues/106
-* Using IfElse https://github.com/aesara-devs/aeppl/issues/76
-* Using Switch https://github.com/aesara-devs/aeppl/issues/77
-
-### Info
-* Hours: 350
-* Expected outcome: An aeppl implementation that supports various mixtures
-* Skills required: Python, statistics
-* Difficulty: High
-
-### Potential mentors:
-* Ricardo Vieira
-
-## Support for transitive Scans
-
-PyTensor allows to define sequential probability models (e.g., timeseries, hidden markov models) in terms of random variables inside Aesara `Scan`s.  This project would extend this capacity to sequential models that are defined by variables that are "operated" but not defined inside `Scan`s, such as via indexing over sequences.  This would enable a larger expressiveness in the types of models that can be defined in PyMC. 
- 
-For more information, see https://github.com/aesara-devs/aeppl/issues/75
-
-### Potential mentors:
-* Ricardo Vieira
-
-### Info
-* Hours: 350
-* Expected outcome: An implementation that supports transitive Scans
-* Skills required: Python, statistics
-* Difficulty: High
-
-## RV convolutions (marginalization of some continuous variables) 
-
-Continuous variables can sometimes be marginalized out (in closed form) to generate more succinct and efficient log-probability graphs. A textbook example includes the convolution of two normal variables, which is equivalent to a single normal parametrized by the sum of the means and the sum of the variances of the individual normal variables. This project would involve cataloguing and defining substitution rules in Aeppl for convolution and, more generally, marginalized continuous variable probability models. 
-
-For more information, see https://github.com/aesara-devs/aeppl/issues/21 and https://github.com/aesara-devs/aeppl/issues/25
-
-### Potential mentors:
-* Ricardo Vieira
-
-### Info
-* Hours: 350
-* Expected outcome: An aeppl implementation that does RV convolutions
-* Skills required: Python, statistics
-* Difficulty: High
 
 ## Refactor step sampler API
 
