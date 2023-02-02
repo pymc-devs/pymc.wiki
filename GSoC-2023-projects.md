@@ -72,7 +72,7 @@ This functionality is for now restricted to Bernoulli, Categorical and DiscreteU
 
 Secondly, this project would develop functionality to automatically recover marginalized variables after MCMC sampling. A manual implementation of this process is shown in the gist above. Note that in that gist we approximate the recovery by taking argmax(p) instead of sampling categorical(p). This was just for the sake of simplicity, although many times the posterior is so peaked that argmax(p) is valid enough.
 
-This project could also encompassing adding a curated pymc-example showcasing the new functionality.
+This project could also contribute a pymc-example showcasing the new functionality.
 
 This project will require interacting with [PyTensor](https://pytensor.readthedocs.io/en/latest/), which is the backend used by PyMC. See https://www.pymc.io/projects/docs/en/v5.0.2/learn/core_notebooks/pymc_pytensor.html for more details. An understanding of probability theory is helpful but not a requirement (you can learn as you go)
 
