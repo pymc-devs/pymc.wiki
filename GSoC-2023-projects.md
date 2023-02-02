@@ -49,7 +49,7 @@ While flexible and elegant, Gaussian processes are notoriously poor at scaling w
 * Skills required: Python, statistics, GPs
 * Difficulty: Medium
 
-## Extend Automatic Discrete Marginalization functionality in PyMC-Experimental
+## Extend automatic discrete marginalization functionality in PyMC-experimental
 
 PyMC-Experimental includes a specialized PyMC [MarginalModel](https://github.com/pymc-devs/pymc-experimental/blob/main/pymc_experimental/marginal_model.py) subclass that can marginalize finite discrete univariate variables from the logp for more efficient MCMC sampling. 
 
