@@ -73,6 +73,11 @@ This project will require interacting with [PyTensor](https://pytensor.readthedo
 
 ## Support automatic derivation of arbitrary censoring logp
 
+PyMC can automatically derive the logp of certain censoring processes such as left and/or right censoring, and rounding. This project would extend the ability to arbitrary forms of censoring of which left/right and rounding are just special cases. This would include interval censoring and binning.
+
+<details>
+ <summary>Expand for a more detailed description of the project</summary>
+
 PyMC `logprob` sub-module allows the automatic derivation of logp from expressions like `pm.math.exp(pm.Normal.dist())` which corresponds to a `pm.LogNormal.dist()`. Mathematically, this represents a one-to-one transformation from one domain (real) to another (positive real). More complex probability distributions can be created by mapping arbitrary portions of the domain to new domains. Such mappings need not always be one-to-one. 
 
 For example `pm.math.clip(pm.Normal.dist(), -1, +1)` maps everything to the left of `-1` to `-1`, everything to the right of `+1` to `+1`, and everything in between to the original domain. PyMC understands this expression corresponds to a [Censoring process](https://en.wikipedia.org/wiki/Censoring_(statistics)) and is able to infer the correct logp. This is used by [pm.Censored](https://www.pymc.io/projects/docs/en/stable/api/distributions/generated/pymc.Censored.html), to obtain Censored versions of any distributions for which the `logcdf` method is implemented.
@@ -150,6 +155,8 @@ x_censored = pm.math.switch(
 ```
 
 Note: We could have an arbitrary number of non-overlapping cutoff points and encoding codes. An example of this type of process is shown in the [binning pymc-example](https://www.pymc.io/projects/examples/en/latest/case_studies/binning.html)
+
+</details>
 
 This project will require learning how to parse [PyTensor](https://pytensor.readthedocs.io/en/latest/) graphs, which is the backend used by PyMC. See https://www.pymc.io/projects/docs/en/v5.0.2/learn/core_notebooks/pymc_pytensor.html for more details. An understanding of probability theory is helpful but not a requirement (you can learn as you go)
 
