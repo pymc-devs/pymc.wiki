@@ -81,7 +81,7 @@ x_censored = pm.math.switch(
     censoring_encoding, 
     x,
 )
-pm.logp(x_censored, 0.0)  # NotImplementedError: PyMC could not infer logp of i>
+pm.logp(x_censored, 0.0)  # NotImplementedError: PyMC could not infer logp of input variable
 ```
 
 The goal would be to make PyMC understand this type of graphs and generate the correct logp expressions. Extra challenge comes from understanding equivalent graphs. All the following represent the same interval censoring process, and should evaluate to equivalent logp expressions:
