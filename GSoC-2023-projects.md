@@ -126,8 +126,9 @@ x_censored = pm.math.switch(
     1,
   ),
 )
+```
 
-We could have an arbitrary number of non-overlapping cutoff points and encoding codes. 
+Note: We could have an arbitrary number of non-overlapping cutoff points and encoding codes. 
 
 This project will require learning how to parse [PyTensor](https://pytensor.readthedocs.io/en/latest/) graphs, which is the backend used by PyMC. See https://www.pymc.io/projects/docs/en/v5.0.2/learn/core_notebooks/pymc_pytensor.html for more details. An understanding of probability theory is helpful but not a requirement (you can learn as you go)
 
