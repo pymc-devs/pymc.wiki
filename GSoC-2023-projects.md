@@ -20,7 +20,8 @@ By default PyMC aggregates samples in an in-memory backend using NumPy, but ther
 For example, a direct storage to disk, or into a remote database.
 McBackend sets out to standardize these "MCMC sample storage backends" and has built-in support for conversion to [ArviZ `InferenceData`](https://arviz-devs.github.io/arviz/).
 
-This project is about evolving the interface/schema of McBackend to apply to SMC, prior and posterior predictive sampling, and refactoring the corresponding parts of the PyMC codebase to use it.
+This project is about evolving the interface/schema of McBackend to apply to SMC, prior and posterior predictive sampling, and exploring options for interoperability with [nutpie](https://github.com/pymc-devs/nutpie).
+This includes refactoring of the step method interface and how sampler stats are handled to be more compatible with McBackend datastructures.
 Implementing new backends (e.g. `xarray` or Dask) in McBackend and benchmarking their performance is also within the scope of this project.
 
 ### Potential mentors:
@@ -30,7 +31,7 @@ Implementing new backends (e.g. `xarray` or Dask) in McBackend and benchmarking 
 ### Info
 
 * Hours: 175
-* Expected outcome: Removal of MultiTrace and replacement with McBackend
+* Expected outcome: Refactoring of step method interfaces, overhaul of MultiTrace interface, removal of BaseTrace and InferenceDataConverter.
 * Skills required: Python, NumPy, ArviZ/xarray
 * Difficulty: Easy
 
