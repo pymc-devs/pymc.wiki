@@ -204,7 +204,6 @@ Discussion on making step methods less stateful:
 
 ### Potential mentors:
 * Ricardo Vieira
-* Ravin Kumar
 
 ### Info
 * Hours: 350
