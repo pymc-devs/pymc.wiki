@@ -27,6 +27,7 @@ Implementing new backends (e.g. `xarray` or Dask) in McBackend and benchmarking 
 ### Potential mentors:
 * Michael Osthege
 * Colin Carroll
+* Osvaldo Martin
 
 ### Info
 
