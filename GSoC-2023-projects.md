@@ -100,6 +100,7 @@ This project will require interacting with [PyTensor](https://pytensor.readthedo
 
 ### Potential mentors:
 * Ricardo Vieira
+* Rob Zinkov
 
 
 ## Support automatic derivation of arbitrary censoring logp
