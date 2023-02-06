@@ -64,6 +64,20 @@ While flexible and elegant, Gaussian processes are notoriously poor at scaling w
 * Skills required: Python, statistics, GPs
 * Difficulty: Medium
 
+## Spatial modeling
+
+This project will improve PyMCs support for modeling spatial processes.  There are many possible algorithms one may choose to work on, such as Gaussian process based methods for point processes like [Nearest Neighbor GPs](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5927603/) or the Vecchia approximation, and models that are types of Gaussian Markov Random Fields, like CAR, ICAR and BYM models.  Implementions of these can be found in the R package [CARBayes](https://cran.r-project.org/web/packages/CARBayes/vignettes/CARBayes.pdf) and [INLA](https://www.r-inla.org/).  Past work in PyMC has shown promising results and this project would build on that. 
+
+### Potential mentors:
+* Bill Engels
+* Chris Fonnesbeck
+
+### Info
+* Hours: 350
+* Expected outcome: An implementation of one or more of the methods listed above, along with one or more notebook examples that can be added to the PyMC docs demonstrating these techniques.  
+* Skills required: Python, statistics, GPs
+* Difficulty: Medium
+
 ## Extend automatic discrete marginalization functionality in PyMC-experimental
 
 PyMC-Experimental includes a specialized PyMC [MarginalModel](https://github.com/pymc-devs/pymc-experimental/blob/main/pymc_experimental/marginal_model.py) subclass that can marginalize finite discrete univariate variables from the logp for more efficient MCMC sampling. 
