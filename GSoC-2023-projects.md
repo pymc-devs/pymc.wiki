@@ -200,6 +200,7 @@ This project will require learning how to parse [PyTensor](https://pytensor.read
 
 ### Potential mentors:
 * Ricardo Vieira
+* Larry Dong
 
 
 ## Refactor step sampler API
