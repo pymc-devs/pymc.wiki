@@ -2,6 +2,31 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
 --------------
 
+# Feb 3rd, 2023 (14:00 UTC)
+
+## Attendees
+- Ravin, Michael, Virgile, Fernando, Reshama, Oriol, Larry
+
+
+## Agenda
+1. Move meeting to PyMC Dev
+    1. Delete pymc-devs@gmail.com
+2. Tracebackend
+    1. McBackend may replace
+    2. Looking for reviewers trace backend
+3. Colab on PyMC v4; need to move to v5
+4. GSoC
+    1. [GSoC 2023 projects · pymc-devs/pymc Wiki · GitHub](https://github.com/pymc-devs/pymc/wiki/GSoC-2023-projects)
+    2. New contributor activity on GitHub: reviewers needed
+    3. Speed up merge time for first time contributors
+5. Blog on PyMC:  [Chris F 2020 keynote](https://www.pymc.io/blog/PyMC_Past_Present_Future.html)
+6. PyMCon Web Series
+    1. Rolling CFP
+    2. https://github.com/pymc-devs/pymcon_web_series/tree/main/docs/events
+    3. First event is live. Go check it out https://discourse.pymc.io/t/pymcon-web-series-the-power-of-bayes-in-industry-your-business-model-is-your-data-generating-process-feb-9-2023/11264
+    4. Discourse announcements
+        1. [About the Announcements category - Announcements - PyMC Discourse](https://discourse.pymc.io/t/about-the-announcements-category/5713)
+
 # December 2, 2022 
 
 
