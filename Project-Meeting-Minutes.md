@@ -27,6 +27,40 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
     4. Discourse announcements
         1. [About the Announcements category - Announcements - PyMC Discourse](https://discourse.pymc.io/t/about-the-announcements-category/5713)
 
+# January 6, 2023 (14:00 UTC)
+
+## Attendees
+- Ravin, Adrian, Reshma, Thomas, Larry, Austin, Ricardo, Danh, Chris
+Notes Taken By
+- Chris
+
+## Agenda
+1. PyMCon
+    1. First set of mentors and mentees paired!
+    2. Events are being developed
+2. PyTensor
+3. Development Updates
+    1. Nutpie
+
+
+## Minutes
+- PyMCOn
+    - CFP is underway; first events have dates
+    - Pairing entries with mentors has begun
+    - Call next week for mentors
+- PyTensor
+    - Numba
+        - Missing Ops
+        - Optimization 
+        - random number generators
+    - Perhaps have dev branch  (“staging”) where nutpie is the default sampler, so that we can find the issues easily
+- Nutpie
+    - would be nice to have nutpie interoperate with Python samplers (https://github.com/pymc-devs/nutpie/issues/32)
+    - one bottleneck is writing to trace backend
+        - hopefully McBackend will help with this(?)
+    - use of float32 should be relatively straightforward; requires some knowledge of Rust
+    - include benchmarks in PyMC paper
+
 # December 2, 2022 
 
 
