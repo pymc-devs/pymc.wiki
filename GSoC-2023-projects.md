@@ -203,6 +203,22 @@ This project will require learning how to parse [PyTensor](https://pytensor.read
 * Larry Dong
 
 
+## General framework for linear state space models
+ 
+Linear state space models offer a general framework for implementing a huge number of time series models in PyMC. [Statsmodels](https://www.statsmodels.org/stable/examples/index.html#state-space-models), for example, uses a single state space framework to implement SARIMAX, VARMAX, exponential smoothing, factor models, and various decompositions. While implemention of these models is in principle possible in PyMC using `pytensor.scan`, important details require attention relating to performance and JAX/Numba backend compatibility, including support for [linear algebra functions](https://github.com/pymc-devs/pytensor/issues/161), [scan performance with linear algebra operations](https://gist.github.com/jessegrabowski/acd3235833163943a11654d78a72f04b), and a high-performance Kalman Filter implementation. Solving these problems would pave the way for a state space sub-module for PyMC, similar to the guassian process module, that would allow users to easily model time series using linear state space.
+ 
+ ### Potential Mentors
+ -
+ -
+ 
+ ### Info
+ - Hours: 350
+ - Expected outcome: A PyMC module simiar to`pm.gp` that would allow users to construct performant state space models
+ - Skills required: Python; familiarity with `pytensor` and `pytensor.scan` or similar (`theano.scan`, `jax.lax.scan`); linear algebra; numba and jax; time series
+ - Difficulty: High
+
+
+
 ## Refactor step sampler API
 
 PyMC MCMC step samplers rely on global NumPy random seeding which can interfere with seeding behavior outside of PyMC internals. This project would aim to replace such use of global seeding by NumPy RandomState/RandomGenerators that must be passed locally to the functions that makes use of them. In addition, this also poses a good opportunity to refactor the general behavior of MCMC step samplers to be less stateful, and easier to interrupt / resume if users decide to do so (this can be useful in distributed / highly parallelized systems).
