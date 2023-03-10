@@ -208,8 +208,7 @@ This project will require learning how to parse [PyTensor](https://pytensor.read
 Linear state space models offer a general framework for implementing a huge number of time series models in PyMC. [Statsmodels](https://www.statsmodels.org/stable/examples/index.html#state-space-models), for example, uses a single state space framework to implement SARIMAX, VARMAX, exponential smoothing, factor models, and various decompositions. While implemention of these models is in principle possible in PyMC using `pytensor.scan`, important details require attention relating to performance and JAX/Numba backend compatibility, including support for [linear algebra functions](https://github.com/pymc-devs/pytensor/issues/161), [scan performance with linear algebra operations](https://gist.github.com/jessegrabowski/acd3235833163943a11654d78a72f04b), and a high-performance Kalman Filter implementation. Solving these problems would pave the way for a state space sub-module for PyMC, similar to the guassian process module, that would allow users to easily model time series using linear state space.
  
  ### Potential Mentors
- -
- -
+ - Jesse Grabowski
  
  ### Info
  - Hours: 350
