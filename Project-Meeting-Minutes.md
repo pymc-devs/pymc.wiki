@@ -2,6 +2,39 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
 --------------
 
+# Mar 3rd, 2023 (14:00 UTC)
+
+## Agenda
+1. Development updates
+    1. Release of PYMC
+2. Add a new sampler
+    1. https://github.com/symeneses/SBM/blob/main/notebooks/template.ipynb
+    2. Need to market the nutpie sampler
+    3. All contained within pm sample
+3. PyTensor fixes jax implementation of scan
+4. Add computational speedup dock
+    1. https://colab.research.google.com/drive/1gYEAJvjR4Gs5X3alc1JE6liCguXzrH2u?usp=sharing&authuser=6
+5. PyMCon Web Series
+    1. Ricardo
+    2. Advertise GSOC during PyMCon
+6. Tracebackend
+    1. It happened!
+    2. Replaced multitrace
+7. PyTensor
+    1. Encourage
+    2. No Pytensor users
+8. Do like the  Aesara devs are in twitter
+    1. Here’s a new contributor
+    2. We could get more exposure
+    3. Celebrating new PRs
+    4. New core members
+    5. More publicity to the development efforts
+    6. Ask Fernando about marketing
+9. Communications Repo for social media
+    1. Coordinating and a structure has to be setup
+    2. Create repo
+
+
 # Feb 3rd, 2023 (14:00 UTC)
 
 ## Attendees
