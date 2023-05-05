@@ -1,6 +1,16 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
---------------
+-------------
+
+
+# April 7th, 2023 (14:00 UTC)
+
+## Agenda
+1. “Friction points” when using PyMC (e.g., installation), particularly in production environments
+2. PyMCon reviews
+3. GSoC Projects
+    1. Review
+    2. Slot requests
 
 # Mar 3rd, 2023 (14:00 UTC)
 
