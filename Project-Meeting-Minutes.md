@@ -2,6 +2,18 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
 -------------
 
+# May 5th, 2023 (14:00 UTC)
+
+## Agenda
+1. Development updates
+2. GSoC Projects
+    1. Support for unselected projects
+3. PyMCon is going strong
+    1. May event is being planned
+4. Argentina Bayesian Meetup
+    1. Around August 1st through 3rd in Buenos Aires
+    2. Bayesian Conference in Santiago Del Estero 4th and 5th
+    3. Osvaldo, Tomas, Ravin, Oriol, Alex confirmed attendance. Anyone welcome
 
 # April 7th, 2023 (14:00 UTC)
 
