@@ -2,6 +2,40 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
 -------------
 
+# July 7th, 2023 (14:00 UTC)
+
+# Attendees
+- Christian, Ricardo, Thomas, Oriol and Larry
+
+# Agenda
+1. NSF grant
+    1. Grant for something like Numfocus, but we already have it
+    2. Community building events
+    3. Partnerships with companies and other OSS (scipy/ stan/ arviz)
+    4. Can’t be used for paying developers
+        1. But maybe hackathons / sprints
+        2. Documentation writing / maintenance
+        3. Community manager / social media person
+    5. Production / Commercial applications
+        1. Running on cloud platforms
+2. Development Updates
+    1. 5.6.0 is out!🎉
+    2. multivariate imputation (includes timeseries)
+    3. do/observe operator in pymc-experimental 
+        1. Hopefully merged in 1-2 months
+        2. Gotta fix some other things and make sure the base functionality FunctionGraph is robust and flexible enough
+    4. PyTensor blockwise almost ready → Vectorization of Pytensor grahs and arbitrarily batched multivariate distributions
+3. GSoC Project Updates
+4. Numfocus grants for the rejected GSoC projects
+5. Userbase is growing as seen by PyPI downloads, GH Stars and questions on Discourse
+    1. Interest in JAX
+    2. Should integrate more with BlackJax inference algorithms
+6. PyMCon Updates
+    1. Big thanks for Purna for generating so much excitement
+    2. August event will be a CFP workshop hosted by Ravin
+    3. September likely causal inference, hosted by Thomas and Ben (who need to confirm)
+    4. Some discussion of an end-of-year review of 2023 PyMCon events
+
 # May 5th, 2023 (14:00 UTC)
 
 ## Agenda
