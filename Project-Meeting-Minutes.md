@@ -2,6 +2,16 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
 -------------
 
+# August 4th, 2023 (14:00 UTC)
+
+
+## Agenda
+1. POSE grant update
+2. Development Updates
+3. Numfocus grants?
+4. GSoC Project Home Stretch
+5. PyMCon Updates
+
 # July 7th, 2023 (14:00 UTC)
 
 # Attendees
