@@ -2,6 +2,19 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
 -------------
 
+# September 1, 2023 (14:00 UTC)
+
+## Agenda
+1. POSE grant update
+2. Development Updates
+    1. Do/Observe (we can discuss as much as you want)
+3. NumFOCUS resubmission
+    1. Deadline Sept 8
+4. GSoC Wrapup
+    1. Should we do an internal presentation?
+5. PyMCon Updates
+
+
 # August 4th, 2023 (14:00 UTC)
 
 
