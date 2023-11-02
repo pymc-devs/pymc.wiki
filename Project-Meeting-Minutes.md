@@ -2,6 +2,10 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
 -------------
 
+# October 2023
+
+No meeting
+
 # September 1, 2023 (14:00 UTC)
 
 ## Agenda
