@@ -1,6 +1,6 @@
-## Set up environment for JAX sampling with GPU supports in PyMC v4
+## Set up environment for JAX sampling with GPU supports in PyMC
 
-This guide show the steps to set-up and run JAX sampling with GPU supports in PyMC v4. The step-by-step as follow:
+This guide show the steps to set-up and run JAX sampling with GPU supports in PyMC. The step-by-step as follow:
 
 ## 1. Install Ubuntu 20.04.4 LTS (Focal Fossa)
 
@@ -27,9 +27,9 @@ Following the Jax's [guidelines](https://github.com/google/jax#pip-installation-
 
 ```
 pip install --upgrade pip
-# Installs the wheel compatible with CUDA 11 and cuDNN 8.2 or newer.
+# Installs the wheel compatible with CUDA 12 and cuDNN 8.2 or newer.
 # Note: wheels only available on linux.
-pip install --upgrade "jax[cuda]" -f https://storage.googleapis.com/jax-releases/jax_releases.html
+pip install -U "jax[cuda12_pip]" -f https://storage.googleapis.com/jax-releases/jax_cuda_releases.html
 ```
 
 #### Check if GPU device is available in Jax
@@ -43,6 +43,4 @@ In [3]: jax.devices()
 Out[3]: [GpuDevice(id=0, process_index=0)]
 ```
 
-That's it. We have successfully installed Jax with GPU support. Now, we can run Jax-based sampling `pm.sampling_jax.sample_numpyro_nuts(...)` in PyMC v4 with the GPU capability.
-
-Cheers!
+That's it. We have successfully installed Jax with GPU support. Now, we can run JAX-based sampling `pm.sample(nuts_sampler="numpyro", ...)` in PyMC with the GPU capability.
