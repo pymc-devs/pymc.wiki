@@ -2,6 +2,19 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
 -------------
 
+# November 3, 2023 (14:00 UTC)
+
+## Attendees
+- Chris, Thomas, Christian, Alex, Fernando
+
+## Agenda
+1. CZI grant update
+    1. Applications due Dec. 5
+2. November Docathon (Nov. 17)
+3. Development Updates
+4. Remove stuff from Root namespace: https://github.com/pymc-devs/pymc/pull/6973
+5. PyMCon Updates
+
 # October 2023
 
 No meeting
