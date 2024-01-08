@@ -36,20 +36,6 @@ Implementing new backends (e.g. `xarray` or Dask) in McBackend and benchmarking 
 * Skills required: Python, NumPy, ArviZ/xarray
 * Difficulty: Easy
 
-## Better tools to interpret complex regression models 
-
-Bambi allows building Generalized Linear Models for Location, Scale, and Shape. The interpretation of parameter estimates can be challenging, especially when the model contains several predictors of different nature, possibly transformed, and model parameters are modified with link functions. To simplify the understanding, researchers often prefer to concentrate on simpler and easily interpretable quantities and visualizations. However, calculating these quantities and their standard errors is both time-consuming and non-trivial.  [Bambi](https://bambinos.github.io/bambi/) currently has some [visualization features](https://github.com/bambinos/bambi/pull/517)  currently has some visualization features to aid in comprehending model predictions, and this plan aims to enhance these features. A useful reference for our goals is the R library [marginaleffects](https://vincentarelbundock.github.io/marginaleffects/index.html).
-
-### Potential mentors:
-* Tomás Capretto
-* Osvaldo Martin
-
-### Info
-* Hours: 350
-* Expected outcome: An implementation of one or more plotting functions to aid in the interpretation of Bambi's models
-* Skills required: Python, Matplotlib, familiarity with generalized linear models, 
-* Difficulty: Medium
-
 ## Fast Exact Gaussian Processes 
 
 While flexible and elegant, Gaussian processes are notoriously poor at scaling with larger datasets, necessitating the use of approximations. With the new PyTensor backend, there is now an opportunity to implement newer exact algorithms for fitting GPs that leverage GPUs. The [Black Box Matrix-Matrix algorithm](https://proceedings.neurips.cc/paper/2018/file/27e8e17134dd7083b050476733207ea1-Paper.pdf) is one example of this, and is currently only available in GPyTorch. 
