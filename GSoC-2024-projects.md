@@ -2,7 +2,7 @@
 
 New contributors should first read the [contributing guide](https://www.pymc.io/projects/docs/en/latest/contributing/index.html) and learn the basics of [PyTensor](https://github.com/pymc-devs/pytensor). Also they should read through some of the [examples](https://docs.pymc.io/projects/examples/en/latest/) in the [PyMC docs](https://docs.pymc.io). 
 
-To be considered as a GSoC student, you should make a PR to PyMC. It can be something small, like a doc fix or simple bug fix. Some beginner friendly issues can be found [here](https://github.com/pymc-devs/pymc/labels/beginner%20friendly). 
+To be considered as a GSoC student, you should make a PR to PyMC / PyTensor. It can be something small, like a doc fix or simple bug fix. Some beginner friendly issues can be found [here](https://github.com/pymc-devs/pymc/labels/beginner%20friendly). 
 
 If you are a student interested in participating, please contact us [via our Discourse site](https://discourse.pymc.io/).
 
@@ -13,6 +13,29 @@ Below there is a list of possible topics for your GSoC project, we are also open
 Keep in mind that these are only ideas and that some of them can't be completely solved in a single GSoC project.
 When writing your proposal, choose some specific tasks and make sure your proposal is adequate for the GSoC time commitment. 
 **We expect all projects to be 350h projects**, if you'd like to be considered for a 175h project you _must_ reach out on [Discourse](https://discourse.pymc.io/).  We will not accept 175h applications from people with whom we haven't discussed their time commitments before submitting the application.
+
+
+## Add PyTorch backend to PyTensor
+
+PyMC uses [PyTensor](https://pytensor.readthedocs.io/en/latest/) as its computational backend. PyTensor can convert a computational graph into C-code, JAX, and Numba, functions, depending on the user needs. This allows interoperability with different libraries from different ecosystems, like RUST nutpie NUTS sampling (via the Numba backend), or JAX-based sampling and model building (via Numpyro, blackjax and wrapping of arbitrary JAX Ops) and, of course, PyMC (mostly via the C-backend).
+
+We would like to explore PyTorch as a new backend. Being one of the most popular ML frameworks in the Python ecosystem, this would provide a bridge between the large PyTorch ecosystem and PyTensor/PyMC. Linking to PyTorch would further facilitate the usage of GPU hardware, that is currently only available to PyTensor users via the JAX backend. The recent addition of static graph compilation in PyTensor may also provide an alternative high-level bridge to the promising [IREE](https://iree.dev/) compiler, possibly with fewer/distinct constraints than those currently imposed from JAX (like static shapes, and fixed length looping).
+
+The existing infrastructure for the [Numba and JAX backends](https://pytensor.readthedocs.io/en/latest/extending/creating_a_numba_jax_op.html) should provide an good blueprint for adding the PyTorch.  An AI generated PR was opened sometime ago, that may be helpful (or safe to ignore completely): https://github.com/pymc-devs/pytensor/pull/457
+
+The Project would consist on an early proof-of-concept transpilation of a small PyTensor graph composed of a handful of Operations to PyTorch. Work will be needed to assess the specific requirements of the PyTorch backend, regarding complex operations like looping, and specialized variable types like random-number generators and sparse tensors. The goal of the project is not to implement a full PyTorch coverage of the current PyTensor offerings, but rather, implement the foundational work that would guide further community contributions to this aim.
+
+As such, this project should also have a strong focus on developer-facing documentation and long-term planning of milestones. Engagement with the growing PyTensor developer community would be highly commendable!
+
+
+### Potential mentors:
+* Ricardo Vieira
+
+### Info
+* Hours: 350
+* Expected outcome: Initial framework for linking to PyTorch from PyTensor.
+* Skills required: Python, PyTorch
+* Difficulty: Medium
 
 
 ## Replace backends with McBackend
@@ -89,105 +112,6 @@ This project will require interacting with [PyTensor](https://pytensor.readthedo
 * Rob Zinkov
 
 
-## Support automatic derivation of arbitrary censoring logp
-
-PyMC can automatically derive the logp of certain censoring processes such as left and/or right censoring, and rounding. This project would extend the ability to arbitrary forms of censoring of which left/right and rounding are just special cases. This would include interval censoring and binning.
-
-<details>
- <summary>Expand for a more detailed description of the project</summary>
-
-PyMC `logprob` sub-module allows the automatic derivation of logp from expressions like `pm.math.exp(pm.Normal.dist())` which corresponds to a `pm.LogNormal.dist()`. Mathematically, this represents a one-to-one transformation from one domain (real) to another (positive real). More complex probability distributions can be created by mapping arbitrary portions of the domain to new domains. Such mappings need not always be one-to-one. 
-
-For example `pm.math.clip(pm.Normal.dist(), -1, +1)` maps everything to the left of `-1` to `-1`, everything to the right of `+1` to `+1`, and everything in between to the original domain. PyMC understands this expression corresponds to a [Censoring process](https://en.wikipedia.org/wiki/Censoring_(statistics)) and is able to infer the correct logp. This is used by [pm.Censored](https://www.pymc.io/projects/docs/en/stable/api/distributions/generated/pymc.Censored.html), to obtain Censored versions of any distributions for which the `logcdf` method is implemented.
-
-```python
-import pymc as pm
-
-x = pm.Normal.dist()
-print(pm.logp(x, -1).eval())  # -1.4189385332046727
-
-x_censored = pm.math.clip(x, -1, 1)
-print(pm.logp(x_censored, -1).eval())  # -1.8410216711108427
-```
-
-The goal of this project is to extend the class of censoring graphs that can be understood by PyMC. For instance in interval censoring, the values between (a, b) are censored, but outside this range the values can be perfectly observed (this is the reverse of what `pm.math.clip` does). Such process can be expressed by:
-
-```python
-import numpy as np
-
-a = -1
-b = 1
-censoring_encoding = 0
-
-x = pm.Normal.dist()
-x_censored = pm.math.switch(
-    pm.math.and_(x > a, x < b), 
-    censoring_encoding, 
-    x,
-)
-pm.logp(x_censored, 0.0)  # NotImplementedError: PyMC could not infer logp of input variable
-```
-
-The goal would be to make PyMC understand this type of graphs and generate the correct logp expressions. Extra challenge comes from understanding equivalent graphs. All the following represent the same interval censoring process, and should evaluate to equivalent logp expressions:
-
-```python
-x_censored = pm.math.switch(
-  pm.math.and_(x > a, x < b), 
-  interval_encoding, 
-  x,
-)
-
-x_censored = pm.math.switch(
-  x < a, 
-  x, 
-  pm.math.switch(
-    x < b,
-    interval_encoding, 
-    x,
-)
-
-x_censored = pm.math.switch(
-  x < b, 
-  pm.math.switch(
-    x < a,
-    x,
-    interval_encoding, 
-  ),
-  x,
-)
-```
-
-Finally, such process needs not be restricted to one single encoding value. The subsequent graph maps x to -1 when it is below, a, and to 1 when it is above b, but leaves x unchanged in between:
-
-```python
-x = pm.Normal.dist()
-x_censored = pm.math.switch(
-  x < a,
-  -1,
-  pm.math.switch(
-    x < b,
-    x,
-    1,
-  ),
-)
-```
-
-Note: We could have an arbitrary number of non-overlapping cutoff points and encoding codes. An example of this type of process is shown in the [binning pymc-example](https://www.pymc.io/projects/examples/en/latest/case_studies/binning.html)
-
-</details>
-
-This project will require learning how to parse [PyTensor](https://pytensor.readthedocs.io/en/latest/) graphs, which is the backend used by PyMC. See https://www.pymc.io/projects/docs/en/v5.0.2/learn/core_notebooks/pymc_pytensor.html for more details. An understanding of probability theory is helpful but not a requirement (you can learn as you go)
-
-### Info
-* Hours: 350
-* Expected outcome: PyMC logprob submodule will understand arbitrary censoring encoding models.
-* Skills required: Python, statistics
-* Difficulty: High
-
-### Potential mentors:
-* Ricardo Vieira
-* Larry Dong
-
 
 ## General framework for linear state space models
  
@@ -201,32 +125,3 @@ Linear state space models offer a general framework for implementing a huge numb
  - Expected outcome: A PyMC module simiar to`pm.gp` that would allow users to construct performant state space models
  - Skills required: Python; familiarity with `pytensor` and `pytensor.scan` or similar (`theano.scan`, `jax.lax.scan`); linear algebra; numba and jax; time series
  - Difficulty: High
-
-
-
-## Refactor step sampler API
-
-PyMC MCMC step samplers rely on global NumPy random seeding which can interfere with seeding behavior outside of PyMC internals. This project would aim to replace such use of global seeding by NumPy RandomState/RandomGenerators that must be passed locally to the functions that makes use of them. In addition, this also poses a good opportunity to refactor the general behavior of MCMC step samplers to be less stateful, and easier to interrupt / resume if users decide to do so (this can be useful in distributed / highly parallelized systems).
-
-Related items:
-* https://github.com/pymc-devs/pymc/issues/4301
-* https://github.com/pymc-devs/pymc/issues/5093
-* https://github.com/pymc-devs/pymc/issues/5164
-* https://github.com/pymc-devs/pymc/issues/5378
-* https://discourse.pymc.io/t/weird-random-number-generation-pattern-after-training-a-pymc3-model/8875
-
-Example PR that removed global seeding from SMC samplers:
-* https://github.com/pymc-devs/pymc/pull/5131/files
-
-Discussion on making step methods less stateful:
-* https://github.com/pymc-devs/pymc/discussions/5398
-
-### Potential mentors:
-* Ricardo Vieira
-
-### Info
-* Hours: 350
-* Expected outcome: A more consistent step method API
-* Skills required: Python, statistics
-* Difficulty: Low
-
