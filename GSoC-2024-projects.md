@@ -113,15 +113,21 @@ This project will require interacting with [PyTensor](https://pytensor.readthedo
 
 
 
-## General framework for linear state space models
+## Implement New Statespace Models
  
-Linear state space models offer a general framework for implementing a huge number of time series models in PyMC. [Statsmodels](https://www.statsmodels.org/stable/examples/index.html#state-space-models), for example, uses a single state space framework to implement SARIMAX, VARMAX, exponential smoothing, factor models, and various decompositions. While implemention of these models is in principle possible in PyMC using `pytensor.scan`, important details require attention relating to performance and JAX/Numba backend compatibility, including support for [linear algebra functions](https://github.com/pymc-devs/pytensor/issues/161), [scan performance with linear algebra operations](https://gist.github.com/jessegrabowski/acd3235833163943a11654d78a72f04b), and a high-performance Kalman Filter implementation. Solving these problems would pave the way for a state space sub-module for PyMC, similar to the guassian process module, that would allow users to easily model time series using linear state space.
+Linear state space models offer a general framework for implementing a huge number of time series models in PyMC. PyMC-Experimental currently has a [statespace module](https://www.pymc.io/projects/experimental/en/latest/statespace/models.html) that implements SARIMAX, VARMAX, and structural models. The module helps users with estimation, forecasting, and causal analysis using these models.
+
+Currently the module does not match all statespace models offered in the [statsmodels.tsa.statespace](https://www.statsmodels.org/dev/statespace.html#models-and-estimation) module. In particular, [dynamic factor models](https://www.statsmodels.org/dev/statespace.html#dynamic-factor-models) and [https://www.statsmodels.org/dev/statespace.html#linear-exponential-smoothing-models](linear exponential smoothing models). This project could implement one or both of these models in the existing statespace framework.
+
+In addition, the project would produce an example notebook showing how to do analysis with the new model, similar to the [https://github.com/pymc-devs/pymc-experimental/blob/main/notebooks/SARMA%20Example.ipynb](SARIMAX notebook)found here.
+
+This project will require interacting with [PyTensor](https://pytensor.readthedocs.io/en/latest/), which is the backend used by PyMC. See https://www.pymc.io/projects/docs/en/v5.0.2/learn/core_notebooks/pymc_pytensor.html for more details. An understanding of time series analysis is also helpful, but not a requirement (you can learn as you go).
  
  ### Potential Mentors
  - Jesse Grabowski
  
  ### Info
  - Hours: 350
- - Expected outcome: A PyMC module simiar to`pm.gp` that would allow users to construct performant state space models
- - Skills required: Python; familiarity with `pytensor` and `pytensor.scan` or similar (`theano.scan`, `jax.lax.scan`); linear algebra; numba and jax; time series
- - Difficulty: High
+ - Expected outcome: New statespace model(s) in the `pymc_experimental.statespace` module
+ - Skills required: Python; time series econometrics
+ - Difficulty: Medium
