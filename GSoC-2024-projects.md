@@ -95,7 +95,7 @@ A non-trivial example using this functionality in a multiple changepoint model c
 
 This functionality is for now restricted to Bernoulli, Categorical and DiscreteUniform distributions. This project would extend it to truncated versions of other discrete distributions like TruncatedBinomial or TruncatedPoisson.
 
-Secondly, this project would develop functionality to automatically recover marginalized variables after MCMC sampling. A manual implementation of this process is shown in the gist above. Note that in that gist we approximate the recovery by taking argmax(p) instead of sampling categorical(p). This was just for the sake of simplicity, although many times the posterior is so peaked that argmax(p) is valid enough.
+Secondly, this project would extend the recover marginals method to also handle these truncated distributions.
 
 This project could also contribute a pymc-example showcasing the new functionality.
 
@@ -105,7 +105,7 @@ This project will require interacting with [PyTensor](https://pytensor.readthedo
 * Hours: 350
 * Expected outcome: MarginalModel will allow marginalization of truncated discrete variables and will offer utility to recover marginalized variables.
 * Skills required: Python, Probability
-* Difficulty: High
+* Difficulty: Medium
 
 ### Potential mentors:
 * Ricardo Vieira
