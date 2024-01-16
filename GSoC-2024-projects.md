@@ -71,11 +71,11 @@ While flexible and elegant, Gaussian processes are notoriously poor at scaling w
 * Hours: 350
 * Expected outcome: An implementation of the Black Box Matrix-Matrix algorithm in PyMC
 * Skills required: Python, statistics, GPs
-* Difficulty: Medium
+* Difficulty: Hard
 
 ## Spatial modeling
 
-This project will improve PyMCs support for modeling spatial processes.  There are many possible algorithms one may choose to work on, such as Gaussian process based methods for point processes like [Nearest Neighbor GPs](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5927603/) or the Vecchia approximation, and models that are types of Gaussian Markov Random Fields, like CAR, ICAR and BYM models.  Implementions of these can be found in the R package [CARBayes](https://cran.r-project.org/web/packages/CARBayes/vignettes/CARBayes.pdf) and [INLA](https://www.r-inla.org/).  Past work in PyMC has shown promising results and this project would build on that. 
+This project will build on previous GSoC projects to continue improving PyMCs support for modeling spatial processes.  There are many possible algorithms one may choose to work on, such as Gaussian process based methods for point processes like [Nearest Neighbor GPs](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5927603/) or the Vecchia approximation, and models that are types of Gaussian Markov Random Fields, like CAR, ICAR and BYM models.  Implementations of these can be found in the R package [CARBayes](https://cran.r-project.org/web/packages/CARBayes/vignettes/CARBayes.pdf) and [INLA](https://www.r-inla.org/).  
 
 ### Potential mentors:
 * Bill Engels
