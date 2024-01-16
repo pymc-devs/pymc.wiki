@@ -38,6 +38,21 @@ As such, this project should also have a strong focus on developer-facing docume
 * Difficulty: Medium
 
 
+## Improve PyTensor linear algebra support
+
+PyMC uses [PyTensor](https://pytensor.readthedocs.io/en/latest/) as its computational backend. PyTensor can convert a computational graph into C-code, JAX, and Numba, functions, depending on the user needs.  Pytensor also [automatically applies graph rewrites](https://pytensor.readthedocs.io/en/latest/optimizations.html) to improve code efficiency and numerical stability.  These range from simple, `a / a -> 1` to more sophisticated, like `inv(A) b -> solve(A, b)`.  The recent CoLA package and [paper](https://arxiv.org/abs/2309.03060) give a roadmap for graph rewrites and optimizations that exploit matrix structure.  This project would dramatically speed up many model families in PyMC, like state space models, time series, Gaussian processes, and other spatio-temporal models.  This project is related to the Fast Exact GP project.
+
+### Potential mentors:
+* Bill Engels
+*
+
+### Info
+* Hours: 350
+* Expected outcome: Improvement to PyTensors linear algebra functionality
+* Skills required: Python, linear algebra
+* Difficulty: Medium
+
+
 ## Replace backends with McBackend
 By default PyMC aggregates samples in an in-memory backend using NumPy, but there are interesting scenarios where other backends make sense.
 For example, a direct storage to disk, or into a remote database.
