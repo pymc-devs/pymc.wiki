@@ -44,7 +44,7 @@ PyMC uses [PyTensor](https://pytensor.readthedocs.io/en/latest/) as its computat
 
 ### Potential mentors:
 * Bill Engels
-*
+* Jesse Grabowski
 
 ### Info
 * Hours: 350
