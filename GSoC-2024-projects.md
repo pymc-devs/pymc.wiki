@@ -14,6 +14,15 @@ Keep in mind that these are only ideas and that some of them can't be completely
 When writing your proposal, choose some specific tasks and make sure your proposal is adequate for the GSoC time commitment. 
 **We expect all projects to be 350h projects**, if you'd like to be considered for a 175h project you _must_ reach out on [Discourse](https://discourse.pymc.io/).  We will not accept 175h applications from people with whom we haven't discussed their time commitments before submitting the application.
 
+1. [Add PyTorch backend to PyTensor](#Add-PyTorch-backend-to-PyTensor)
+1. [Improve PyTensor linear algebra support](#Improve-PyTensor-linear-algebra-support)
+1. [Replace backends with McBackend](#Replace-backends-with-McBackend)
+1. [Fast Exact Gaussian Processes](#Fast-Exact-Gaussian-Processes)
+1. [Spatial modeling](#Spatial-modeling)
+1. [Extend automatic marginalization functionality in PyMC-experimental](#Extend-automatic-marginalization-functionality-in-PyMC-experimental)
+1. [Implement New Statespace Models](#Implement-New-Statespace-Models)
+
+***
 
 ## Add PyTorch backend to PyTensor
 
@@ -35,7 +44,7 @@ As such, this project should also have a strong focus on developer-facing docume
 * Hours: 350
 * Expected outcome: Initial framework for linking to PyTorch from PyTensor.
 * Skills required: Python, PyTorch
-* Difficulty: Medium
+* Difficulty: Hard
 
 
 ## Improve PyTensor linear algebra support
@@ -102,30 +111,32 @@ This project will build on previous GSoC projects to continue improving PyMCs su
 * Skills required: Python, statistics, GPs
 * Difficulty: Medium
 
-## Extend automatic discrete marginalization functionality in PyMC-experimental
+## Extend automatic marginalization functionality in PyMC-experimental
 
-PyMC-Experimental includes a specialized PyMC [MarginalModel](https://github.com/pymc-devs/pymc-experimental/blob/main/pymc_experimental/marginal_model.py) subclass that can marginalize finite discrete univariate variables from the logp for more efficient MCMC sampling. 
+PyMC-Experimental includes a specialized PyMC [MarginalModel](https://github.com/pymc-devs/pymc-experimental/blob/main/pymc_experimental/marginal_model.py) subclass that can marginalize (and recover) finite discrete univariate variables for more efficient MCMC sampling. Recently we also added support for marginalization of [DiscreteMarkovChain](https://github.com/pymc-devs/pymc-experimental/pull/257), yielding automatically derived HiddenMarkovModels. 
 
 A non-trivial example using this functionality in a multiple changepoint model can be found in [this gist](https://gist.github.com/ricardoV94/f986686ce86511b293c5dd6be374e51d)
 
-This functionality is for now restricted to Bernoulli, Categorical and DiscreteUniform distributions. This project would extend it to truncated versions of other discrete distributions like TruncatedBinomial or TruncatedPoisson.
+This project would aim to extend this functionality in several ways:
+1. Support marginalization of [truncated](https://www.pymc.io/projects/docs/en/stable/api/distributions/truncated.html) versions of other discrete distributions like Truncated Binomial or Truncated Poisson.
+2. Support marginalization of variables with closed form solution such as `Beta + Binomial = BetaBinomial`
+3. Support marginalization of HMM models defined via Scan operations
+4. Integrate automatic marginalization with automatic [probability derivation](), rendering the `MarginalModel` class unnecessary.
+5. Contribute new pymc-examples showcasing the new/existing functionality.
 
-Secondly, this project would extend the recover marginals method to also handle these truncated distributions.
-
-This project could also contribute a pymc-example showcasing the new functionality.
+These points are suggestions and not an exhaustive list. Not all points must be tackled in the proposed project.
 
 This project will require interacting with [PyTensor](https://pytensor.readthedocs.io/en/latest/), which is the backend used by PyMC. See https://www.pymc.io/projects/docs/en/v5.0.2/learn/core_notebooks/pymc_pytensor.html for more details. An understanding of probability theory is helpful but not a requirement (you can learn as you go)
 
 ### Info
 * Hours: 350
-* Expected outcome: MarginalModel will allow marginalization of truncated discrete variables and will offer utility to recover marginalized variables.
+* Expected outcome: Extend the functionality of MarginalModel and, ultimately, deprecate it so that PyMC users can benefit from it without having to engage with a Model subclass.
 * Skills required: Python, Probability
-* Difficulty: Medium
+* Difficulty: Hard
 
 ### Potential mentors:
 * Ricardo Vieira
 * Rob Zinkov
-
 
 
 ## Implement New Statespace Models
