@@ -70,7 +70,7 @@ This enables sampling of very big models, and when used with its [ClickHouse](ht
 
 A GSoC project could explore different directions in this area:
 * Streaming/dashboarding visualizations of live MCMC with inspiration from [this PyMCon presentation](https://discourse.pymc.io/t/automatic-transformation-of-bayesian-probabilistic-models-into-interactive-visualizations-by-evdoxia-taka/6015) and [this STAN project](https://github.com/stan-dev/httpstan).
-* Implementing an `xarray`/HDF5 backend that writes data to disk as an alternative to streaming to a database. This could enable sparse read operations if the HDF5 has the same structure as the one written by ArviZ.
+* Implementing an HDF5 backend that writes data to disk as an alternative to streaming to a database. This could enable sparse read operations if the HDF5 has the same structure as the one written by ArviZ.
 * Extending McBackend API to make it more powerful/convenient, for example as described in [this Discourse post](https://discourse.pymc.io/t/mcbackend-memory-fail/13653/4?u=michaelosthege).
 * Prototyping how a [PyArrow](https://arrow.apache.org/docs/python/index.html) backend could be implemented, thereby enabling interop with non-Python samplers such as [`nutpie`](https://github.com/pymc-devs/nutpie).
 * Refactoring of the step method interfaces to be more standardized and stateless, thereby paving the road for making MCMCs resumable.
