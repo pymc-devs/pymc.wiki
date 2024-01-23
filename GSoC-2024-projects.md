@@ -16,7 +16,7 @@ When writing your proposal, choose some specific tasks and make sure your propos
 
 1. [Add PyTorch backend to PyTensor](#Add-PyTorch-backend-to-PyTensor)
 1. [Improve PyTensor linear algebra support](#Improve-PyTensor-linear-algebra-support)
-1. [Replace backends with McBackend](#Replace-backends-with-McBackend)
+1. [Extending McBackend related features](#Extending-McBackend-related-features)
 1. [Fast Exact Gaussian Processes](#Fast-Exact-Gaussian-Processes)
 1. [Spatial modeling](#Spatial-modeling)
 1. [Extend automatic marginalization functionality in PyMC-experimental](#Extend-automatic-marginalization-functionality-in-PyMC-experimental)
@@ -63,26 +63,34 @@ PyMC uses [PyTensor](https://pytensor.readthedocs.io/en/latest/) as its computat
 * Difficulty: Medium
 
 
-## Replace backends with McBackend
-By default PyMC aggregates samples in an in-memory backend using NumPy, but there are interesting scenarios where other backends make sense.
-For example, a direct storage to disk, or into a remote database.
-McBackend sets out to standardize these "MCMC sample storage backends" and has built-in support for conversion to [ArviZ `InferenceData`](https://arviz-devs.github.io/arviz/).
+## Extending McBackend related features
 
-This project is about evolving the interface/schema of McBackend to apply to SMC, prior and posterior predictive sampling, and exploring options for interoperability with [nutpie](https://github.com/pymc-devs/nutpie).
-This includes refactoring of the step method interface and how sampler stats are handled to be more compatible with McBackend datastructures.
-Implementing new backends (e.g. `xarray` or Dask) in McBackend and benchmarking their performance is also within the scope of this project.
+Since v5.1.1, PyMC has optional support for using [McBackend](https://github.com/pymc-devs/mcbackend) as a storage backend for MCMC draws & stats during sampling.
+This enables sampling of very big models, and when used with its [ClickHouse](https://clickhouse.com/) backend, also live streaming of draws & stats to a high-performance database.
+
+A GSoC project could explore different directions in this area:
+* Streaming/dashboarding visualizations of live MCMC with inspiration from [this PyMCon presentation](https://discourse.pymc.io/t/automatic-transformation-of-bayesian-probabilistic-models-into-interactive-visualizations-by-evdoxia-taka/6015) and [this STAN project](https://github.com/stan-dev/httpstan).
+* Implementing an `xarray`/HDF5 backend that writes data to disk as an alternative to streaming to a database. This could enable sparse read operations if the HDF5 has the same structure as the one written by ArviZ.
+* Extending McBackend API to make it more powerful/convenient, for example as described in [this Discourse post](https://discourse.pymc.io/t/mcbackend-memory-fail/13653/4?u=michaelosthege).
+* Prototyping how a [PyArrow](https://arrow.apache.org/docs/python/index.html) backend could be implemented, thereby enabling interop with non-Python samplers such as [`nutpie`](https://github.com/pymc-devs/nutpie).
+* Refactoring of the step method interfaces to be more standardized and stateless, thereby paving the road for making MCMCs resumable.
+
+When writing an application for this project, please make it clear which direction you would like to focus on and why.
+Also we'll expect you to have done a little hands-on with the McBackend interface yourself, for example by using it with one of your models.
 
 ### Potential mentors:
 * Michael Osthege
 * Colin Carroll
 * Osvaldo Martin
+* Adrian Seyboldt
 
 ### Info
 
-* Hours: 175
-* Expected outcome: Refactoring of step method interfaces, overhaul of MultiTrace interface, removal of BaseTrace and InferenceDataConverter.
+* Hours: 350
+* Expected outcome: Addition of new features, or performance improvements that strengthen the position & visibility of PyMC as the go-to library for running Bayesian inference.
 * Skills required: Python, NumPy, ArviZ/xarray
-* Difficulty: Easy
+* Difficulty: Moderate
+
 
 ## Fast Exact Gaussian Processes 
 
