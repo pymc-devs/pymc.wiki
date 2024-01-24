@@ -17,7 +17,7 @@ When writing your proposal, choose some specific tasks and make sure your propos
 1. [Add PyTorch backend to PyTensor](#Add-PyTorch-backend-to-PyTensor)
 1. [Improve PyTensor linear algebra support](#Improve-PyTensor-linear-algebra-support)
 1. [Extending McBackend related features](#Extending-McBackend-related-features)
-1. [Fast Exact Gaussian Processes](#Fast-Exact-Gaussian-Processes)
+1. [Pathfinder variational inference](#Pathfinder-variational-inference)
 1. [Spatial modeling](#Spatial-modeling)
 1. [Extend automatic marginalization functionality in PyMC-experimental](#Extend-automatic-marginalization-functionality-in-PyMC-experimental)
 1. [Implement New Statespace Models](#Implement-New-Statespace-Models)
@@ -93,19 +93,18 @@ Also we'll expect you to have done a little hands-on with the McBackend interfac
 * Difficulty: Moderate
 
 
-## Fast Exact Gaussian Processes 
+## Pathfinder Variational Inference 
 
-While flexible and elegant, Gaussian processes are notoriously poor at scaling with larger datasets, necessitating the use of approximations. With the new PyTensor backend, there is now an opportunity to implement newer exact algorithms for fitting GPs that leverage GPUs. The [Black Box Matrix-Matrix algorithm](https://proceedings.neurips.cc/paper/2018/file/27e8e17134dd7083b050476733207ea1-Paper.pdf) is one example of this, and is currently only available in GPyTorch. 
+I propose the implementation of the Pathfinder algorithm for variational inference in PyMC. The Pathfinder algorithm is a recent advancement in the field of approximate Bayesian inference, offering a scalable and efficient approach for approximating posterior distributions. Integrating this algorithm into PyMC, a popular probabilistic programming library, would provide users with a powerful tool for conducting Bayesian inference on complex models. The Pathfinder algorithm's ability to handle high-dimensional parameter spaces and large datasets makes it particularly well-suited for applications where traditional Markov chain Monte Carlo methods may be computationally expensive or impractical. This addition to PyMC would enhance its capabilities, making it more versatile and accessible for a broader range of Bayesian modeling scenarios.
 
 ### Potential mentors:
-* Bill Engels
 * Chris Fonnesbeck
 
 ### Info
 * Hours: 350
-* Expected outcome: An implementation of the Black Box Matrix-Matrix algorithm in PyMC
-* Skills required: Python, statistics, GPs
-* Difficulty: Hard
+* Expected outcome: An implementation of the Pathfinder algorithm in PyMC
+* Skills required/preferred: Python, JAX, statistics, optimization
+* Difficulty: Moderate
 
 ## Spatial modeling
 
