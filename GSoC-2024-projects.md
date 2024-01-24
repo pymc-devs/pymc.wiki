@@ -21,6 +21,7 @@ When writing your proposal, choose some specific tasks and make sure your propos
 1. [Spatial modeling](#Spatial-modeling)
 1. [Extend automatic marginalization functionality in PyMC-experimental](#Extend-automatic-marginalization-functionality-in-PyMC-experimental)
 1. [Implement New Statespace Models](#Implement-New-Statespace-Models)
+1. [Improve BART performance](#Improve-BART-performance)
 
 ***
 
@@ -165,4 +166,22 @@ This project will require interacting with [PyTensor](https://pytensor.readthedo
  - Hours: 350
  - Expected outcome: New statespace model(s) in the `pymc_experimental.statespace` module
  - Skills required: Python; time series econometrics
+ - Difficulty: Medium
+
+
+## Improve BART performance
+ 
+Bayesian Additive Regression Trees ([BART](https://arxiv.org/abs/2206.03619)) is a non-parametric regression model based on the sum of simple decision trees. In practice, it has been proven to be useful, for its flexibility and good statistical results even with minimal user intervention. In PyMC, we can create BART models through the [PyMC-BART](https://www.pymc.io/projects/bart/en/latest/) extension. This allows to include BART as components of other models. In this project we aim to increase the computational performance of BART, both increasing its speed and reducing the memory footprint. The exact approach is open to discussion. While, they may be room for significant optimization at the Python/NumPy/Numba code level. More ggressive approachs may be more productive. For instance cythonization of the tree-structures used by PyMC-BART, this is the approach used by Scikit-learn for its tree-based methods. But other options can be discussed too. Or reimplementation in a language like Rust, see [here](https://github.com/elanmart/rust-pgbart) for an outdated version of PyMC-BART ported to rust).
+
+In addition, the project would produce at least one example notebook showing how to analyze data with PyMC-BART.
+
+ 
+ ### Potential Mentors
+ - Osvaldo Martin
+ - Christopher Fonnesbeck
+ 
+ ### Info
+ - Hours: 350
+ - Expected outcome: A more performant version of PyMC-BART
+ - Skills required: Python (and maybe familiarly with Cython, Numba, Rust)
  - Difficulty: Medium
