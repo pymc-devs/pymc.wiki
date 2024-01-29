@@ -22,6 +22,7 @@ When writing your proposal, choose some specific tasks and make sure your propos
 1. [Extend automatic marginalization functionality in PyMC-experimental](#Extend-automatic-marginalization-functionality-in-PyMC-experimental)
 1. [Implement New Statespace Models](#Implement-New-Statespace-Models)
 1. [Improve BART performance](#Improve-BART-performance)
+1. [Improve log-probability inference of order statistics](#Improve-log-probability-inference-of-order-statistics)
 
 ***
 
@@ -186,14 +187,12 @@ In addition, the project would produce at least one example notebook showing how
  - Difficulty: Medium
 
 
-## Log-probability inference of order statistics
+## Improve log-probability inference of order statistics
 
-PyMC's fast-performing sampling procedure relies on taking gradients of graph-specific log-probability functions. With PyTensor, PyMC's computational backend, providing capabilities for automatic differentiation, incremental progress in PyMC's capabilities to automatically retrieve the log-likelihood expression of various data-generating/random graphs is at the core of many PyMC's advanced functionalities, such as pm.Censored, pm.GaussianRandomWalk, etc. Building upon recent work that allows inference for max and min operators, we would like to extend pymc.logprob.order to eventually handle graphs composed of arbitrary order statistics for non-i.i.d. random variables.
+PyMC's fast-performing sampling procedure relies on taking gradients of log-probability functions inferred from random graphs. With PyTensor (PyMC's computational backend) allowing automatic differentiation, PyMC's capabilities to automatically derive the log-likelihood expression of various random graphs is at the core of many PyMC's advanced functionalities, such as `pm.Censored`, `pm.GaussianRandomWalk`, etc. Building upon recent work that allows inference for max and min operators, we would like to extend [`pymc.logprob.order.py`](https://github.com/pymc-devs/pymc/blob/main/pymc/logprob/order.py) to handle graphs of arbitrary order statistics of i.i.d. and, eventually, non-i.i.d. random variables. This long-term goal can be achieved with incremental progress and, for GSoC 2024, we propose the following projects:
 
-For GSoC 2024, we propose the following goals:
-
-- Add log-probability functionality for maximum and minimum of non-i.i.d. random variables;
-- Add log-probability functionality for $j$ order statistics for i.i.d. random variables.
+- Add log-probability functionality for $j$ order statistics for i.i.d. random variables ([#7121](https://github.com/pymc-devs/pymc/issues/7121)); 
+- Add log-probability functionality for maximum and minimum of non-i.i.d. random variables([#7120](https://github.com/pymc-devs/pymc/issues/7120)).
  
 ### Potential Mentors
 - Ricardo Vieira
