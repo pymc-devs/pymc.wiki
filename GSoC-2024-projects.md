@@ -191,15 +191,15 @@ In addition, the project would produce at least one example notebook showing how
 
 PyMC's fast-performing sampling procedure relies on taking gradients of log-probability functions inferred from random graphs. With PyTensor (PyMC's computational backend) allowing automatic differentiation, PyMC's capabilities to automatically derive the log-likelihood expression of various random graphs is at the core of many PyMC's advanced functionalities, such as `pm.Censored`, `pm.GaussianRandomWalk`, etc. Building upon recent work that allows inference for max and min operators, we would like to extend [`pymc.logprob.order.py`](https://github.com/pymc-devs/pymc/blob/main/pymc/logprob/order.py) to handle graphs of arbitrary order statistics of i.i.d. and, eventually, non-i.i.d. random variables. This long-term goal can be achieved with incremental progress and, for GSoC 2024, we propose the following projects:
 
-- Add log-probability functionality for $j$ order statistics for i.i.d. random variables ([#7121](https://github.com/pymc-devs/pymc/issues/7121)); 
-- Add log-probability functionality for maximum and minimum of non-i.i.d. random variables([#7120](https://github.com/pymc-devs/pymc/issues/7120)).
+- Add log-probability functionality for $j$ order statistics for i.i.d. random variables (see issue [#7121](https://github.com/pymc-devs/pymc/issues/7121)); 
+- Add log-probability functionality for maximum and minimum of non-i.i.d. random variables(see issue [#7120](https://github.com/pymc-devs/pymc/issues/7120)).
  
 ### Potential Mentors
+- Larry Dong (primary)
 - Ricardo Vieira
-- Larry Dong
 
 ### Info
 - Hours: 350
-- Expected outcome: Enhancements to the logprob submodule, in particular pymc.logprob.order.py
-- Skills required: Python, Probability
+- Expected outcome: Enhancements to the [`logprob`](https://github.com/pymc-devs/pymc/tree/main/pymc/logprob) submodule, in particular [`pymc.logprob.order.py`](https://github.com/pymc-devs/pymc/blob/main/pymc/logprob/order.py)
+- Skills required: Probability, Python
 - Difficulty: Medium
