@@ -184,3 +184,23 @@ In addition, the project would produce at least one example notebook showing how
  - Expected outcome: A more performant version of PyMC-BART
  - Skills required: Python (and maybe familiarly with Cython, Numba, Rust)
  - Difficulty: Medium
+
+
+## Log-probability inference of order statistics
+
+PyMC's fast-performing sampling procedure relies on taking gradients of graph-specific log-probability functions. With PyTensor, PyMC's computational backend, providing capabilities for automatic differentiation, incremental progress in PyMC's capabilities to automatically retrieve the log-likelihood expression of various data-generating/random graphs is at the core of many PyMC's advanced functionalities, such as pm.Censored, pm.GaussianRandomWalk, etc. Building upon recent work that allows inference for max and min operators, we would like to extend pymc.logprob.order to eventually handle graphs composed of arbitrary order statistics for non-i.i.d. random variables.
+
+For GSoC 2024, we propose the following goals:
+
+- Add log-probability functionality for maximum and minimum of non-i.i.d. random variables;
+- Add log-probability functionality for $j$ order statistics for i.i.d. random variables.
+ 
+### Potential Mentors
+- Ricardo Vieira
+- Larry Dong
+
+### Info
+- Hours: 350
+- Expected outcome: Enhancements to the logprob submodule, in particular pymc.logprob.order.py
+- Skills required: Python, Probability
+- Difficulty: Medium
