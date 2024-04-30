@@ -2,6 +2,18 @@ Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
 -------------
 
+# April 5, 2024 (14:00 UTC)
+
+## Attendees
+- Chris F., Thomas W., Ricardo V., Oriol A.
+
+## Agenda
+1. Google Summer of Code 2024
+    1. Submitted projects
+2. PyData London 2024 Hackathon
+3. Roadmap
+4. Development Updates
+
 # November 3, 2023 (14:00 UTC)
 
 ## Attendees
