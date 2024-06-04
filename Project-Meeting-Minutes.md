@@ -1,6 +1,9 @@
 Held on the 1st Friday of each month, 10Eastern/15GMT/16Europe
 
 -------------
+# May 2024
+
+No meeting
 
 # April 5, 2024 (14:00 UTC)
 
