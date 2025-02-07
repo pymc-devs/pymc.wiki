@@ -68,7 +68,7 @@ This project will require interacting with [PyTensor](https://pytensor.readthedo
  
 Linear state space models offer a general framework for implementing a huge number of time series models in PyMC. PyMC-Experimental currently has a [statespace module](https://www.pymc.io/projects/experimental/en/latest/statespace/models.html) that implements SARIMAX, VARMAX, and structural models. The module helps users with estimation, forecasting, and causal analysis using these models.
 
-Currently the module does not match all statespace models offered in the [statsmodels.tsa.statespace](https://www.statsmodels.org/dev/statespace.html#models-and-estimation) module. In particular, [dynamic factor models](https://www.statsmodels.org/dev/statespace.html#dynamic-factor-models) and [https://www.statsmodels.org/dev/statespace.html#linear-exponential-smoothing-models](linear exponential smoothing models). This project could implement one or both of these models in the existing statespace framework.
+Currently the module does not match all statespace models offered in the [statsmodels.tsa.statespace](https://www.statsmodels.org/dev/statespace.html#models-and-estimation) module. In particular, [dynamic factor models](https://www.statsmodels.org/dev/statespace.html#dynamic-factor-models). This project could implement one or both of these models in the existing statespace framework.
 
 In addition, the project would produce an example notebook showing how to do analysis with the new model, similar to the [SARIMAX notebook](https://github.com/pymc-devs/pymc-experimental/blob/main/notebooks/SARMA%20Example.ipynb) found here.
 
