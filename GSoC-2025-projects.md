@@ -14,10 +14,6 @@ Keep in mind that these are only ideas and that some of them can't be completely
 When writing your proposal, choose some specific tasks and make sure your proposal is adequate for the GSoC time commitment. 
 **We expect all projects to be 350h projects**, if you'd like to be considered for a 175h project you _must_ reach out on [Discourse](https://discourse.pymc.io/).  We will not accept 175h applications from people with whom we haven't discussed their time commitments before submitting the application.
 
-1. [Add PyTorch backend to PyTensor](#Add-PyTorch-backend-to-PyTensor)
-1. [Improve PyTensor linear algebra support](#Improve-PyTensor-linear-algebra-support)
-1. [Extending McBackend related features](#Extending-McBackend-related-features)
-1. [Pathfinder variational inference](#Pathfinder-variational-inference)
 1. [Spatial modeling](#Spatial-modeling)
 1. [Extend automatic marginalization functionality in PyMC-experimental](#Extend-automatic-marginalization-functionality-in-PyMC-experimental)
 1. [Implement New Statespace Models](#Implement-New-Statespace-Models)
@@ -25,87 +21,6 @@ When writing your proposal, choose some specific tasks and make sure your propos
 1. [Improve log-probability inference of order statistics](#Improve-log-probability-inference-of-order-statistics)
 
 ***
-
-## Add PyTorch backend to PyTensor
-
-PyMC uses [PyTensor](https://pytensor.readthedocs.io/en/latest/) as its computational backend. PyTensor can convert a computational graph into C-code, JAX, and Numba, functions, depending on the user needs. This allows interoperability with different libraries from different ecosystems, like RUST-based NUTS sampling via [nutpie](https://github.com/pymc-devs/nutpie) (Numba backend), or JAX-based sampling and model building via Numpyro, blackjax and wrapping of arbitrary JAX operations/library (JAX backend) and, of course, PyMC (mostly C-backend).
-
-We would like to explore PyTorch as a new backend. Being one of the most popular ML frameworks in the Python ecosystem, this would provide a bridge between the large PyTorch ecosystem and that of PyTensor/PyMC. Linking to PyTorch would further facilitate the usage of GPU hardware, that is currently only available to PyTensor users via the JAX backend. The recent addition of static graph [compilation](https://pytorch.org/tutorials/intermediate/torch_compile_tutorial.html) in PyTorch 2.0 may also provide an alternative high-level bridge to the promising [IREE](https://iree.dev/) compiler, possibly with fewer/distinct constraints than those currently imposed from JAX (like static shapes, and fixed length looping).
-
-The existing infrastructure for the [Numba and JAX backends](https://pytensor.readthedocs.io/en/latest/extending/creating_a_numba_jax_op.html) should provide an good blueprint for the introduction of PyTorch. An AI generated PR was opened sometime ago, that may be helpful (or safe to ignore completely): https://github.com/pymc-devs/pytensor/pull/457
-
-The Project would consist on an early proof-of-concept transpilation of a small PyTensor graph composed of a handful of Operations to PyTorch. Work will be needed to assess the specific requirements of the PyTorch backend, regarding complex operations like looping, branching, and specialized variable types like random-number generators and sparse tensors. The goal of the project is not to implement a full PyTorch coverage of the current PyTensor offerings, but rather, implement the foundational work that would guide further community contributions to this aim.
-
-As such, this project should also have a strong focus on developer-facing documentation and long-term planning of milestones. Engagement with the growing PyTensor developer community would be highly commendable!
-
-
-### Potential mentors:
-* Ricardo Vieira
-
-### Info
-* Hours: 350
-* Expected outcome: Initial framework for linking to PyTorch from PyTensor.
-* Skills required: Python, PyTorch
-* Difficulty: Hard
-
-
-## Improve PyTensor linear algebra support
-
-PyMC uses [PyTensor](https://pytensor.readthedocs.io/en/latest/) as its computational backend. PyTensor can convert a computational graph into C-code, JAX, and Numba, functions, depending on the user needs.  Pytensor also [automatically applies graph rewrites](https://pytensor.readthedocs.io/en/latest/optimizations.html) to improve code efficiency and numerical stability.  These range from simple, `a / a -> 1` to more sophisticated, like `inv(A) b -> solve(A, b)`.  The recent CoLA package and [paper](https://arxiv.org/abs/2309.03060) give a roadmap for graph rewrites and optimizations that exploit matrix structure.  This project would dramatically speed up many model families in PyMC, like state space models, time series, Gaussian processes, and other spatio-temporal models.  This project is related to the Fast Exact GP project.
-
-### Potential mentors:
-* Bill Engels
-* Jesse Grabowski
-* Ricardo Vieira
-
-### Info
-* Hours: 350
-* Expected outcome: Improvement to PyTensors linear algebra functionality
-* Skills required: Python, linear algebra
-* Difficulty: Medium
-
-
-## Extending McBackend related features
-
-Since v5.1.1, PyMC has optional support for using [McBackend](https://github.com/pymc-devs/mcbackend) as a storage backend for MCMC draws & stats during sampling.
-This enables sampling of very big models, and when used with its [ClickHouse](https://clickhouse.com/) backend, also live streaming of draws & stats to a high-performance database.
-
-A GSoC project could explore different directions in this area:
-* Streaming/dashboarding visualizations of live MCMC with inspiration from [this PyMCon presentation](https://discourse.pymc.io/t/automatic-transformation-of-bayesian-probabilistic-models-into-interactive-visualizations-by-evdoxia-taka/6015) and [this STAN project](https://github.com/flatironinstitute/mcmc-monitor#readme).
-* Implementing an HDF5 backend that writes data to disk as an alternative to streaming to a database. This could enable sparse read operations if the HDF5 has the same structure as the one written by ArviZ.
-* Extending McBackend API to make it more powerful/convenient, for example as described in [this Discourse post](https://discourse.pymc.io/t/mcbackend-memory-fail/13653/4?u=michaelosthege).
-* Prototyping how a [PyArrow](https://arrow.apache.org/docs/python/index.html) backend could be implemented, thereby enabling interop with non-Python samplers such as [`nutpie`](https://github.com/pymc-devs/nutpie).
-* Refactoring of the step method interfaces to be more standardized and stateless, thereby paving the road for making MCMCs resumable.
-
-When writing an application for this project, please make it clear which direction you would like to focus on and why.
-Also we'll expect you to have done a little hands-on with the McBackend interface yourself, for example by using it with one of your models.
-
-### Potential mentors:
-* Michael Osthege
-* Colin Carroll
-* Osvaldo Martin
-* Adrian Seyboldt
-
-### Info
-
-* Hours: 350
-* Expected outcome: Addition of new features, or performance improvements that strengthen the position & visibility of PyMC as the go-to library for running Bayesian inference.
-* Skills required: Python, NumPy, ArviZ/xarray
-* Difficulty: Moderate
-
-
-## Pathfinder Variational Inference 
-
-I propose the implementation of the Pathfinder algorithm for variational inference in PyMC. The Pathfinder algorithm is a recent advancement in the field of approximate Bayesian inference, offering a scalable and efficient approach for approximating posterior distributions. Integrating this algorithm into PyMC, a popular probabilistic programming library, would provide users with a powerful tool for conducting Bayesian inference on complex models. The Pathfinder algorithm's ability to handle high-dimensional parameter spaces and large datasets makes it particularly well-suited for applications where traditional Markov chain Monte Carlo methods may be computationally expensive or impractical. This addition to PyMC would enhance its capabilities, making it more versatile and accessible for a broader range of Bayesian modeling scenarios.
-
-### Potential mentors:
-* Chris Fonnesbeck
-
-### Info
-* Hours: 350
-* Expected outcome: An implementation of the Pathfinder algorithm in PyMC
-* Skills required/preferred: Python, JAX, statistics, optimization
-* Difficulty: Moderate
 
 ## Spatial modeling
 
