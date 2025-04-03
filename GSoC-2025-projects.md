@@ -34,7 +34,7 @@ This project will build on previous GSoC projects to continue improving PyMCs su
 * Difficulty: Medium
 
 
-## Implement New Statespace Models
+## Statespace Models
  
 Linear state space models offer a general framework for implementing a huge number of time series models in PyMC. PyMC-Experimental currently has a [statespace module](https://www.pymc.io/projects/experimental/en/latest/statespace/models.html) that implements SARIMAX, VARMAX, and structural models. The module helps users with estimation, forecasting, and causal analysis using these models.
 
@@ -53,7 +53,7 @@ This project will require interacting with [PyTensor](https://pytensor.readthedo
  - Skills required: Python; time series econometrics
  - Difficulty: Medium
 
-## INLA
+## Integrated Nested Laplace Approximations (INLA)
 
 Many problems that are not amendable to sampling but have decent approximations using laplace approximations. This project would implement an initial form of [INLA](https://arxiv.org/abs/1604.00860) similar to the method in [R-INLA](https://www.r-inla.org/). This project will likely require improving the sparse matrix support in pytensor as well.
 
@@ -110,7 +110,7 @@ The [COLA](https://github.com/wilson-labs/cola) library implements several optim
 * Jesse Grabowski
 * Rob Zinkov
 
-## Extend automatic marginalization functionality in PyMC-experimental
+## Extend automatic marginalization functionality
 
 PyMC-Extras includes a specialized PyMC functionality that can marginalize (and recover) finite discrete univariate variables for more efficient MCMC sampling. Recently we also added support for marginalization of [DiscreteMarkovChain](https://github.com/pymc-devs/pymc-extras/pull/257), yielding automatically derived HiddenMarkovModels. 
 
