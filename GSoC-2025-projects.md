@@ -16,6 +16,9 @@ When writing your proposal, choose some specific tasks and make sure your propos
 
 1. [Spatial modeling](#Spatial-modeling)
 1. [Implement New Statespace Models](#Implement-New-Statespace-Models)
+1. [Integrated Nested Laplace Approximations (INLA)](#integrated-nested-laplace-approximations-inla)
+1. [Linear algebra rewrites](#Linear-algebra-rewrites)
+1. [Extend automatic marginalization functionality](#integrated-nested-laplace-approximations-inla)
 
 ***
 
