@@ -15,8 +15,6 @@ When writing your proposal, choose some specific tasks and make sure your propos
 **We expect all projects to be 350h projects**, if you'd like to be considered for a 175h project you _must_ reach out on [Discourse](https://discourse.pymc.io/).  We will not accept 175h applications from people with whom we haven't discussed their time commitments before submitting the application.
 
 1. [Spatial modeling](#Spatial-modeling)
-1. [Implement New Statespace Models](#Implement-New-Statespace-Models)
-1. [Integrated Nested Laplace Approximations (INLA)](#integrated-nested-laplace-approximations-inla)
 1. [Linear algebra rewrites](#Linear-algebra-rewrites)
 1. [Extend automatic marginalization functionality](#integrated-nested-laplace-approximations-inla)
 
@@ -35,40 +33,6 @@ This project will build on previous GSoC projects to continue improving PyMCs su
 * Expected outcome: An implementation of one or more of the methods listed above, along with one or more notebook examples that can be added to the PyMC docs demonstrating these techniques.  
 * Skills required: Python, statistics, GPs
 * Difficulty: Medium
-
-
-## Statespace Models
- 
-Linear state space models offer a general framework for implementing a huge number of time series models in PyMC. PyMC-Experimental currently has a [statespace module](https://www.pymc.io/projects/experimental/en/latest/statespace/models.html) that implements SARIMAX, VARMAX, and structural models. The module helps users with estimation, forecasting, and causal analysis using these models.
-
-Currently the module does not match all statespace models offered in the [statsmodels.tsa.statespace](https://www.statsmodels.org/dev/statespace.html#models-and-estimation) module. In particular, [dynamic factor models](https://www.statsmodels.org/dev/statespace.html#dynamic-factor-models). This project could implement one or both of these models in the existing statespace framework.
-
-In addition, the project would produce an example notebook showing how to do analysis with the new model, similar to the [SARIMAX notebook](https://github.com/pymc-devs/pymc-experimental/blob/main/notebooks/SARMA%20Example.ipynb) found here.
-
-This project will require interacting with [PyTensor](https://pytensor.readthedocs.io/en/latest/), which is the backend used by PyMC. See https://www.pymc.io/projects/docs/en/v5.0.2/learn/core_notebooks/pymc_pytensor.html for more details. An understanding of time series analysis is also helpful, but not a requirement (you can learn as you go).
- 
- ### Potential Mentors
- - Jesse Grabowski
- 
- ### Info
- - Hours: 350
- - Expected outcome: New statespace model(s) in the `pymc_experimental.statespace` module
- - Skills required: Python; time series econometrics
- - Difficulty: Medium
-
-## Integrated Nested Laplace Approximations (INLA)
-
-Many problems that are not amendable to sampling but have decent approximations using laplace approximations. This project would implement an initial form of [INLA](https://arxiv.org/abs/1604.00860) similar to the method in [R-INLA](https://www.r-inla.org/). This project will likely require improving the sparse matrix support in pytensor as well.
-
-### Info
-* Hours: 350
-* Expected outcome: An initial implementation of INLA which works decently for Linear Gaussian models. A notebook demonstrating it in action.
-* Skills required: Python, Statistics
-* Difficulty: Medium
-
-### Potential mentors:
-* Theo Rashid
-* Rob Zinkov
 
 ## Streaming inference
 
