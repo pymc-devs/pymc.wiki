@@ -117,3 +117,16 @@ This project will require interacting with [PyTensor](https://pytensor.readthedo
 
 ### Potential mentors:
 * Osvaldo Martin, Chris Fonnesbeck
+
+## Survival Models
+
+This project aims to develop a high-level Python module for Bayesian survival analysis, leveraging the capabilities of PyMC and PyTensor to provide a declarative interface analogous to [CausalPy](https://causalpy.readthedocs.io/en/stable/) in the causal inference domain. The primary intent is to streamline the implementation of time-to-event models by abstracting the complex tensor operations required for handling right, left, and interval censoring, as well as truncation, which currently require manual log-likelihood specifications using current Python modeling tools. The library will offer a formula-based API to fit standard parametric estimators (e.g., Exponential, Weibull, Log-Normal) and semi-parametric specifications, such as the Piecewise Exponential and Cox Proportional Hazards models, facilitating robust inference without the need for custom model graph construction
+
+### Info
+* Hours: 350
+* Expected outcome: A draft library for building Bayesian survival models based on formula specification
+* Skills required: Python, survival analysis, PyTensor
+* Difficulty: Medium
+
+### Potential mentors:
+* Chris Fonnesbeck, Osvaldo Martin
