@@ -16,9 +16,10 @@ When writing your proposal, choose some specific tasks and make sure your propos
 
 1. [Spatial modeling](#Spatial-modeling)
 1. [Streaming inference](#Streaming-inference)
+1. [Guide programs for Variational Inference](#Guide-programs-for-Variational-Inference)
 1. [Linear algebra rewrites](#Linear-algebra-rewrites)
-1. [Extend automatic marginalization functionality](#integrated-nested-laplace-approximations-inla)
-1. [Projectively Oriented Posteriors](#projectively-oriented-posteriors)
+1. [Predictively Oriented Posteriors](#Predictively-oriented-posteriors)
+1. [Survival Models](#Survival-models)
 
 ***
 
@@ -79,32 +80,7 @@ The [COLA](https://github.com/wilson-labs/cola) library implements several optim
 * Jesse Grabowski
 * Rob Zinkov
 
-## Extend automatic marginalization functionality
-
-PyMC-Extras includes a specialized PyMC functionality that can marginalize (and recover) finite discrete univariate variables for more efficient MCMC sampling. Recently we also added support for marginalization of [DiscreteMarkovChain](https://github.com/pymc-devs/pymc-extras/pull/257), yielding automatically derived HiddenMarkovModels. 
-
-A non-trivial example using this functionality in a multiple changepoint model can be found in [this gist](https://gist.github.com/ricardoV94/f986686ce86511b293c5dd6be374e51d)
-
-This project would aim to extend this functionality in several ways:
-1. Support marginalization of [truncated](https://www.pymc.io/projects/docs/en/stable/api/distributions/truncated.html) versions of other discrete distributions like Truncated Binomial or Truncated Poisson.
-2. Support marginalization of variables with closed form solution such as `Beta + Binomial = BetaBinomial`
-3. Contribute new pymc-examples showcasing the new/existing functionality.
-
-These points are suggestions and not an exhaustive list. Not all points must be tackled in the proposed project.
-
-This project will require interacting with [PyTensor](https://pytensor.readthedocs.io/en/latest/), which is the backend used by PyMC. See https://www.pymc.io/projects/docs/en/v5.0.2/learn/core_notebooks/pymc_pytensor.html for more details. An understanding of probability theory is helpful but not a requirement (you can learn as you go)
-
-### Info
-* Hours: 350
-* Expected outcome: Support for marginalisation of Truncated distributions as well as finding closed form solutions for some conjugacy pairs.
-* Skills required: Python, Probability
-* Difficulty: Hard
-
-### Potential mentors:
-* Rob Zinkov
-
-
-## Projectively Oriented Posteriors
+## Predictively Oriented Posteriors
 
 [Predictively oriented (PrO) posteriors](https://arxiv.org/abs/2510.01915) express uncertainty as a consequence of predictive ability. The fundamental difference between the asymptotic behaviour of PrO posteriors and that of standard posteriors is that, while the latter will concentrate onto a point mass under very light assumptions, the former will only concentrate onto a point mass when the induced predictive is exactly the true data-generating process. In other words, they stabilise towards a predictively optimal posterior whose degree of irreducible uncertainty admits an interpretation as the degree of model misspecification. PrO posteriors can be sampled from by evolving particles based on mean field Langevin dynamics. The goal of this project is to implement a sampling engine that takes a PyMC (and or Bambi) model as input and returns a PrO posterior in a fully automatic way. 
 
@@ -131,3 +107,7 @@ This project aims to develop a high-level Python module for Bayesian survival an
 
 ### Potential mentors:
 * Chris Fonnesbeck, Osvaldo Martin
+
+# AI Tooling
+
+We appreciate the utility of artificial intelligence (AI) tools in modern software development. However, we expect full disclosure of any AI tools used to assist the development of PyMC projects during Google Summer of Code.
