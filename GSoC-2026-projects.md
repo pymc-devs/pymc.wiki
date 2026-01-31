@@ -106,7 +106,7 @@ This project aims to develop a high-level Python module for Bayesian survival an
 * Difficulty: Medium
 
 ### Potential mentors:
-* Chris Fonnesbeck, Osvaldo Martin
+* Chris Fonnesbeck, Osvaldo Martin, Bill Engels
 
 # AI Tooling
 
