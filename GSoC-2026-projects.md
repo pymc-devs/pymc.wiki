@@ -15,6 +15,7 @@ When writing your proposal, choose some specific tasks and make sure your propos
 **We expect all projects to be 350h projects**, if you'd like to be considered for a 175h project you _must_ reach out on [Discourse](https://discourse.pymc.io/).  We will not accept 175h applications from people with whom we haven't discussed their time commitments before submitting the application.
 
 1. [Spatial modeling](#Spatial-modeling)
+1. [Streaming inference](#Streaming-inference)
 1. [Linear algebra rewrites](#Linear-algebra-rewrites)
 1. [Extend automatic marginalization functionality](#integrated-nested-laplace-approximations-inla)
 1. [Projectively Oriented Posteriors](#projectively-oriented-posteriors)
