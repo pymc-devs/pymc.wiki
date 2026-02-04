@@ -93,7 +93,9 @@ This project will require interacting with [PyTensor](https://pytensor.readthedo
 * Difficulty: Hard
 
 ### Potential mentors:
-* Osvaldo Martin, Chris Fonnesbeck, Yann McLatchie
+* Osvaldo Martin
+* Chris Fonnesbeck
+* Yann McLatchie
 
 ## Survival Models
 
@@ -106,7 +108,8 @@ This project aims to develop a high-level Python module for Bayesian survival an
 * Difficulty: Medium
 
 ### Potential mentors:
-* Chris Fonnesbeck, Bill Engels
+* Chris Fonnesbeck
+* Bill Engels
 
 # AI Tooling
 
