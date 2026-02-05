@@ -38,8 +38,6 @@ This project will design and implement scalable online Bayesian state space mode
 - Difficulty: Hard
 
 ### Potential mentors:
-
-### Mentors
 * Jesse Grabowski
 * Jonathan Dekermanjian
 
