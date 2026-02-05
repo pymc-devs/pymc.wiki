@@ -14,6 +14,7 @@ Keep in mind that these are only ideas and that some of them can't be completely
 When writing your proposal, choose some specific tasks and make sure your proposal is adequate for the GSoC time commitment. 
 **We expect all projects to be 350h projects**, if you'd like to be considered for a 175h project you _must_ reach out on [Discourse](https://discourse.pymc.io/).  We will not accept 175h applications from people with whom we haven't discussed their time commitments before submitting the application.
 
+1. [Scalable Online Bayesian State Space Models](#Scalable-Online-Bayesian-State-Space-Models)
 1. [Spatial modeling](#Spatial-modeling)
 1. [Streaming inference](#Streaming-inference)
 1. [Guide programs for Variational Inference](#Guide-programs-for-Variational-Inference)
@@ -22,6 +23,26 @@ When writing your proposal, choose some specific tasks and make sure your propos
 1. [Survival Models](#Survival-models)
 
 ***
+
+## Scalable Online Bayesian State Space Models
+
+Bayesian state space models are a foundational tool for time-series analysis, enabling principled uncertainty quantification, latent state inference, and forecasting across scientific and industrial domains. While PyMC provides flexible state space model implementations through pymc-extras, current workflows require full model re-sampling whenever new observations arrive. This batch-oriented paradigm limits scalability and prevents deployment in streaming or high-throughput environments.
+
+This project will design and implement scalable online Bayesian state space models within the PyMC ecosystem, enabling efficient sequential updates as new data arrives while supporting large collections of parallel time series. The work will combine mathematical optimization techniques (marginalization, structured linear algebra, Cholesky-based covariance representations) with computational improvements such as GPU acceleration and distributed execution using Ray.
+
+### Info
+
+- Hours: 350
+- Expected outcome: A user-facing API for online state space models, mathematical optimizations for sequential inference, computational backend optimizations (GPU, Numba, JAX), resolution of parallelization and serialization limitations, Ray integration for distributed execution, and a tutorial with example workflows published on PyMC Examples.
+- Skills required: Python, Bayesian statistics, time-series analysis, PyMC, numerical computing (NumPy, SciPy); familiarity with GPU computing (JAX, Numba) and distributed computing (Ray, Dask) preferred.
+- Difficulty: Hard
+
+### Potential mentors:
+
+### Mentors
+* Jesse Grabowski
+* Jonathan Dekermanjian
+
 
 ## Spatial modeling
 
