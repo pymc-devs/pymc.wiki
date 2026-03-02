@@ -103,7 +103,7 @@ The [COLA](https://github.com/wilson-labs/cola) library implements several optim
 
 [Predictively oriented (PrO) posteriors](https://arxiv.org/abs/2510.01915) express uncertainty as a consequence of predictive ability. The fundamental difference between the asymptotic behaviour of PrO posteriors and that of standard posteriors is that, while the latter will concentrate onto a point mass under very light assumptions, the former will only concentrate onto a point mass when the induced predictive is exactly the true data-generating process. In other words, they stabilise towards a predictively optimal posterior whose degree of irreducible uncertainty admits an interpretation as the degree of model misspecification. PrO posteriors can be sampled from by evolving particles based on mean field Langevin dynamics.
 
-This project will require interacting with [PyTensor](https://pytensor.readthedocs.io/en/latest/), which is the backend used by PyMC. See https://www.pymc.io/projects/docs/en/v5.0.2/learn/core_notebooks/pymc_pytensor.html for more details. 
+This project will require interacting with [PyTensor](https://pytensor.readthedocs.io/en/latest/), which is the backend used by PyMC. See https://www.pymc.io/projects/docs/en/stable/learn/core_notebooks/pymc_pytensor.html for more details. 
 
 ### Info
 * Hours: 350
